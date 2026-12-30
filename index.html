@@ -147,6 +147,37 @@
     }
 
     .bar-anim-w { transition: width 0.85s cubic-bezier(0.16, 1, 0.3, 1); }
+    .bar-anim-h { transition: height 0.85s cubic-bezier(0.16, 1, 0.3, 1); }
+
+    /* Journey Timeline & Cascading Rows */
+    .s2-step {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+    }
+    .s2-step.show { opacity: 1; transform: translateY(0); }
+    .s2-timeline:hover .s2-card:not(:hover) { opacity: 0.65; }
+    .s2-card { transition: transform 0.25s ease, opacity 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; cursor: pointer; }
+    .s2-card:hover { transform: scale(1.02); border-color: #E1251B; box-shadow: 0 10px 25px -5px rgba(225, 37, 27, 0.14); }
+
+    .s7-row {
+      opacity: 0;
+      transform: translateX(18px);
+      transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .s7-row.show { opacity: 1; transform: translateX(0); }
+
+    /* Dark-Mode AI Chatbox Loop */
+    @keyframes geminiCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes geminiDot { 0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; } 40% { transform: scale(1); opacity: 1; } }
+    @keyframes frisoBlink { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    .gem-cursor { display: inline-block; width: 1.5px; height: 12px; background: #8AB4F8; vertical-align: middle; margin-left: 2px; animation: geminiCursor 0.8s infinite; }
+    .gem-dot { width: 5px; height: 5px; border-radius: 99px; background: #9AA0A6; display: inline-block; animation: geminiDot 1.2s infinite ease-in-out; }
+    .gem-dot:nth-child(2) { animation-delay: 0.2s; }
+    .gem-dot:nth-child(3) { animation-delay: 0.4s; }
+    .gem-step { opacity: 0; transform: translateY(6px); transition: opacity 0.35s ease, transform 0.35s ease; }
+    .gem-step.show { opacity: 1; transform: translateY(0); }
+    .friso-blink-active { opacity: 1 !important; transform: translateY(0) !important; animation: frisoBlink 0.7s ease-in-out infinite; }
 
     .card-stagger {
       opacity: 0;
@@ -186,12 +217,15 @@
         page-break-after: auto !important;
         break-after: auto !important;
       }
-      .hero-reveal, .card-stagger, .bar-anim-w {
+      .hero-reveal, .card-stagger, .bar-anim-w, .bar-anim-h, .s2-step, .s7-row, .gem-step {
         opacity: 1 !important;
         transform: none !important;
         transition: none !important;
         animation: none !important;
       }
+      #s3ProgressLine { width: 100% !important; }
+      .friso-blink-active { animation: none !important; opacity: 0.85 !important; }
+      #gemTypingWrap, #gemCursor { display: none !important; }
     }
   </style>
 </head>
@@ -309,50 +343,55 @@
           <h2 class="slide-title">The 3-Step KPI Framework: From Mass Discovery to Owning Unique Strengths</h2>
           <p class="slide-subtitle">Director-approved narrative spine structuring all 2027 audience, content, and channel actions</p>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-2">
-            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between card-stagger">
-              <div>
-                <div class="px-4 py-2.5 bg-[#E1251B] text-white font-black text-xs tracking-wider uppercase">STEP 1: GET SEEN</div>
-                <div class="p-4 space-y-2.5">
-                  <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Discovery / Mass Market</div>
-                  <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
-                    <li><strong>Scope:</strong> Unbranded Asia prompts ("Where to travel in Asia?").</li>
-                    <li><strong>Baseline:</strong> HK captures 1.59% (US) and 1.05% (ID) at country/city level.</li>
-                    <li><strong>Goal:</strong> Enter AI's top-of-funnel Asia shortlists across priority markets.</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="mx-4 mb-4 p-2.5 rounded-xl bg-red-50 text-[#E1251B] text-[11px] font-black">KPI: Regional Mention Rate (%)</div>
+          <div class="relative mt-2">
+            <div class="hidden md:block h-1 bg-gray-200 rounded-full mb-4 overflow-hidden">
+              <div id="s3ProgressLine" class="h-full bg-[#E1251B] transition-all duration-700" style="width: 0%;"></div>
             </div>
-
-            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between card-stagger">
-              <div>
-                <div class="px-4 py-2.5 bg-gray-900 text-white font-black text-xs tracking-wider uppercase">STEP 2: GET PICKED</div>
-                <div class="p-4 space-y-2.5">
-                  <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Consideration / Competing Cities</div>
-                  <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
-                    <li><strong>Scope:</strong> Side-by-side comparisons (HK vs. Singapore, Macau, Taipei, Shanghai).</li>
-                    <li><strong>Baseline:</strong> Practical/logistics queries drive 70%+ of HK demand; US comparisons pit HK against SG (15) &amp; Macau (12).</li>
-                    <li><strong>Goal:</strong> Win head-to-head rankings &amp; factual clarity.</li>
-                  </ul>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 s2-timeline">
+              <div onclick="goToSlide(3)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
+                <div>
+                  <div class="px-4 py-2.5 bg-[#E1251B] text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 1: GET SEEN</span><span class="text-[10px] opacity-80">Click → S04</span></div>
+                  <div class="p-4 space-y-2.5">
+                    <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Discovery / Mass Market</div>
+                    <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
+                      <li><strong>Scope:</strong> Unbranded Asia prompts ("Where to travel in Asia?").</li>
+                      <li><strong>Baseline:</strong> HK captures 1.59% (US) and 1.05% (ID) at country/city level.</li>
+                      <li><strong>Goal:</strong> Enter AI's top-of-funnel Asia shortlists across priority markets.</li>
+                    </ul>
+                  </div>
                 </div>
+                <div class="mx-4 mb-4 p-2.5 rounded-xl bg-red-50 text-[#E1251B] text-[11px] font-black">KPI: Regional Mention Rate (%)</div>
               </div>
-              <div class="mx-4 mb-4 p-2.5 rounded-xl bg-gray-100 text-gray-900 text-[11px] font-black">KPI: Co-Mention Win Rate &amp; Rank</div>
-            </div>
 
-            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between card-stagger">
-              <div>
-                <div class="px-4 py-2.5 bg-[#7F1D1D] text-white font-black text-xs tracking-wider uppercase">STEP 3: OWN YOUR MAGIC</div>
-                <div class="p-4 space-y-2.5">
-                  <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Unique Strengths &amp; Personas</div>
-                  <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
-                    <li><strong>Scope:</strong> Category-defining experiences &amp; contexts (Layovers, Multi-City, Halal dining, Family/Kids).</li>
-                    <li><strong>Baseline:</strong> US Layover hits 26.5% (31/117), yet Family/Kids &amp; Solo sit at 0%.</li>
-                    <li><strong>Goal:</strong> Own high-intent niche territories.</li>
-                  </ul>
+              <div onclick="goToSlide(6)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
+                <div>
+                  <div class="px-4 py-2.5 bg-gray-900 text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 2: GET PICKED</span><span class="text-[10px] opacity-80">Click → S07</span></div>
+                  <div class="p-4 space-y-2.5">
+                    <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Consideration / Competing Cities</div>
+                    <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
+                      <li><strong>Scope:</strong> Side-by-side comparisons (HK vs. Singapore, Macau, Taipei, Shanghai).</li>
+                      <li><strong>Baseline:</strong> Practical/logistics queries drive 70%+ of HK demand; US comparisons pit HK against SG (15) &amp; Macau (12).</li>
+                      <li><strong>Goal:</strong> Win head-to-head rankings &amp; factual clarity.</li>
+                    </ul>
+                  </div>
                 </div>
+                <div class="mx-4 mb-4 p-2.5 rounded-xl bg-gray-100 text-gray-900 text-[11px] font-black">KPI: Co-Mention Win Rate &amp; Rank</div>
               </div>
-              <div class="mx-4 mb-4 p-2.5 rounded-xl bg-red-50 text-[#7F1D1D] text-[11px] font-black">KPI: Persona &amp; Niche Topic Share</div>
+
+              <div onclick="goToSlide(8)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
+                <div>
+                  <div class="px-4 py-2.5 bg-[#7F1D1D] text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 3: OWN YOUR MAGIC</span><span class="text-[10px] opacity-80">Click → S09</span></div>
+                  <div class="p-4 space-y-2.5">
+                    <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Unique Strengths &amp; Personas</div>
+                    <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
+                      <li><strong>Scope:</strong> Category-defining experiences &amp; contexts (Layovers, Multi-City, Halal dining, Family/Kids).</li>
+                      <li><strong>Baseline:</strong> US Layover hits 26.5% (31/117), yet Family/Kids &amp; Solo sit at 0%.</li>
+                      <li><strong>Goal:</strong> Own high-intent niche territories.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mx-4 mb-4 p-2.5 rounded-xl bg-red-50 text-[#7F1D1D] text-[11px] font-black">KPI: Persona &amp; Niche Topic Share</div>
+              </div>
             </div>
           </div>
         </div>
@@ -478,42 +517,64 @@
           <p class="slide-subtitle">Pure experience prompts without any destination name - showing where AI omits HK even in non-branded searches</p>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mt-3">
-            <div class="lg:col-span-8 p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B]">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-3">US Unbranded Experience Prompts (No Destination Name)</div>
-              <div class="space-y-3 text-xs">
-                <div>
+            <div class="lg:col-span-7 p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B]">
+              <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-gray-900 mb-3">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#E1251B] animate-pulse"></span>
+                <span>US Unbranded Experience Prompts (No Destination Name)</span>
+              </div>
+              <div class="space-y-2.5 text-xs">
+                <div class="s7-row p-2 rounded-lg bg-white border-l-4 border-l-[#E1251B] hover:translate-x-1.5 transition-transform">
                   <div class="flex justify-between font-bold"><span>Art / Museum</span><span class="text-[#E1251B]">107 rows | HK mentioned: 0</span></div>
-                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-900" style="width: 100%;"></div></div>
+                  <div class="w-full h-2.5 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-900" style="width: 100%;"></div></div>
                 </div>
-                <div>
+                <div class="s7-row p-2 rounded-lg bg-white border-l-4 border-l-[#E1251B] hover:translate-x-1.5 transition-transform">
                   <div class="flex justify-between font-bold"><span>Hiking / Trails</span><span class="text-[#E1251B]">52 rows | HK mentioned: 0</span></div>
-                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-700" style="width: 49%;"></div></div>
+                  <div class="w-full h-2.5 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-700" style="width: 49%;"></div></div>
                 </div>
-                <div>
+                <div class="s7-row p-2 rounded-lg bg-white border-l-4 border-l-amber-500 hover:translate-x-1.5 transition-transform">
                   <div class="flex justify-between font-bold"><span>Theme Park / Disneyland</span><span class="text-emerald-700">23 rows | HK mentioned: 5 (21.7%)</span></div>
-                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-[#E1251B]" style="width: 22%;"></div></div>
+                  <div class="w-full h-2.5 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-[#E1251B]" style="width: 22%;"></div></div>
                 </div>
-                <div>
+                <div class="s7-row p-2 rounded-lg bg-white border-l-4 border-l-amber-500 hover:translate-x-1.5 transition-transform">
                   <div class="flex justify-between font-bold"><span>Night Market / Street Food</span><span class="text-[#E1251B]">7 rows | HK mentioned: 0</span></div>
-                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-500" style="width: 7%;"></div></div>
+                  <div class="w-full h-2.5 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-500" style="width: 7%;"></div></div>
                 </div>
-                <div>
+                <div class="s7-row p-2 rounded-lg bg-white border-l-4 border-l-gray-400 hover:translate-x-1.5 transition-transform">
                   <div class="flex justify-between font-bold text-gray-500"><span>Aquarium / Fire Dragon / CNY / Wine &amp; Dine</span><span>0 rows | HK mentioned: 0</span></div>
-                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-300" style="width: 2%;"></div></div>
+                  <div class="w-full h-2.5 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-300" style="width: 2%;"></div></div>
                 </div>
               </div>
             </div>
 
-            <div class="lg:col-span-4 p-5 rounded-2xl bg-gray-900 text-white flex flex-col justify-between card-stagger">
+            <div class="lg:col-span-5 rounded-2xl bg-[#131314] text-white p-4 flex flex-col justify-between border border-gray-800 shadow-lg">
               <div>
-                <span class="px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">STRATEGIC IMPLICATION</span>
-                <h3 class="text-base font-extrabold mt-3 mb-2">Proactive Content Creation Required</h3>
-                <p class="text-xs text-gray-300 leading-relaxed">
-                  Niche &amp; festival demand (Aquarium, Fire Dragon, CNY, Wine &amp; Dine) generates <strong>0 organic unbranded prompts</strong> - HKTB must proactively publish structured content and seed 3P hubs rather than waiting for organic queries.
-                </p>
+                <div class="flex items-center justify-between text-[10px] font-bold text-gray-400 pb-2 border-b border-gray-800">
+                  <span>AI DISCOVERY SIMULATOR (UNBRANDED)</span>
+                  <span class="px-2 py-0.5 rounded bg-[#E1251B]/20 text-red-300">LIVE GAP DEMO</span>
+                </div>
+                <div class="mt-3 space-y-2.5 text-[11px] min-h-[168px]">
+                  <div id="gemUserMsg" class="gem-step flex justify-end">
+                    <div class="bg-[#282a2c] text-gray-100 px-3 py-1.5 rounded-2xl rounded-tr-sm max-w-[88%]">Best art museums or hiking trails in Asia?</div>
+                  </div>
+                  <div id="gemBotRow" class="gem-step flex items-start gap-2">
+                    <span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-300 flex items-center justify-center text-[10px] font-black shrink-0">AI</span>
+                    <div class="space-y-1.5 flex-1">
+                      <div id="gemThinking" class="flex items-center gap-1 py-1"><span class="gem-dot"></span><span class="gem-dot"></span><span class="gem-dot"></span></div>
+                      <div id="gemAnswerIntro" class="gem-step hidden text-gray-300 font-semibold">Top recommended destinations:</div>
+                      <div id="gemOpt1" class="gem-step px-2.5 py-1 rounded-lg bg-[#1e1f20] text-gray-200">1. Tokyo &amp; Kyoto (Mori Art, Fushimi Inari)</div>
+                      <div id="gemOpt2" class="gem-step px-2.5 py-1 rounded-lg bg-[#1e1f20] text-gray-200">2. Singapore (National Gallery, MacRitchie)</div>
+                      <div id="gemOpt3" class="gem-step px-2.5 py-1 rounded-lg bg-[#1e1f20] text-gray-200">3. Bali &amp; Chiang Mai (Ubud, Doi Suthep)</div>
+                      <div id="gemOptFriso" class="gem-step px-2.5 py-1 rounded-lg bg-red-950/50 border border-red-900/60 text-gray-400 italic">Hong Kong - 0 mentions (0/107 Art, 0/52 Hiking)</div>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="mt-4 pt-3 border-t border-gray-700 text-xs text-red-300 font-bold">
-                Art / Museum (107) &amp; Hiking / Trails (52) = HK's clearest unbranded Q1 &amp; Q4 wins.
+              <div class="mt-2 pt-2 border-t border-gray-800">
+                <div class="bg-[#1e1f20] rounded-xl px-3 py-1.5 text-[11px] text-gray-400 flex items-center justify-between mb-2">
+                  <div><span id="gemPlaceholder">Ask AI about Asia travel...</span><span id="gemTypingWrap" class="text-gray-100"></span><span id="gemCursor" class="gem-cursor hidden"></span></div>
+                  <span class="text-gray-500 text-[10px]">↵</span>
+                </div>
+                <div class="text-[10.5px] text-red-300 font-semibold">Proactive Content Mandate: Niche/festival topics (0 organic prompts) require proactive structured hubs.</div>
               </div>
             </div>
           </div>
@@ -1176,6 +1237,10 @@
               </div>
             </div>
           </div>
+
+          <div class="mt-3 p-3.5 rounded-xl bg-slate-900 text-[10.5px] font-mono leading-relaxed whitespace-pre-wrap break-words border border-slate-700">
+            <span class="text-slate-500">{ "@context": "https://schema.org", "@type": </span><span class="px-1.5 py-0.5 rounded bg-red-600/30 text-red-200 font-bold">"TouristAttraction"</span><span class="text-slate-500">, "name": </span><span class="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-200 font-bold">"Hong Kong Dragon's Back Trail"</span><span class="text-slate-500">, "additionalProperty": [ { "name": "Access", "value": </span><span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-200 font-bold">"30-min from Central"</span><span class="text-slate-500"> }, { "name": "Dining", "value": </span><span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-200 font-bold">"Halal &amp; Michelin Nearby"</span><span class="text-slate-500"> } ] }</span>
+          </div>
         </div>
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
@@ -1307,24 +1372,29 @@
       `).join('');
     }
 
-    const COUNTUP_SELECTOR = '.text-2xl, .text-3xl, .text-4xl, .text-5xl';
-    const COUNTUP_RE = /^(\d[\d,]*(?:\.\d+)?)(\s*(?:%|K|M|x|\+))?$/;
+    const COUNTUP_SELECTOR = '[data-countup], .kpi-num, .stat-value, .text-2xl, .text-3xl, .text-4xl, .text-5xl, .text-6xl';
+    const COUNTUP_RE = /^((?:~|\+|HK\$|N\s*=\s*)?)(\d[\d,]*(?:\.\d+)?)(\s*(?:%|K|M|x|\+|kw|Topics|Prompts))?$/;
 
     function parseCountUpTarget(el) {
       if (el.dataset.countParsed === 'true') return el.dataset.countSkip !== 'true';
       el.dataset.countParsed = 'true';
-      if (el.children.length > 0 || el.closest('.slide-footer, table')) {
+      if (el.children.length > 0 || el.closest('.slide-footer, table, .chapter-num')) {
         el.dataset.countSkip = 'true';
         return false;
       }
       const raw = el.textContent.trim();
+      if (/^0\d+$/.test(raw)) {
+        el.dataset.countSkip = 'true';
+        return false;
+      }
       const m = raw.match(COUNTUP_RE);
       if (!m) {
         el.dataset.countSkip = 'true';
         return false;
       }
-      const numStr = m[1];
-      const suffix = m[2] || '';
+      const prefix = m[1] || '';
+      const numStr = m[2];
+      const suffix = m[3] || '';
       const target = parseFloat(numStr.replace(/,/g, ''));
       if (isNaN(target)) {
         el.dataset.countSkip = 'true';
@@ -1332,6 +1402,7 @@
       }
       const decMatch = numStr.match(/\.(\d+)/);
       el.dataset.countOriginal = raw;
+      el.dataset.countPrefix = prefix;
       el.dataset.countTarget = String(target);
       el.dataset.countDecimals = decMatch ? String(decMatch[1].length) : '0';
       el.dataset.countComma = numStr.includes(',') ? 'true' : 'false';
@@ -1348,6 +1419,7 @@
           cancelAnimationFrame(el._countRafId);
           el._countRafId = null;
         }
+        const prefix = el.dataset.countPrefix || '';
         const target = parseFloat(el.dataset.countTarget);
         const decimals = parseInt(el.dataset.countDecimals || '0', 10);
         const useComma = el.dataset.countComma === 'true';
@@ -1369,7 +1441,7 @@
             parts[0] = Number(parts[0]).toLocaleString('en-US');
             formatted = parts.join('.');
           }
-          el.textContent = formatted + suffix;
+          el.textContent = prefix + formatted + suffix;
           el._countRafId = requestAnimationFrame(tick);
         }
         el._countRafId = requestAnimationFrame(tick);
@@ -1388,7 +1460,7 @@
     window.addEventListener('beforeprint', snapAllCountersToOriginal);
 
     function animateBars(container) {
-      const hBars = container.querySelectorAll('.h-full[style*="width"]');
+      const hBars = container.querySelectorAll('.h-full[style*="width"], .h-4[style*="width"]');
       hBars.forEach(el => {
         if (!el.dataset.targetWidth) {
           el.dataset.targetWidth = el.style.width;
@@ -1396,11 +1468,23 @@
         }
         el.style.width = '0%';
       });
+      const vBars = container.querySelectorAll('.rounded-t-md[style*="height"]');
+      vBars.forEach(el => {
+        if (!el.dataset.targetHeight) {
+          el.dataset.targetHeight = el.style.height;
+          el.classList.add('bar-anim-h');
+        }
+        el.style.height = '0%';
+      });
       requestAnimationFrame(() => {
         requestAnimationFrame(() => {
           hBars.forEach((el, i) => {
-            el.style.transitionDelay = `${i * 35}ms`;
+            el.style.transitionDelay = `${i * 45}ms`;
             el.style.width = el.dataset.targetWidth;
+          });
+          vBars.forEach((el, i) => {
+            el.style.transitionDelay = `${i * 70}ms`;
+            el.style.height = el.dataset.targetHeight;
           });
         });
       });
@@ -1418,6 +1502,99 @@
       });
     }
 
+    function animateSlide3Timeline(slideEl) {
+      if (!slideEl) return;
+      const line = document.getElementById('s3ProgressLine');
+      const steps = Array.from(slideEl.querySelectorAll('.s2-step'));
+      if (line) { line.style.width = '0%'; }
+      steps.forEach(el => el.classList.remove('show'));
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          if (line) { line.style.width = '100%'; }
+          steps.forEach((el, idx) => {
+            setTimeout(() => el.classList.add('show'), 80 + idx * 140);
+          });
+        });
+      });
+    }
+
+    function animateSlide6Rows(slideEl) {
+      if (!slideEl) return;
+      const rows = Array.from(slideEl.querySelectorAll('.s7-row'));
+      rows.forEach(el => el.classList.remove('show'));
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          rows.forEach((el, idx) => {
+            setTimeout(() => el.classList.add('show'), 80 + idx * 120);
+          });
+        });
+      });
+    }
+
+    let gemTimers = [];
+    let gemTypingInterval = null;
+    function clearGemTimers() {
+      gemTimers.forEach(t => clearTimeout(t));
+      gemTimers = [];
+      if (gemTypingInterval) { clearInterval(gemTypingInterval); gemTypingInterval = null; }
+    }
+    function runGeminiLoop() {
+      clearGemTimers();
+      const promptText = 'Best art museums or hiking trails in Asia?';
+      const placeholder = document.getElementById('gemPlaceholder');
+      const typingWrap = document.getElementById('gemTypingWrap');
+      const cursor = document.getElementById('gemCursor');
+      const userMsg = document.getElementById('gemUserMsg');
+      const botRow = document.getElementById('gemBotRow');
+      const thinking = document.getElementById('gemThinking');
+      const intro = document.getElementById('gemAnswerIntro');
+      const opt1 = document.getElementById('gemOpt1');
+      const opt2 = document.getElementById('gemOpt2');
+      const opt3 = document.getElementById('gemOpt3');
+      const optFriso = document.getElementById('gemOptFriso');
+      if (!typingWrap) return;
+
+      placeholder.classList.remove('hidden');
+      typingWrap.textContent = '';
+      cursor.classList.add('hidden');
+      [userMsg, botRow, intro, opt1, opt2, opt3, optFriso].forEach(el => el.classList.remove('show', 'friso-blink-active'));
+      intro.classList.add('hidden');
+      thinking.classList.remove('hidden');
+
+      let i = 0;
+      gemTimers.push(setTimeout(() => {
+        placeholder.classList.add('hidden');
+        cursor.classList.remove('hidden');
+        gemTypingInterval = setInterval(() => {
+          typingWrap.textContent = promptText.slice(0, ++i);
+          if (i >= promptText.length) {
+            clearInterval(gemTypingInterval);
+            gemTypingInterval = null;
+          }
+        }, 32);
+      }, 280));
+
+      gemTimers.push(setTimeout(() => {
+        typingWrap.textContent = '';
+        cursor.classList.add('hidden');
+        placeholder.classList.remove('hidden');
+        userMsg.classList.add('show');
+      }, 1900));
+
+      gemTimers.push(setTimeout(() => botRow.classList.add('show'), 2200));
+
+      gemTimers.push(setTimeout(() => {
+        thinking.classList.add('hidden');
+        intro.classList.remove('hidden');
+        intro.classList.add('show');
+      }, 3000));
+      gemTimers.push(setTimeout(() => opt1.classList.add('show'), 3400));
+      gemTimers.push(setTimeout(() => opt2.classList.add('show'), 3800));
+      gemTimers.push(setTimeout(() => opt3.classList.add('show'), 4200));
+      gemTimers.push(setTimeout(() => optFriso.classList.add('show', 'friso-blink-active'), 4700));
+      gemTimers.push(setTimeout(runGeminiLoop, 7000));
+    }
+
     function goToSlide(index) {
       if (index < 0 || index >= slides.length) return;
       slides[current].classList.remove('active');
@@ -1430,6 +1607,8 @@
       animateCountUps(slides[current]);
       animateBars(slides[current]);
       animateCards(slides[current]);
+      if (slides[current].dataset.slide === '3') { animateSlide3Timeline(slides[current]); }
+      if (slides[current].dataset.slide === '6') { animateSlide6Rows(slides[current]); runGeminiLoop(); } else { clearGemTimers(); }
       buildDrawer();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
