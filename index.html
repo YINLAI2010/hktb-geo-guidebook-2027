@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HKTB 2027 GEO Strategic Proposal - 21-Slide Consolidated Edition</title>
+  <title>HKTB 2027 GEO Strategic Proposal - 25-Slide US &amp; ID Split Edition</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -232,6 +232,17 @@
     .comp-b-table tbody tr:hover {
       background: #FEF2F2;
     }
+    .split-2col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .split-2col { grid-template-columns: 1fr; }
+    }
+    .comp-b-compact th { padding: 6px 10px; font-size: 10.5px; }
+    .comp-b-compact td { padding: 4px 10px; font-size: 10.5px; line-height: 1.25; }
 
     /* Journey Timeline & Cascading Rows */
     .s2-step {
@@ -364,7 +375,7 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>1 / 21</span>
+          <span>1 / 25</span>
         </div>
       </section>
 
@@ -416,7 +427,7 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>2 / 21</span>
+          <span>2 / 25</span>
         </div>
       </section>
 
@@ -434,7 +445,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 s2-timeline">
               <div onclick="goToSlide(3)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
                 <div>
-                  <div class="px-4 py-2.5 bg-[#E1251B] text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 1: GET SEEN</span><span class="text-[10px] opacity-80">Click → S04</span></div>
+                  <div class="px-4 py-2.5 bg-[#E1251B] text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 1: GET SEEN</span><span class="text-[10px] opacity-80">Click -> S04</span></div>
                   <div class="p-4 space-y-2.5">
                     <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Discovery / Mass Market</div>
                     <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
@@ -447,9 +458,9 @@
                 <div class="mx-4 mb-4 p-2.5 rounded-xl bg-red-50 text-[#E1251B] text-[11px] font-black">KPI: Regional Mention Rate (%)</div>
               </div>
 
-              <div onclick="goToSlide(6)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
+              <div onclick="goToSlide(9)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
                 <div>
-                  <div class="px-4 py-2.5 bg-gray-900 text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 2: GET PICKED</span><span class="text-[10px] opacity-80">Click → S07</span></div>
+                  <div class="px-4 py-2.5 bg-gray-900 text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 2: GET PICKED</span><span class="text-[10px] opacity-80">Click -> S10</span></div>
                   <div class="p-4 space-y-2.5">
                     <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Consideration / Competing Cities</div>
                     <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
@@ -462,9 +473,9 @@
                 <div class="mx-4 mb-4 p-2.5 rounded-xl bg-gray-100 text-gray-900 text-[11px] font-black">KPI: Co-Mention Win Rate &amp; Rank</div>
               </div>
 
-              <div onclick="goToSlide(8)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
+              <div onclick="goToSlide(12)" class="s2-step s2-card rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between">
                 <div>
-                  <div class="px-4 py-2.5 bg-[#7F1D1D] text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 3: OWN YOUR MAGIC</span><span class="text-[10px] opacity-80">Click → S09</span></div>
+                  <div class="px-4 py-2.5 bg-[#7F1D1D] text-white font-black text-xs tracking-wider uppercase flex justify-between items-center"><span>STEP 3: OWN YOUR MAGIC</span><span class="text-[10px] opacity-80">Click -> S13</span></div>
                   <div class="p-4 space-y-2.5">
                     <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Unique Strengths &amp; Personas</div>
                     <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
@@ -482,299 +493,198 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>3 / 21</span>
+          <span>3 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 04: STEP 1A COUNTRY LEVEL -->
-      <section class="slide" data-slide="4" data-title="Step 1A: Country Mention Rate">
+      <!-- SLIDE 04: Step 1A (US): Country Mention Rate -->
+      <section class="slide" data-slide="4" data-title="Step 1A (US): Country Mention Rate">
         <div>
-          <div class="eyebrow">01 | STEP 1A: REGIONAL MENTION RATE (COUNTRY LEVEL)</div>
-          <h2 class="slide-title">Step 1A: Country-Level Asia AI Mention Rate (US vs. ID)</h2>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-2">
-            <div class="comp-a-card">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 pb-2 mb-2.5 border-b border-gray-200">US Unbranded Asia Replies (n = 41,558)</div>
-              <div class="space-y-1.5">
-                <div class="comp-a-row"><span class="comp-a-label font-bold">Japan</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:72%;background:#3A3A3A;"></div><span class="comp-a-val">10.85% (4,507)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label font-bold">Thailand</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:58%;background:#4A4A4A;"></div><span class="comp-a-val">8.76% (3,640)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">China</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:40%;background:#5E5E5E;"></div><span class="comp-a-val">5.95% (2,472)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Vietnam</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:26%;background:#737373;"></div><span class="comp-a-val">3.90% (1,619)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">South Korea</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:21%;background:#808080;"></div><span class="comp-a-val">3.09% (1,285)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Singapore</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:15%;background:#8F8F8F;"></div><span class="comp-a-val">2.19% (910)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Taiwan</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:13%;background:#999999;"></div><span class="comp-a-val">1.96% (815)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:11%;background:#E60000;"></div><span class="comp-a-val hk">1.59% (662)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Macau</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:2.5%;background:#9E9E9E;"></div><span class="comp-a-val">0.20% (85)</span></div></div>
-              </div>
-              <div class="mt-2 pt-2 border-t border-dashed border-gray-300 text-[10.5px] text-gray-600 flex justify-between bg-slate-50 px-2.5 py-1.5 rounded">
-                <span><strong>Non-Core / No Major Dest. (of 18):</strong> 56.6% (23,536)</span>
-                <span class="font-bold text-gray-800">At least 1 of 18: 43.4%</span>
-              </div>
-            </div>
-
-            <div class="comp-a-card">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 pb-2 mb-2.5 border-b border-gray-200">ID Unbranded Asia Replies (n = 21,431)</div>
-              <div class="space-y-1.5">
-                <div class="comp-a-row"><span class="comp-a-label font-bold">Japan</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:72%;background:#3A3A3A;"></div><span class="comp-a-val">7.66% (1,641)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label font-bold">China</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:26%;background:#4A4A4A;"></div><span class="comp-a-val">2.70% (578)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Thailand</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:25%;background:#5E5E5E;"></div><span class="comp-a-val">2.59% (555)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Singapore</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:24%;background:#737373;"></div><span class="comp-a-val">2.52% (541)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">South Korea</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:16%;background:#808080;"></div><span class="comp-a-val">1.67% (358)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Vietnam</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:11%;background:#8F8F8F;"></div><span class="comp-a-val">1.11% (237)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:10%;background:#E60000;"></div><span class="comp-a-val hk">1.05% (225)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Taiwan</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:9%;background:#999999;"></div><span class="comp-a-val">0.95% (203)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Macau</span><div class="comp-a-track"><div class="h-full shrink-0" style="width:2.5%;background:#9E9E9E;"></div><span class="comp-a-val">0.19% (40)</span></div></div>
-              </div>
-              <div class="mt-2 pt-2 border-t border-dashed border-gray-300 text-[10.5px] text-gray-600 flex justify-between bg-slate-50 px-2.5 py-1.5 rounded">
-                <span><strong>Non-Core / No Major Dest. (of 18):</strong> 72.0% (15,433)</span>
-                <span class="font-bold text-gray-800">At least 1 of 18: 28.0%</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="mt-2.5 p-3 rounded-xl bg-gray-900 text-white text-[11px] border-l-4 border-l-[#E60000]">
-            <strong>Methodology:</strong> Multi-destination replies are non-exclusive (one reply may cite multiple countries); individual country bars sum to 38.5% (US) / 20.4% (ID) because city-only/other mentions account for the remaining gap.
-          </div>
+          <div class="eyebrow">01 | STEP 1A (US): COUNTRY-LEVEL MENTION RATE</div>
+          <h2 class="slide-title">Step 1A (US): Country-Level Asia AI Mention Rate (n = 41,558)</h2>
+          
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 11 Asian Countries / Territories</div><div class="space-y-1"><div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Japan</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">10.85% (4,507)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Thailand</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:56.5%;background:#464646;"></div><span class="comp-a-val">8.76% (3,640)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">China</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:38.4%;background:#525252;"></div><span class="comp-a-val">5.95% (2,472)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Vietnam</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:25.2%;background:#5E5E5E;"></div><span class="comp-a-val">3.90% (1,619)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">South Korea</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:19.9%;background:#6B6B6B;"></div><span class="comp-a-val">3.09% (1,285)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">India</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:19.7%;background:#787878;"></div><span class="comp-a-val">3.05% (1,268)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Indonesia</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:15.5%;background:#858585;"></div><span class="comp-a-val">2.40% (996)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Philippines</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:14.9%;background:#8F8F8F;"></div><span class="comp-a-val">2.31% (959)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Singapore</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:14.1%;background:#969696;"></div><span class="comp-a-val">2.19% (910)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Taiwan</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:12.6%;background:#9E9E9E;"></div><span class="comp-a-val">1.96% (815)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:10.3%;background:#E60000;"></div><span class="comp-a-val hk">1.59% (662)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Additional Countries &amp; Territories</th><th class="whitespace-nowrap">Replies (%)</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Nepal</td><td class="font-black text-[#E60000] whitespace-nowrap">775 (1.86%)</td></tr><tr><td class="font-bold text-gray-900">Cambodia</td><td class="text-gray-700 whitespace-nowrap">714 (1.72%)</td></tr><tr><td class="font-bold text-gray-900">Sri Lanka</td><td class="text-gray-700 whitespace-nowrap">536 (1.29%)</td></tr><tr><td class="font-bold text-gray-900">Laos</td><td class="text-gray-700 whitespace-nowrap">498 (1.20%)</td></tr><tr><td class="font-bold text-gray-900">Malaysia</td><td class="text-gray-700 whitespace-nowrap">486 (1.17%)</td></tr><tr><td class="font-bold text-gray-900">Myanmar</td><td class="text-gray-700 whitespace-nowrap">251 (0.60%)</td></tr><tr><td class="font-bold text-gray-900">Maldives</td><td class="text-gray-700 whitespace-nowrap">145 (0.35%)</td></tr><tr><td class="font-bold text-gray-900">Turkey</td><td class="text-gray-700 whitespace-nowrap">127 (0.31%)</td></tr><tr><td class="font-bold text-gray-900">Macau</td><td class="text-gray-700 whitespace-nowrap">85 (0.20%)</td></tr><tr><td class="font-bold text-gray-900">UAE / Dubai</td><td class="text-gray-700 whitespace-nowrap">36 (0.09%)</td></tr></tbody></table></div></div>
+          <div class="mt-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-700">Mentions are non-exclusive (one reply may cite multiple countries).</div>
         </div>
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>4 / 21</span>
+          <span>4 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 05: STEP 1B CITY LEVEL -->
-      <section class="slide" data-slide="5" data-title="Step 1B: City &amp; Landmark Check">
+      <!-- SLIDE 05: Step 1A (ID): Country Mention Rate -->
+      <section class="slide" data-slide="5" data-title="Step 1A (ID): Country Mention Rate">
         <div>
-          <div class="eyebrow">01 | STEP 1B: REGIONAL MENTION RATE (CITY LEVEL)</div>
-          <h2 class="slide-title">Step 1B: City/Island Mention Rate &amp; Landmark Methodology Check</h2>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-2">
-            <div class="comp-a-card">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 pb-1.5 mb-2 border-b border-gray-200">US City / Island Level (n = 41,558)</div>
-              <div class="space-y-1">
-                <div class="comp-a-row"><span class="comp-a-label font-bold">Bangkok</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:72%;background:#3A3A3A;"></div><span class="comp-a-val">4.71% (1,958)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label font-bold">Tokyo</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:63%;background:#4A4A4A;"></div><span class="comp-a-val">4.15% (1,723)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Seoul</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:41%;background:#5E5E5E;"></div><span class="comp-a-val">2.69% (1,118)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Bali</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:40%;background:#6B6B6B;"></div><span class="comp-a-val">2.61% (1,083)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Singapore</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:33%;background:#787878;"></div><span class="comp-a-val">2.19% (910)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Kyoto</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:25%;background:#858585;"></div><span class="comp-a-val">1.61% (671)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:24%;background:#E60000;"></div><span class="comp-a-val hk">1.59% (662)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Osaka</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:17%;background:#8F8F8F;"></div><span class="comp-a-val">1.14% (472)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Taipei</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:16%;background:#969696;"></div><span class="comp-a-val">1.09% (453)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Beijing</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:13%;background:#9E9E9E;"></div><span class="comp-a-val">0.89% (371)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Shanghai</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:11%;background:#9E9E9E;"></div><span class="comp-a-val">0.74% (307)</span></div></div>
-              </div>
-            </div>
-
-            <div class="comp-a-card">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 pb-1.5 mb-2 border-b border-gray-200">ID City / Island Level (n = 21,431)</div>
-              <div class="space-y-1">
-                <div class="comp-a-row"><span class="comp-a-label font-bold">Bali</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:72%;background:#3A3A3A;"></div><span class="comp-a-val">7.60% (1,628)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label font-bold">Singapore</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:24%;background:#4A4A4A;"></div><span class="comp-a-val">2.52% (541)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Tokyo</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:21%;background:#5E5E5E;"></div><span class="comp-a-val">2.20% (472)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Bangkok</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:12%;background:#737373;"></div><span class="comp-a-val">1.26% (269)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:10%;background:#E60000;"></div><span class="comp-a-val hk">1.05% (225)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Osaka</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:6.5%;background:#858585;"></div><span class="comp-a-val">0.65% (140)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Taipei</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:4.5%;background:#8F8F8F;"></div><span class="comp-a-val">0.44% (95)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Kyoto</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:4%;background:#969696;"></div><span class="comp-a-val">0.41% (88)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Seoul</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:3.5%;background:#9E9E9E;"></div><span class="comp-a-val">0.36% (77)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Shanghai</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:3.3%;background:#9E9E9E;"></div><span class="comp-a-val">0.35% (75)</span></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Beijing</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:2.5%;background:#9E9E9E;"></div><span class="comp-a-val">0.24% (51)</span></div></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 mt-2 text-[11px]">
-            <div class="md:col-span-7 p-2.5 rounded-xl bg-gray-50 border border-gray-200 text-gray-800">
-              <strong>Key Insight:</strong> At city level, HK (1.59%) beats Taipei (1.09%), Osaka (1.14%), Beijing (0.89%) &amp; Shanghai (0.74%) in US; Bali (7.60%) &amp; SG (2.52%) lead ID.
-            </div>
-            <div class="md:col-span-5 p-2.5 rounded-xl bg-gray-900 text-white">
-              <strong class="text-red-300">Landmark Check:</strong> Naming HK landmarks without "Hong Kong" adds only <strong>60 rows (US)</strong> &amp; <strong>7 rows (ID)</strong>.
-            </div>
-          </div>
-          <div class="mt-2 px-3 py-2 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-600">
-            <strong>Reconciliation:</strong> City bars represent non-exclusive % of total replies (n = 41,558 US / 21,431 ID). Remaining share consists of country-only mentions, unlisted destinations, generic travel advice, and noise (56.6% US / 72.0% ID contain none of the 18 major countries/cities).
-          </div>
+          <div class="eyebrow">01 | STEP 1A (ID): COUNTRY-LEVEL MENTION RATE</div>
+          <h2 class="slide-title">Step 1A (ID): Country-Level Asia AI Mention Rate (n = 21,431)</h2>
+          
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 10 Asian Countries / Territories</div><div class="space-y-1.5"><div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Indonesia</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">16.82% (3,604)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Japan</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:31.9%;background:#464646;"></div><span class="comp-a-val">7.66% (1,641)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">China</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:11.2%;background:#525252;"></div><span class="comp-a-val">2.70% (578)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Thailand</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:10.8%;background:#5E5E5E;"></div><span class="comp-a-val">2.59% (555)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Singapore</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:10.5%;background:#6B6B6B;"></div><span class="comp-a-val">2.52% (541)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">South Korea</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:7.0%;background:#787878;"></div><span class="comp-a-val">1.67% (358)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Malaysia</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:6.8%;background:#858585;"></div><span class="comp-a-val">1.63% (350)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Vietnam</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:4.6%;background:#8F8F8F;"></div><span class="comp-a-val">1.11% (237)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:4.5%;background:#E60000;"></div><span class="comp-a-val hk">1.08% (232)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Taiwan</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:4.0%;background:#9E9E9E;"></div><span class="comp-a-val">0.95% (203)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Additional Countries &amp; Territories</th><th class="whitespace-nowrap">Replies (%)</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Turkey</td><td class="font-black text-[#E60000] whitespace-nowrap">116 (0.54%)</td></tr><tr><td class="font-bold text-gray-900">India</td><td class="text-gray-700 whitespace-nowrap">88 (0.41%)</td></tr><tr><td class="font-bold text-gray-900">Philippines</td><td class="text-gray-700 whitespace-nowrap">76 (0.35%)</td></tr><tr><td class="font-bold text-gray-900">Laos</td><td class="text-gray-700 whitespace-nowrap">71 (0.33%)</td></tr><tr><td class="font-bold text-gray-900">Cambodia</td><td class="text-gray-700 whitespace-nowrap">70 (0.33%)</td></tr><tr><td class="font-bold text-gray-900">UAE / Dubai</td><td class="text-gray-700 whitespace-nowrap">53 (0.25%)</td></tr><tr><td class="font-bold text-gray-900">Maldives</td><td class="text-gray-700 whitespace-nowrap">50 (0.23%)</td></tr><tr><td class="font-bold text-gray-900">Macau</td><td class="text-gray-700 whitespace-nowrap">46 (0.21%)</td></tr><tr><td class="font-bold text-gray-900">Myanmar</td><td class="text-gray-700 whitespace-nowrap">45 (0.21%)</td></tr><tr><td class="font-bold text-gray-900">Nepal</td><td class="text-gray-700 whitespace-nowrap">33 (0.15%)</td></tr><tr><td class="font-bold text-gray-900">Sri Lanka</td><td class="text-gray-700 whitespace-nowrap">6 (0.03%)</td></tr></tbody></table></div></div>
+          <div class="mt-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-700">Mentions are non-exclusive (Indonesia includes domestic travel queries within the ID dataset).</div>
         </div>
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>5 / 21</span>
+          <span>5 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 06: NEW - STEP 1C OBJECTIVE GAPS -->
-      <section class="slide" data-slide="6" data-title="Step 1C: Objective Experience Gaps">
+      <!-- SLIDE 06: Step 1B (US): City Mention Rate -->
+      <section class="slide" data-slide="6" data-title="Step 1B (US): City Mention Rate">
         <div>
-          <div class="eyebrow">01 | STEP 1C: OBJECTIVE EXPERIENCE GAPS (US UNBRANDED)</div>
-          <h2 class="slide-title">Step 1C: Generic / Objective Experience Gaps (US Unbranded Dataset)</h2>
-          <p class="slide-subtitle">Pure experience prompts without any destination name - showing where AI omits HK even in non-branded searches</p>
-
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mt-2">
-            <div class="lg:col-span-7 comp-a-card flex flex-col justify-center">
-              <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-gray-900 pb-2 mb-3 border-b border-gray-200">
-                <span class="w-2.5 h-2.5 rounded-full bg-[#E60000] animate-pulse"></span>
-                <span>US Unbranded Experience Prompts (No Destination Name)</span>
-              </div>
-              <div class="space-y-2.5">
-                <div class="comp-a-row s7-row">
-                  <span class="comp-a-label">Art / Museum</span>
-                  <div class="comp-a-track"><div class="h-full shrink-0" style="width:66%;background:#3A3A3A;"></div><span class="comp-a-val">107 rows | HK: 0</span></div>
-                </div>
-                <div class="comp-a-row s7-row">
-                  <span class="comp-a-label">Hiking / Trails</span>
-                  <div class="comp-a-track"><div class="h-full shrink-0" style="width:32%;background:#5E5E5E;"></div><span class="comp-a-val">52 rows | HK: 0</span></div>
-                </div>
-                <div class="comp-a-row s7-row">
-                  <span class="comp-a-label hk">Theme Park / Disneyland</span>
-                  <div class="comp-a-track"><div class="h-full shrink-0" style="width:15%;background:#E60000;"></div><span class="comp-a-val hk">23 rows | HK: 5 (21.7%)</span></div>
-                </div>
-                <div class="comp-a-row s7-row">
-                  <span class="comp-a-label">Night Market / Street Food</span>
-                  <div class="comp-a-track"><div class="h-full shrink-0" style="width:5%;background:#858585;"></div><span class="comp-a-val">7 rows | HK: 0</span></div>
-                </div>
-                <div class="comp-a-row s7-row">
-                  <span class="comp-a-label" title="Aquarium / Fire Dragon / CNY / Wine &amp; Dine">Aquarium / CNY / Wine &amp; Dine</span>
-                  <div class="comp-a-track"><div class="h-full shrink-0" style="width:1%;background:#9E9E9E;"></div><span class="comp-a-val">0 rows | HK mentioned: 0</span></div>
-                </div>
-              </div>
-              <div class="mt-3 pt-2.5 border-t border-dashed border-gray-300 bg-slate-50 rounded-lg px-3 py-2 text-[10.5px] text-gray-700 flex flex-wrap justify-between gap-2">
-                <span><strong>Sum of 5 Objective Buckets:</strong> 189 rows (0.45%)</span>
-                <span><strong>All Other Unbranded Prompts:</strong> 41,369 rows (99.55% of n=41,558)</span>
-              </div>
-            </div>
-
-            <div class="lg:col-span-5 rounded-2xl bg-[#131314] text-white p-4 flex flex-col justify-between border border-gray-800 shadow-lg">
-              <div>
-                <div class="flex items-center justify-between text-[10px] font-bold text-gray-400 pb-2 border-b border-gray-800">
-                  <span>AI DISCOVERY SIMULATOR (UNBRANDED)</span>
-                  <span class="px-2 py-0.5 rounded bg-[#E1251B]/20 text-red-300">LIVE GAP DEMO</span>
-                </div>
-                <div class="mt-3 space-y-2.5 text-[11px] min-h-[168px]">
-                  <div id="gemUserMsg" class="gem-step flex justify-end">
-                    <div class="bg-[#282a2c] text-gray-100 px-3 py-1.5 rounded-2xl rounded-tr-sm max-w-[88%]">Best art museums or hiking trails in Asia?</div>
-                  </div>
-                  <div id="gemBotRow" class="gem-step flex items-start gap-2">
-                    <span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-300 flex items-center justify-center text-[10px] font-black shrink-0">AI</span>
-                    <div class="space-y-1.5 flex-1">
-                      <div id="gemThinking" class="flex items-center gap-1 py-1"><span class="gem-dot"></span><span class="gem-dot"></span><span class="gem-dot"></span></div>
-                      <div id="gemAnswerIntro" class="gem-step hidden text-gray-300 font-semibold">Top recommended destinations:</div>
-                      <div id="gemOpt1" class="gem-step px-2.5 py-1 rounded-lg bg-[#1e1f20] text-gray-200">1. Tokyo &amp; Kyoto (Mori Art, Fushimi Inari)</div>
-                      <div id="gemOpt2" class="gem-step px-2.5 py-1 rounded-lg bg-[#1e1f20] text-gray-200">2. Singapore (National Gallery, MacRitchie)</div>
-                      <div id="gemOpt3" class="gem-step px-2.5 py-1 rounded-lg bg-[#1e1f20] text-gray-200">3. Bali &amp; Chiang Mai (Ubud, Doi Suthep)</div>
-                      <div id="gemOptFriso" class="gem-step px-2.5 py-1 rounded-lg bg-red-950/50 border border-red-900/60 text-gray-400 italic">Hong Kong - 0 mentions (0/107 Art, 0/52 Hiking)</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="mt-2 pt-2 border-t border-gray-800">
-                <div class="bg-[#1e1f20] rounded-xl px-3 py-1.5 text-[11px] text-gray-400 flex items-center justify-between mb-2">
-                  <div><span id="gemPlaceholder">Ask AI about Asia travel...</span><span id="gemTypingWrap" class="text-gray-100"></span><span id="gemCursor" class="gem-cursor hidden"></span></div>
-                  <span class="text-gray-500 text-[10px]">↵</span>
-                </div>
-                <div class="text-[10.5px] text-red-300 font-semibold">Proactive Content Mandate: Niche/festival topics (0 organic prompts) require proactive structured hubs.</div>
-              </div>
-            </div>
-          </div>
+          <div class="eyebrow">01 | STEP 1B (US): CITY / ISLAND MENTION RATE</div>
+          <h2 class="slide-title">Step 1B (US): City / Island Mention Rate &amp; Landmark Check (n = 41,558)</h2>
+          
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 11 Cities / Islands</div><div class="space-y-1"><div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label font-bold">Bangkok</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">4.71% (1,958)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label font-bold">Tokyo</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:61.7%;background:#464646;"></div><span class="comp-a-val">4.15% (1,723)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Seoul</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:40.0%;background:#525252;"></div><span class="comp-a-val">2.69% (1,118)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Bali</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:38.8%;background:#5E5E5E;"></div><span class="comp-a-val">2.61% (1,083)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Singapore</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:32.5%;background:#6B6B6B;"></div><span class="comp-a-val">2.19% (910)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Ho Chi Minh City</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:24.4%;background:#787878;"></div><span class="comp-a-val">1.64% (681)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Kyoto</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:23.9%;background:#858585;"></div><span class="comp-a-val">1.61% (671)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:23.6%;background:#E60000;"></div><span class="comp-a-val hk">1.59% (662)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Osaka</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:16.9%;background:#969696;"></div><span class="comp-a-val">1.14% (472)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Phuket</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:16.9%;background:#9E9E9E;"></div><span class="comp-a-val">1.14% (472)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label">Taipei</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:16.2%;background:#A6A6A6;"></div><span class="comp-a-val">1.09% (453)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Next 11 Cities / Islands</th><th class="whitespace-nowrap">Replies (%)</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Beijing</td><td class="font-black text-[#E60000] whitespace-nowrap">371 (0.89%)</td></tr><tr><td class="font-bold text-gray-900">Shanghai</td><td class="text-gray-700 whitespace-nowrap">307 (0.74%)</td></tr><tr><td class="font-bold text-gray-900">Chiang Mai</td><td class="text-gray-700 whitespace-nowrap">231 (0.56%)</td></tr><tr><td class="font-bold text-gray-900">Hanoi</td><td class="text-gray-700 whitespace-nowrap">214 (0.51%)</td></tr><tr><td class="font-bold text-gray-900">Manila</td><td class="text-gray-700 whitespace-nowrap">153 (0.37%)</td></tr><tr><td class="font-bold text-gray-900">Delhi</td><td class="text-gray-700 whitespace-nowrap">146 (0.35%)</td></tr><tr><td class="font-bold text-gray-900">Siem Reap</td><td class="text-gray-700 whitespace-nowrap">120 (0.29%)</td></tr><tr><td class="font-bold text-gray-900">Penang</td><td class="text-gray-700 whitespace-nowrap">109 (0.26%)</td></tr><tr><td class="font-bold text-gray-900">Busan</td><td class="text-gray-700 whitespace-nowrap">89 (0.21%)</td></tr><tr><td class="font-bold text-gray-900">Kuala Lumpur</td><td class="text-gray-700 whitespace-nowrap">80 (0.19%)</td></tr><tr><td class="font-bold text-gray-900">Jakarta</td><td class="text-gray-700 whitespace-nowrap">72 (0.17%)</td></tr></tbody></table></div></div>
+          <div class="mt-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-700"><strong>Landmark Check (no "HK" text):</strong> +60 rows (mostly Disneyland / theme parks).</div>
         </div>
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>6 / 21</span>
+          <span>6 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 07: STEP 2 DEMAND BREAKDOWN -->
-      <section class="slide" data-slide="7" data-title="Step 2: Experience vs. Logistics">
+      <!-- SLIDE 07: Step 1B (ID): City Mention Rate -->
+      <section class="slide" data-slide="7" data-title="Step 1B (ID): City Mention Rate">
         <div>
-          <div class="eyebrow">02 | STEP 2: DEMAND BREAKDOWN &amp; COMPETING CITIES</div>
-          <h2 class="slide-title">Experience vs. Logistics: Answering What Drives the "Missing 70%" of HK Prompts</h2>
-          <p class="slide-subtitle">HK-Explicit Branded Prompts: US n = 9,894 unique | ID n = 957 unique (non-exclusive buckets; ID raw dataset had 10,873 unique prompts, 8.8% naming HK)</p>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <!-- Component A: Top 6 Experience Themes (Stacked Dual Bars US vs ID) -->
-            <div class="comp-a-card">
-              <div class="flex items-center justify-between pb-2 mb-2 border-b border-gray-200">
-                <span class="text-xs font-black uppercase tracking-wider text-gray-900">Top 6 Experience Themes (US vs. ID Share)</span>
-                <div class="flex items-center gap-3 text-[10px] font-bold">
-                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#3A3A3A] inline-block"></span>US (n=9,894)</span>
-                  <span class="inline-flex items-center gap-1 text-[#E60000]"><span class="w-2.5 h-2.5 bg-[#E60000] inline-block"></span>ID (n=957)</span>
-                </div>
-              </div>
-              <div class="space-y-1.5">
-                <div class="comp-a-row"><span class="comp-a-label">Attractions / Parks</span><div class="flex-1 space-y-0.5"><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:45%;background:#3A3A3A;"></div><span class="comp-a-val text-[10px]">3.8% (376)</span></div><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:70%;background:#E60000;"></div><span class="comp-a-val hk text-[10px]">5.9% (56)</span></div></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Food &amp; Drink / Halal</span><div class="flex-1 space-y-0.5"><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:42%;background:#4A4A4A;"></div><span class="comp-a-val text-[10px]">3.5% (350)</span></div><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:25%;background:#E60000;"></div><span class="comp-a-val hk text-[10px]">2.1% (20)</span></div></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Arts / Museums</span><div class="flex-1 space-y-0.5"><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:20%;background:#5E5E5E;"></div><span class="comp-a-val text-[10px]">1.7% (164)</span></div><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:54%;background:#E60000;"></div><span class="comp-a-val hk text-[10px]">4.5% (43)</span></div></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Outdoors / Hikes</span><div class="flex-1 space-y-0.5"><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:19%;background:#737373;"></div><span class="comp-a-val text-[10px]">1.6% (159)</span></div><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:52%;background:#E60000;"></div><span class="comp-a-val hk text-[10px]">4.4% (42)</span></div></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Shopping</span><div class="flex-1 space-y-0.5"><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:20%;background:#858585;"></div><span class="comp-a-val text-[10px]">1.7% (166)</span></div><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:18%;background:#E60000;"></div><span class="comp-a-val hk text-[10px]">1.5% (14)</span></div></div></div>
-                <div class="comp-a-row"><span class="comp-a-label">Events / Festivals</span><div class="flex-1 space-y-0.5"><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:6%;background:#9E9E9E;"></div><span class="comp-a-val text-[10px]">0.5% (50)</span></div><div class="comp-a-track" style="height:13px;"><div class="h-full shrink-0" style="width:1%;background:#E60000;"></div><span class="comp-a-val hk text-[10px]">0.0% (0)</span></div></div></div>
-              </div>
-            </div>
-
-            <!-- Component B: Rounded Red/Navy Table for Practical & Logistics -->
-            <div class="comp-b-wrap flex flex-col justify-between">
-              <table class="comp-b-table text-[11px]">
-                <thead>
-                  <tr>
-                    <th class="py-2.5 px-3">Practical &amp; Logistics ("Missing 70%")</th>
-                    <th class="py-2.5 px-3 whitespace-nowrap">US (n=9,894)</th>
-                    <th class="py-2.5 px-3 whitespace-nowrap">ID (n=957)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td class="py-2 px-3 font-bold text-gray-900">Flights / Airport / Transit</td>
-                    <td class="py-2 px-3 font-black text-[#E60000]">1,167 (11.8%)</td>
-                    <td class="py-2 px-3 font-bold text-gray-800">73 (7.6%)</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2 px-3 font-bold text-gray-900">Hotels / Accommodation</td>
-                    <td class="py-2 px-3 font-black text-[#E60000]">680 (6.9%)</td>
-                    <td class="py-2 px-3 text-gray-700">32 (3.3%)</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2 px-3 font-bold text-gray-900">Visa / Safety / Practical</td>
-                    <td class="py-2 px-3 font-black text-[#E60000]">617 (6.2%)</td>
-                    <td class="py-2 px-3 font-black text-[#E60000]">83 (8.7%)</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2 px-3 font-bold text-gray-900">Itinerary / Multi-day / Best Time</td>
-                    <td class="py-2 px-3 font-black text-[#E60000]">489 (4.9%)</td>
-                    <td class="py-2 px-3 font-black text-[#E60000]">92 (9.6%)</td>
-                  </tr>
-                  <tr class="bg-slate-100 border-t-2 border-gray-300">
-                    <td class="py-2 px-3 font-black text-gray-900">Total Tracked (Exp. + Logistics)*</td>
-                    <td class="py-2 px-3 font-black text-gray-900">4,218 (42.6%)</td>
-                    <td class="py-2 px-3 font-black text-gray-900">455 (47.5%)</td>
-                  </tr>
-                  <tr class="bg-slate-50">
-                    <td class="py-2 px-3 font-semibold text-gray-600">Other / General HK Branded Queries</td>
-                    <td class="py-2 px-3 font-semibold text-gray-600">~5,676 (~57.4%)</td>
-                    <td class="py-2 px-3 font-semibold text-gray-600">~502 (~52.5%)</td>
-                  </tr>
-                </tbody>
-              </table>
-              <div class="px-3 py-2 bg-gray-50 border-t border-gray-200 text-[10px] text-gray-600 leading-snug">
-                *Buckets are non-exclusive (one prompt may hit both Experience &amp; Logistics). Total base: US n = 9,894 | ID n = 957 HK-explicit unique prompts.
-              </div>
-            </div>
-          </div>
-
-          <div class="mt-3 p-3.5 rounded-2xl bg-gray-900 text-white border-l-4 border-l-[#E60000]">
-            <div class="text-[11px] font-black uppercase tracking-wider text-red-300">STEP 2: GET PICKED - US COMPETING CITIES CO-MENTIONS IN HK COMPARISON QUERIES</div>
-            <div class="text-sm font-black mt-0.5">Singapore (15) &gt; Macau (12) &gt; Taipei / Taiwan (9) &gt; Shanghai (5) &gt; Beijing (4) &gt; Tokyo (1) / Bangkok (1)</div>
-          </div>
+          <div class="eyebrow">01 | STEP 1B (ID): CITY / ISLAND MENTION RATE</div>
+          <h2 class="slide-title">Step 1B (ID): City / Island Mention Rate &amp; Landmark Check (n = 21,431)</h2>
+          
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 11 Cities / Islands</div><div class="space-y-1"><div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Bali</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">7.60% (1,628)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Jakarta</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:39.9%;background:#464646;"></div><span class="comp-a-val">4.33% (928)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Singapore</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:23.2%;background:#525252;"></div><span class="comp-a-val">2.52% (541)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Tokyo</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:20.3%;background:#5E5E5E;"></div><span class="comp-a-val">2.20% (472)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Yogyakarta</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:15.7%;background:#6B6B6B;"></div><span class="comp-a-val">1.70% (364)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Bangkok</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:11.6%;background:#787878;"></div><span class="comp-a-val">1.26% (269)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label hk">Hong Kong</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:9.9%;background:#E60000;"></div><span class="comp-a-val hk">1.08% (232)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Osaka</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:6.0%;background:#8F8F8F;"></div><span class="comp-a-val">0.65% (140)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Kuala Lumpur</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:4.6%;background:#969696;"></div><span class="comp-a-val">0.50% (107)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Taipei</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:4.1%;background:#9E9E9E;"></div><span class="comp-a-val">0.44% (95)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label">Kyoto</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:3.8%;background:#A6A6A6;"></div><span class="comp-a-val">0.41% (88)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Next 11 Cities / Islands</th><th class="whitespace-nowrap">Replies (%)</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Seoul</td><td class="font-black text-[#E60000] whitespace-nowrap">77 (0.36%)</td></tr><tr><td class="font-bold text-gray-900">Shanghai</td><td class="text-gray-700 whitespace-nowrap">75 (0.35%)</td></tr><tr><td class="font-bold text-gray-900">Beijing</td><td class="text-gray-700 whitespace-nowrap">51 (0.24%)</td></tr><tr><td class="font-bold text-gray-900">Dubai</td><td class="text-gray-700 whitespace-nowrap">51 (0.24%)</td></tr><tr><td class="font-bold text-gray-900">Fukuoka</td><td class="text-gray-700 whitespace-nowrap">47 (0.22%)</td></tr><tr><td class="font-bold text-gray-900">Phuket</td><td class="text-gray-700 whitespace-nowrap">40 (0.19%)</td></tr><tr><td class="font-bold text-gray-900">Guangzhou</td><td class="text-gray-700 whitespace-nowrap">38 (0.18%)</td></tr><tr><td class="font-bold text-gray-900">Shenzhen</td><td class="text-gray-700 whitespace-nowrap">37 (0.17%)</td></tr><tr><td class="font-bold text-gray-900">Hanoi</td><td class="text-gray-700 whitespace-nowrap">35 (0.16%)</td></tr><tr><td class="font-bold text-gray-900">Jeju</td><td class="text-gray-700 whitespace-nowrap">33 (0.15%)</td></tr><tr><td class="font-bold text-gray-900">Busan</td><td class="text-gray-700 whitespace-nowrap">31 (0.14%)</td></tr></tbody></table></div></div>
+          <div class="mt-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-700"><strong>Landmark Check (no "HK" text):</strong> +7 rows.</div>
         </div>
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>7 / 21</span>
+          <span>7 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 08: NEW - BRANDED HK SENTIMENT SNAPSHOT -->
-      <section class="slide" data-slide="8" data-title="Branded HK Sentiment Snapshot">
+      <!-- SLIDE 12: Step 1C (US): Objective Gaps -->
+      <section class="slide" data-slide="12" data-title="Step 1C (US): Objective Gaps">
+        <div>
+          <div class="eyebrow">01 | STEP 1C (US): OBJECTIVE EXPERIENCE GAPS</div>
+          <h2 class="slide-title">Step 1C (US): Generic / Objective Experience Gaps (Unbranded, n = 41,558)</h2>
+          <p class="slide-subtitle mb-2">Pure experience prompts without any destination name in the US unbranded dataset</p>
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">US Pure Experience Prompts</div><div class="space-y-2.5"><div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label font-bold">Art / Museum</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">107 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label font-bold">Hiking / Trails</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:34.0%;background:#464646;"></div><span class="comp-a-val">52 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label hk">Theme Park / Disneyland</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:15.0%;background:#E60000;"></div><span class="comp-a-val hk">23 rows (HK: 5 / 21.7%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label">Night Market / Street Food</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:4.6%;background:#5E5E5E;"></div><span class="comp-a-val">7 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label">Aquarium / Fire Dragon / CNY</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:1.0%;background:#6B6B6B;"></div><span class="comp-a-val">0 rows (HK: 0)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Objective Bucket</th><th class="whitespace-nowrap">Rows</th><th class="whitespace-nowrap">HK Mention</th><th class="whitespace-nowrap">Priority</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Art / Museum</td><td class="text-gray-700 whitespace-nowrap">107</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q1 Push</td></tr><tr><td class="font-bold text-gray-900">Hiking / Trails</td><td class="text-gray-700 whitespace-nowrap">52</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q4 Push</td></tr><tr><td class="font-bold text-gray-900">Theme Park / Disneyland</td><td class="text-gray-700 whitespace-nowrap">23</td><td class="text-gray-700 whitespace-nowrap">5 (21.7%)</td><td class="text-gray-700 whitespace-nowrap">Defend Core</td></tr><tr><td class="font-bold text-gray-900">Night Market / Street Food</td><td class="text-gray-700 whitespace-nowrap">7</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Always-On</td></tr><tr><td class="font-bold text-gray-900">Aquarium / Fire Dragon / CNY / Wine &amp; Dine</td><td class="text-gray-700 whitespace-nowrap">0</td><td class="text-gray-700 whitespace-nowrap">0</td><td class="text-gray-700 whitespace-nowrap">Proactive Hub</td></tr></tbody></table></div></div>
+          <div class="mt-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-700">Niche &amp; festival terms generate 0 organic prompts in US unbranded - requires proactive structured content.</div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>8 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 13: Step 1C (ID): Objective Gaps -->
+      <section class="slide" data-slide="13" data-title="Step 1C (ID): Objective Gaps">
+        <div>
+          <div class="eyebrow">01 | STEP 1C (ID): OBJECTIVE EXPERIENCE GAPS</div>
+          <h2 class="slide-title">Step 1C (ID): Generic / Objective Experience Gaps (Unbranded, n = 21,431)</h2>
+          <p class="slide-subtitle mb-2">Pure experience prompts without any destination name in the Indonesia unbranded dataset</p>
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">ID Pure Experience Prompts</div><div class="space-y-2"><div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label font-bold">Hiking / Trails (Hiking / Gunung)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">180 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label hk">Theme Park (Taman Bermain)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:26.4%;background:#E60000;"></div><span class="comp-a-val hk">68 rows (HK: 8 / 11.8%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Festival / CNY (Imlek / Festival)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:17.5%;background:#525252;"></div><span class="comp-a-val">45 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Art / Museum (Seni / Museum)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:5.4%;background:#5E5E5E;"></div><span class="comp-a-val">14 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Aquarium (Akuarium)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:4.7%;background:#6B6B6B;"></div><span class="comp-a-val">12 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Night Market (Pasar Malam)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:1.6%;background:#787878;"></div><span class="comp-a-val">4 rows (HK: 0)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Objective Bucket</th><th class="whitespace-nowrap">Rows</th><th class="whitespace-nowrap">HK Mention</th><th class="whitespace-nowrap">Priority</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Hiking / Trails</td><td class="text-gray-700 whitespace-nowrap">180</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q4 Push</td></tr><tr><td class="font-bold text-gray-900">Theme Park / Disneyland</td><td class="text-gray-700 whitespace-nowrap">68</td><td class="text-gray-700 whitespace-nowrap">8 (11.8%)</td><td class="text-gray-700 whitespace-nowrap">Defend Core</td></tr><tr><td class="font-bold text-gray-900">Festival / CNY / Wine &amp; Dine</td><td class="text-gray-700 whitespace-nowrap">45</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q1 / Q2 Hook</td></tr><tr><td class="font-bold text-gray-900">Art / Museum</td><td class="text-gray-700 whitespace-nowrap">14</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q1 Push</td></tr><tr><td class="font-bold text-gray-900">Aquarium</td><td class="text-gray-700 whitespace-nowrap">12</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Ocean Park Push</td></tr><tr><td class="font-bold text-gray-900">Night Market / Street Food</td><td class="text-gray-700 whitespace-nowrap">4</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Always-On</td></tr></tbody></table></div></div>
+          
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>9 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 14: Step 2 (US): Full Demand Breakdown -->
+      <section class="slide" data-slide="14" data-title="Step 2 (US): Full Demand Breakdown">
+        <div>
+          <div class="eyebrow">02 | STEP 2 (US): BRANDED HK FULL DEMAND BREAKDOWN</div>
+          <h2 class="slide-title">Step 2 (US): Branded HK Full Demand Breakdown (n = 9,894 Unique Prompts)</h2>
+          
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">US Experience Themes</div><div class="space-y-2.5"><div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label hk">Attractions / Parks</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:70.0%;background:#E60000;"></div><span class="comp-a-val hk">376 (3.8%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label font-bold">Food & Drink</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:65.2%;background:#464646;"></div><span class="comp-a-val">350 (3.5%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Shopping</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:30.9%;background:#525252;"></div><span class="comp-a-val">166 (1.7%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Arts / Museums / Culture</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:30.5%;background:#5E5E5E;"></div><span class="comp-a-val">164 (1.7%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Outdoors / Hikes / Islands</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:29.6%;background:#6B6B6B;"></div><span class="comp-a-val">159 (1.6%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Events / Festivals</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:9.3%;background:#787878;"></div><span class="comp-a-val">50 (0.5%)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">US Practical, Logistics &amp; Planning</th><th class="whitespace-nowrap">Prompts (%)</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Flights / Airfare</td><td class="font-black text-[#E60000] whitespace-nowrap">1,112 (11.2%)</td></tr><tr><td class="font-bold text-gray-900">Hotels / Where to Stay</td><td class="text-gray-700 whitespace-nowrap">961 (9.7%)</td></tr><tr><td class="font-bold text-gray-900">Cross-border (SZ / GZ / Macau / China)</td><td class="text-gray-700 whitespace-nowrap">605 (6.1%)</td></tr><tr><td class="font-bold text-gray-900">Airport / Layover / Transit</td><td class="text-gray-700 whitespace-nowrap">414 (4.2%)</td></tr><tr><td class="font-bold text-gray-900">Weather / Packing / Climate</td><td class="text-gray-700 whitespace-nowrap">398 (4.0%)</td></tr><tr><td class="font-bold text-gray-900">Districts (TST / Central / Kowloon / Lantau)</td><td class="text-gray-700 whitespace-nowrap">319 (3.2%)</td></tr><tr><td class="font-bold text-gray-900">Local Transport (MTR / Octopus / Bus / Ferry)</td><td class="text-gray-700 whitespace-nowrap">262 (2.6%)</td></tr><tr><td class="font-bold text-gray-900">Visa / Entry / Passport</td><td class="text-gray-700 whitespace-nowrap">231 (2.3%)</td></tr><tr><td class="font-bold text-gray-900">Cost / Budget / Currency / SIM</td><td class="text-gray-700 whitespace-nowrap">209 (2.1%)</td></tr><tr><td class="font-bold text-gray-900">Tour Packages / Agencies / Cruise</td><td class="text-gray-700 whitespace-nowrap">132 (1.3%)</td></tr><tr><td class="font-bold text-gray-900">Itinerary / Multi-day / Best Time</td><td class="text-gray-700 whitespace-nowrap">69 (0.7%)</td></tr><tr><td class="font-bold text-gray-900">Safety / Health / Advisory</td><td class="text-gray-700 whitespace-nowrap">30 (0.3%)</td></tr></tbody></table></div></div>
+          <div class="mt-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-700"><strong>Competing Cities (US Comparison Queries):</strong> Singapore (15) &gt; Macau (12) &gt; Taipei/Taiwan (9) &gt; Shanghai (5) &gt; Beijing (4) &gt; Tokyo (1) / Bangkok (1).</div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>10 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 15: Step 2 (ID): Full Demand Breakdown -->
+      <section class="slide" data-slide="15" data-title="Step 2 (ID): Full Demand Breakdown">
+        <div>
+          <div class="eyebrow">02 | STEP 2 (ID): BRANDED HK FULL DEMAND BREAKDOWN</div>
+          <h2 class="slide-title">Step 2 (ID): Branded HK Full Demand Breakdown (n = 957 Unique Prompts)</h2>
+          
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">ID Experience Themes</div><div class="space-y-2.5"><div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label hk">Attractions / Parks</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:70.0%;background:#E60000;"></div><span class="comp-a-val hk">56 (5.9%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label font-bold">Arts / Museums / Culture</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:53.8%;background:#464646;"></div><span class="comp-a-val">43 (4.5%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Outdoors / Hikes / Islands</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:52.5%;background:#525252;"></div><span class="comp-a-val">42 (4.4%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Food & Drink / Halal</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:25.0%;background:#5E5E5E;"></div><span class="comp-a-val">20 (2.1%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Shopping</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:17.5%;background:#6B6B6B;"></div><span class="comp-a-val">14 (1.5%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label">Events / Festivals</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:1.0%;background:#787878;"></div><span class="comp-a-val">0 (0.0%)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">ID Practical, Logistics &amp; Planning</th><th class="whitespace-nowrap">Prompts (%)</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Itinerary / Best Time</td><td class="font-black text-[#E60000] whitespace-nowrap">62 (6.5%)</td></tr><tr><td class="font-bold text-gray-900">Cost / Budget / Currency (Biaya / Kurs)</td><td class="text-gray-700 whitespace-nowrap">46 (4.8%)</td></tr><tr><td class="font-bold text-gray-900">Cross-border (Macau / SZ / China)</td><td class="text-gray-700 whitespace-nowrap">39 (4.1%)</td></tr><tr><td class="font-bold text-gray-900">Local Transport (MTR / Octopus / Bus)</td><td class="text-gray-700 whitespace-nowrap">36 (3.8%)</td></tr><tr><td class="font-bold text-gray-900">Hotels / Stay (Penginapan)</td><td class="text-gray-700 whitespace-nowrap">32 (3.3%)</td></tr><tr><td class="font-bold text-gray-900">Safety / Language (Aman / Bahasa)</td><td class="text-gray-700 whitespace-nowrap">26 (2.7%)</td></tr><tr><td class="font-bold text-gray-900">Visa / Passport (Visa / Paspor)</td><td class="text-gray-700 whitespace-nowrap">25 (2.6%)</td></tr><tr><td class="font-bold text-gray-900">Flights / Airfare (Tiket Pesawat)</td><td class="text-gray-700 whitespace-nowrap">24 (2.5%)</td></tr><tr><td class="font-bold text-gray-900">Airport / Transit / Layover</td><td class="text-gray-700 whitespace-nowrap">20 (2.1%)</td></tr><tr><td class="font-bold text-gray-900">Tour Packages / Cruise (Paket Tour)</td><td class="text-gray-700 whitespace-nowrap">18 (1.9%)</td></tr><tr><td class="font-bold text-gray-900">Weather / Season (Cuaca / Musim)</td><td class="text-gray-700 whitespace-nowrap">17 (1.8%)</td></tr><tr><td class="font-bold text-gray-900">Districts (TST / Mong Kok / Kowloon / Lantau)</td><td class="text-gray-700 whitespace-nowrap">17 (1.8%)</td></tr></tbody></table></div></div>
+          <div class="mt-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-[10.5px] text-gray-700">ID raw branded dataset had 10,873 unique prompts; 957 (8.8%) explicitly named Hong Kong. Buckets are non-exclusive.</div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>11 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 12: NEW - BRANDED HK SENTIMENT SNAPSHOT -->
+      <section class="slide" data-slide="12" data-title="Branded HK Sentiment Snapshot">
         <div>
           <div class="eyebrow">02 | BRANDED HK SENTIMENT SNAPSHOT</div>
           <h2 class="slide-title">Branded HK Sentiment Snapshot (US + ID Keyword Scan)</h2>
@@ -821,12 +731,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>8 / 21</span>
+          <span>12 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 09: STEP 3 PERSONAS (DATA FIXED) -->
-      <section class="slide" data-slide="9" data-title="Step 3: Personas &amp; Verbatim Prompts">
+      <!-- SLIDE 13: STEP 3 PERSONAS (DATA FIXED) -->
+      <section class="slide" data-slide="13" data-title="Step 3: Personas &amp; Verbatim Prompts">
         <div>
           <div class="eyebrow">02 | STEP 3: AUDIENCE PERSONAS &amp; VERBATIM PROMPTS</div>
           <h2 class="slide-title">Step 3: Unbranded Persona Gaps &amp; Real HK-Branded Prompt Samples (US + ID)</h2>
@@ -884,12 +794,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>9 / 21</span>
+          <span>13 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 10: NEW - 10-MARKET CROSS-CHECK MATRIX -->
-      <section class="slide" data-slide="10" data-title="10-Market 7 Core Topics Matrix">
+      <!-- SLIDE 14: NEW - 10-MARKET CROSS-CHECK MATRIX -->
+      <section class="slide" data-slide="14" data-title="10-Market 7 Core Topics Matrix">
         <div>
           <div class="eyebrow">03 | 10-MARKET CROSS-CHECK: 7 CORE TOPICS</div>
           <h2 class="slide-title">10-Market Cross-Check: 7 Core Topics Gap Matrix (Branded vs. Unbranded)</h2>
@@ -923,12 +833,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>10 / 21</span>
+          <span>14 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 11: CONSOLIDATED 2027 ROADMAP & T-12W CADENCE -->
-      <section class="slide" data-slide="11" data-title="2027 Roadmap &amp; T-12w Cadence">
+      <!-- SLIDE 15: CONSOLIDATED 2027 ROADMAP & T-12W CADENCE -->
+      <section class="slide" data-slide="15" data-title="2027 Roadmap &amp; T-12w Cadence">
         <div>
           <div class="eyebrow">03 | 2027 ANNUAL TOPIC ALLOCATION &amp; T-12W CADENCE</div>
           <h2 class="slide-title">2027 Annual Topic Allocation Summary &amp; T-12 Week Execution Cadence</h2>
@@ -973,12 +883,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>11 / 21</span>
+          <span>15 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 12: ALWAYS-ON CORE -->
-      <section class="slide" data-slide="12" data-title="Always-On Core">
+      <!-- SLIDE 16: ALWAYS-ON CORE -->
+      <section class="slide" data-slide="16" data-title="Always-On Core">
         <div>
           <div class="eyebrow">03 | ALWAYS-ON CORE</div>
           <h2 class="slide-title">Always-On Core: Food &amp; Drinks &amp; Attractions (4,309 / 6,711 = 64.2%)</h2>
@@ -1022,12 +932,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>12 / 21</span>
+          <span>16 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 13: Q1 LOCKED -->
-      <section class="slide" data-slide="13" data-title="Q1 [LOCKED]: Arts &amp; Culture">
+      <!-- SLIDE 17: Q1 LOCKED -->
+      <section class="slide" data-slide="17" data-title="Q1 [LOCKED]: Arts &amp; Culture">
         <div>
           <div class="eyebrow">03 | Q1 (JAN-MAR) [LOCKED]</div>
           <h2 class="slide-title">Q1 (Jan-Mar) [LOCKED]: Arts &amp; Culture ("Best Cities in Asia")</h2>
@@ -1082,12 +992,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>13 / 21</span>
+          <span>17 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 14: Q2 FOOD HOLIDAY -->
-      <section class="slide" data-slide="14" data-title="Q2: Food &amp; Drinks (Holiday Edition)">
+      <!-- SLIDE 18: Q2 FOOD HOLIDAY -->
+      <section class="slide" data-slide="18" data-title="Q2: Food &amp; Drinks (Holiday Edition)">
         <div>
           <div class="eyebrow">03 | Q2 (APR-JUN)</div>
           <h2 class="slide-title">Q2 (Apr-Jun): Food &amp; Drinks (Holiday Edition)</h2>
@@ -1119,12 +1029,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>14 / 21</span>
+          <span>18 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 15: Q3 SHOPPING + CORE -->
-      <section class="slide" data-slide="15" data-title="Q3: Shopping + Always-On Core">
+      <!-- SLIDE 19: Q3 SHOPPING + CORE -->
+      <section class="slide" data-slide="19" data-title="Q3: Shopping + Always-On Core">
         <div>
           <div class="eyebrow">03 | Q3 (JUL-SEP)</div>
           <h2 class="slide-title">Q3 (Jul-Sep): Selective Shopping Sprint + Always-On Core</h2>
@@ -1164,12 +1074,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>15 / 21</span>
+          <span>19 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 16: Q4 OUTDOORS + EVENTS -->
-      <section class="slide" data-slide="16" data-title="Q4: Outdoors + Flagship Events">
+      <!-- SLIDE 20: Q4 OUTDOORS + EVENTS -->
+      <section class="slide" data-slide="20" data-title="Q4: Outdoors + Flagship Events">
         <div>
           <div class="eyebrow">03 | Q4 (OCT-DEC)</div>
           <h2 class="slide-title">Q4 (Oct-Dec): Outdoors + Flagship Events</h2>
@@ -1212,12 +1122,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>16 / 21</span>
+          <span>20 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 17: LOCALIZED CITATION ECOSYSTEM -->
-      <section class="slide" data-slide="17" data-title="Localized Citation Ecosystem">
+      <!-- SLIDE 21: LOCALIZED CITATION ECOSYSTEM -->
+      <section class="slide" data-slide="21" data-title="Localized Citation Ecosystem">
         <div>
           <div class="eyebrow">04 | LOCALIZED CITATION ECOSYSTEM</div>
           <h2 class="slide-title">Localized Citation Ecosystem: US (#10 DHK) vs. Indonesia (#37 DHK) Top 15</h2>
@@ -1274,12 +1184,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>17 / 21</span>
+          <span>21 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 18: 1-TO-4 CONTENT FORMATS -->
-      <section class="slide" data-slide="18" data-title="1-to-4 Content Formats">
+      <!-- SLIDE 22: 1-TO-4 CONTENT FORMATS -->
+      <section class="slide" data-slide="22" data-title="1-to-4 Content Formats">
         <div>
           <div class="eyebrow">04 | CONTENT EXTENSION FRAMEWORK</div>
           <h2 class="slide-title">Content Extension: Turning 1 Core Theme into 4 AI-Extractable Formats</h2>
@@ -1317,12 +1227,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>18 / 21</span>
+          <span>22 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 19: AEM ARCHITECTURE -->
-      <section class="slide" data-slide="19" data-title="AEM Architecture">
+      <!-- SLIDE 23: AEM ARCHITECTURE -->
+      <section class="slide" data-slide="23" data-title="AEM Architecture">
         <div>
           <div class="eyebrow">04 | AEM TECHNICAL ARCHITECTURE</div>
           <h2 class="slide-title">AEM Data Model &amp; Shared Schema: Batch Scale (2,000-3,000 Articles) + Hero Tags</h2>
@@ -1372,12 +1282,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>19 / 21</span>
+          <span>23 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 20: GOVERNANCE & GUARDRAILS -->
-      <section class="slide" data-slide="20" data-title="Governance &amp; Guardrails">
+      <!-- SLIDE 24: GOVERNANCE & GUARDRAILS -->
+      <section class="slide" data-slide="24" data-title="Governance &amp; Guardrails">
         <div>
           <div class="eyebrow">05 | MONTHLY GOVERNANCE &amp; GUARDRAILS</div>
           <h2 class="slide-title">Monthly Governance: Directional Share Tracking Across the 3-Step KPI Framework</h2>
@@ -1417,12 +1327,12 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>20 / 21</span>
+          <span>24 / 25</span>
         </div>
       </section>
 
-      <!-- SLIDE 21: NEXT STEPS & THANK YOU -->
-      <section class="slide" data-slide="21" data-title="Next Steps &amp; Thank You">
+      <!-- SLIDE 25: NEXT STEPS & THANK YOU -->
+      <section class="slide" data-slide="25" data-title="Next Steps &amp; Thank You">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center py-2">
           <div class="lg:col-span-7 space-y-4">
             <div class="eyebrow">05 | IMMEDIATE NEXT STEPS</div>
@@ -1458,7 +1368,7 @@
         <div class="slide-footer">
           <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>21 / 21</span>
+          <span>25 / 25</span>
         </div>
       </section>
 
@@ -1467,7 +1377,7 @@
     <!-- BOTTOM-RIGHT NAVIGATION CONTROLS -->
     <div class="no-print fixed bottom-5 right-5 z-40 flex items-center gap-2 bg-white/95 backdrop-blur border border-gray-200 shadow-lg rounded-2xl p-2">
       <button onclick="toggleDrawer()" class="px-3 py-2 rounded-xl text-xs font-bold text-gray-700 hover:bg-gray-100" title="Slide Overview">
-        <span id="slideCounter">1 / 21</span>
+        <span id="slideCounter">1 / 25</span>
       </button>
       <button onclick="prevSlide()" id="btnPrev" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-gray-100 text-gray-900 hover:bg-gray-200 disabled:opacity-40">← Previous</button>
       <button onclick="nextSlide()" id="btnNext" class="px-4 py-2 rounded-xl text-xs font-bold bg-[#E1251B] text-white hover:bg-red-700 disabled:opacity-40">Next →</button>
@@ -1477,7 +1387,7 @@
     <div id="slideDrawer" class="no-print hidden fixed inset-0 bg-black/40 z-50 flex justify-end" onclick="if(event.target===this) toggleDrawer()">
       <div class="w-80 max-w-[90vw] bg-white h-full p-5 overflow-y-auto shadow-2xl">
         <div class="flex justify-between items-center mb-4 pb-3 border-b">
-          <h3 class="text-sm font-black uppercase">Slides (1-21)</h3>
+          <h3 class="text-sm font-black uppercase">Slides (1-25)</h3>
           <button onclick="toggleDrawer()" class="text-xs font-bold px-2 py-1 rounded bg-gray-100">Close</button>
         </div>
         <div id="drawerList" class="space-y-1 text-xs"></div>
