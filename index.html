@@ -94,6 +94,7 @@
       border-radius: 99px;
     }
 
+    h1, h2, h3, .slide-title { text-wrap: balance; }
     .slide-title {
       font-size: clamp(1.28rem, 2.1vw, 1.82rem);
       font-weight: 900;
@@ -133,6 +134,7 @@
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
+      white-space: nowrap;
     }
     .badge-unbranded {
       display: inline-block;
@@ -144,6 +146,7 @@
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .bar-anim-w { transition: width 0.6s ease-out; }
@@ -419,7 +422,7 @@
               <div class="p-4 rounded-2xl bg-gray-900 text-white card-stagger">
                 <span class="inline-block px-2 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">03 TECH &amp; OPS</span>
                 <div class="text-sm font-extrabold mt-1.5">AEM Scale &amp; Local Channels</div>
-                <p class="text-[11.5px] text-gray-300 mt-1 leading-snug">Batch AEM schema across 2,000-3,000 articles + localized 3P seeding (YouTube/Reddit US; Traveloka/TikTok ID).</p>
+                <p class="text-[11.5px] text-gray-300 mt-1 leading-snug">Batch AEM schema across <span class="whitespace-nowrap">2,000-3,000 articles</span> + localized 3P seeding (YouTube/Reddit US; Traveloka/TikTok ID).</p>
               </div>
             </div>
           </div>
@@ -626,12 +629,12 @@
           <div class="eyebrow">01 | STEP 1C (ID): OBJECTIVE EXPERIENCE GAPS</div>
           <h2 class="slide-title">Step 1C (ID): Generic / Objective Experience Gaps (Unbranded, n = 21,431)</h2>
           <p class="slide-subtitle mb-2">Pure experience prompts without any destination name in the Indonesia unbranded dataset</p>
-          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">ID Pure Experience Prompts</div><div class="space-y-2"><div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label font-bold">Hiking / Trails (Hiking / Gunung)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">180 rows (HK: 0)</span></div></div>
-                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label hk">Theme Park (Taman Bermain)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:26.4%;background:#E60000;"></div><span class="comp-a-val hk">68 rows (HK: 8 / 11.8%)</span></div></div>
-                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Festival / CNY (Imlek / Festival)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:17.5%;background:#525252;"></div><span class="comp-a-val">45 rows (HK: 0)</span></div></div>
-                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Art / Museum (Seni / Museum)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:5.4%;background:#5E5E5E;"></div><span class="comp-a-val">14 rows (HK: 0)</span></div></div>
-                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Aquarium (Akuarium)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:4.7%;background:#6B6B6B;"></div><span class="comp-a-val">12 rows (HK: 0)</span></div></div>
-                <div class="comp-a-row" style="grid-template-columns:205px 1fr;"><span class="comp-a-label">Night Market (Pasar Malam)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:1.6%;background:#787878;"></div><span class="comp-a-val">4 rows (HK: 0)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Objective Bucket</th><th class="whitespace-nowrap">Rows</th><th class="whitespace-nowrap">HK Mention</th><th class="whitespace-nowrap">Priority</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Hiking / Trails</td><td class="text-gray-700 whitespace-nowrap">180</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q4 Push</td></tr><tr><td class="font-bold text-gray-900">Theme Park / Disneyland</td><td class="text-gray-700 whitespace-nowrap">68</td><td class="text-gray-700 whitespace-nowrap">8 (11.8%)</td><td class="text-gray-700 whitespace-nowrap">Defend Core</td></tr><tr><td class="font-bold text-gray-900">Festival / CNY / Wine &amp; Dine</td><td class="text-gray-700 whitespace-nowrap">45</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q1 / Q2 Hook</td></tr><tr><td class="font-bold text-gray-900">Art / Museum</td><td class="text-gray-700 whitespace-nowrap">14</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q1 Push</td></tr><tr><td class="font-bold text-gray-900">Aquarium</td><td class="text-gray-700 whitespace-nowrap">12</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Ocean Park Push</td></tr><tr><td class="font-bold text-gray-900">Night Market / Street Food</td><td class="text-gray-700 whitespace-nowrap">4</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Always-On</td></tr></tbody></table></div></div>
+          <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">ID Pure Experience Prompts</div><div class="space-y-2"><div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label font-bold">Hiking / Trails (Hiking / Gunung)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">180 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label hk">Theme Park (Taman Bermain)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:26.4%;background:#E60000;"></div><span class="comp-a-val hk">68 rows (HK: 8 / 11.8%)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label">Festival / CNY (Imlek / Festival)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:17.5%;background:#525252;"></div><span class="comp-a-val">45 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label">Art / Museum (Seni / Museum)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:5.4%;background:#5E5E5E;"></div><span class="comp-a-val">14 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label">Aquarium (Akuarium)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:4.7%;background:#6B6B6B;"></div><span class="comp-a-val">12 rows (HK: 0)</span></div></div>
+                <div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label">Night Market (Pasar Malam)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:1.6%;background:#787878;"></div><span class="comp-a-val">4 rows (HK: 0)</span></div></div></div></div><div class="comp-b-wrap"><table class="comp-b-table comp-b-compact"><thead><tr><th class="">Objective Bucket</th><th class="whitespace-nowrap">Rows</th><th class="whitespace-nowrap">HK Mention</th><th class="whitespace-nowrap">Priority</th></tr></thead><tbody><tr><td class="font-bold text-gray-900">Hiking / Trails</td><td class="text-gray-700 whitespace-nowrap">180</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q4 Push</td></tr><tr><td class="font-bold text-gray-900">Theme Park / Disneyland</td><td class="text-gray-700 whitespace-nowrap">68</td><td class="text-gray-700 whitespace-nowrap">8 (11.8%)</td><td class="text-gray-700 whitespace-nowrap">Defend Core</td></tr><tr><td class="font-bold text-gray-900">Festival / CNY / Wine &amp; Dine</td><td class="text-gray-700 whitespace-nowrap">45</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q1 / Q2 Hook</td></tr><tr><td class="font-bold text-gray-900">Art / Museum</td><td class="text-gray-700 whitespace-nowrap">14</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Q1 Push</td></tr><tr><td class="font-bold text-gray-900">Aquarium</td><td class="text-gray-700 whitespace-nowrap">12</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Ocean Park Push</td></tr><tr><td class="font-bold text-gray-900">Night Market / Street Food</td><td class="text-gray-700 whitespace-nowrap">4</td><td class="text-gray-700 whitespace-nowrap">0 (0.0%)</td><td class="text-gray-700 whitespace-nowrap">Always-On</td></tr></tbody></table></div></div>
           
         </div>
         <div class="slide-footer">
@@ -806,20 +809,36 @@
 
           <div class="overflow-x-auto rounded-2xl border border-gray-200 mt-2">
             <table class="w-full text-left border-collapse text-[11px]">
+              <colgroup>
+                <col style="width: 12%;">
+                <col style="width: 30%;">
+                <col style="width: 45%;">
+                <col style="width: 13%;">
+              </colgroup>
               <thead>
-                <tr class="bg-gray-900 text-white">
-                  <th class="py-2 px-3 font-extrabold w-28">Core Topic</th>
-                  <th class="py-2 px-3 font-extrabold w-64"><span class="badge-branded mr-1">BRANDED DEMAND</span> HK Prompts (10 Mkts)</th>
-                  <th class="py-2 px-3 font-extrabold"><span class="badge-unbranded mr-1">UNBRANDED AI MENTION</span> General Asia AI</th>
-                  <th class="py-2 px-3 font-extrabold bg-[#E1251B] w-40 whitespace-nowrap">Window</th>
+                <tr class="bg-gray-900 text-white align-bottom">
+                  <th class="py-2.5 px-3 font-extrabold whitespace-nowrap">Core Topic</th>
+                  <th class="py-2.5 px-3 font-extrabold">
+                    <div class="flex flex-col items-start gap-1">
+                      <span class="badge-branded bg-gray-700">BRANDED DEMAND</span>
+                      <span class="text-[10.5px] font-semibold text-gray-300 whitespace-nowrap">HK Prompts <span class="whitespace-nowrap">(10 Mkts)</span></span>
+                    </div>
+                  </th>
+                  <th class="py-2.5 px-3 font-extrabold">
+                    <div class="flex flex-col items-start gap-1">
+                      <span class="badge-unbranded">UNBRANDED AI MENTION</span>
+                      <span class="text-[10.5px] font-semibold text-gray-300 whitespace-nowrap">General Asia AI</span>
+                    </div>
+                  </th>
+                  <th class="py-2.5 px-3 font-extrabold bg-[#E1251B] whitespace-nowrap">Window</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-gray-200 bg-white">
-                <tr class="bg-red-50/40"><td class="py-2 px-3 font-black">Food &amp; Drinks</td><td class="py-2 px-3 font-semibold">2,343 (13.2%) - Top 5 in 10/10 mkts</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 21/238 (8.8%)</strong> vs BKK 16/238 (6.7%), SG 6/238 (2.5%), Seoul 6/238 (2.5%)</td><td class="py-2 px-3 font-bold">Always-On / Q2</td></tr>
-                <tr><td class="py-2 px-3 font-black">Attractions</td><td class="py-2 px-3 font-semibold">1,966 (11.1%) - Top 5 in 10/10 mkts</td><td class="py-2 px-3"><strong>HK 3/57 (5.3%)</strong> vs SG 7/57 (12.3%), Bali 6/57 (10.5%), Tokyo 5/57 (8.8%)</td><td class="py-2 px-3 font-bold">Always-On / Q3</td></tr>
-                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Shopping</td><td class="py-2 px-3 font-semibold">797 (4.5%) - Top 5 in 9/10 mkts</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/96 (0.0%)</strong> vs BKK 8/96 (8.3%), Bali 5/96 (5.2%), SG 1/96 (1.0%)</td><td class="py-2 px-3 font-black text-[#E1251B]">Q3 (Selective)</td></tr>
-                <tr><td class="py-2 px-3 font-black">Outdoors</td><td class="py-2 px-3 font-semibold">544 (3.1%) - Top 5 in 7/10 mkts</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/64 (0.0%)</strong> vs Bali 2/64 (3.1%), BKK 1/64 (1.6%), Hanoi 1/64 (1.6%)</td><td class="py-2 px-3 font-bold">Q4 (Oct-Dec)</td></tr>
-                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Arts</td><td class="py-2 px-3 font-semibold">424 (2.4%) - Top 5 in 5/10 mkts</td><td class="py-2 px-3"><strong>HK 1/79 (1.3%)</strong> vs SG 6/79 (7.6%), Tokyo 3/79 (3.8%), BKK 1/79 (1.3%)</td><td class="py-2 px-3 font-bold text-[#E1251B]">Q1 (Jan-Mar)</td></tr>
+                <tr class="bg-red-50/40"><td class="py-2 px-3 font-black">Food &amp; Drinks</td><td class="py-2 px-3 font-semibold">2,343 (13.2%) - Top 5 in <span class="whitespace-nowrap">10/10 mkts</span></td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 21/238 (8.8%)</strong> vs BKK 16/238 (6.7%), SG 6/238 (2.5%), Seoul 6/238 (2.5%)</td><td class="py-2 px-3 font-bold">Always-On / Q2</td></tr>
+                <tr><td class="py-2 px-3 font-black">Attractions</td><td class="py-2 px-3 font-semibold">1,966 (11.1%) - Top 5 in <span class="whitespace-nowrap">10/10 mkts</span></td><td class="py-2 px-3"><strong>HK 3/57 (5.3%)</strong> vs SG 7/57 (12.3%), Bali 6/57 (10.5%), Tokyo 5/57 (8.8%)</td><td class="py-2 px-3 font-bold">Always-On / Q3</td></tr>
+                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Shopping</td><td class="py-2 px-3 font-semibold">797 (4.5%) - Top 5 in <span class="whitespace-nowrap">9/10 mkts</span></td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/96 (0.0%)</strong> vs BKK 8/96 (8.3%), Bali 5/96 (5.2%), SG 1/96 (1.0%)</td><td class="py-2 px-3 font-black text-[#E1251B]">Q3 (Selective)</td></tr>
+                <tr><td class="py-2 px-3 font-black">Outdoors</td><td class="py-2 px-3 font-semibold">544 (3.1%) - Top 5 in <span class="whitespace-nowrap">7/10 mkts</span></td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/64 (0.0%)</strong> vs Bali 2/64 (3.1%), BKK 1/64 (1.6%), Hanoi 1/64 (1.6%)</td><td class="py-2 px-3 font-bold">Q4 (Oct-Dec)</td></tr>
+                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Arts</td><td class="py-2 px-3 font-semibold">424 (2.4%) - Top 5 in <span class="whitespace-nowrap">5/10 mkts</span></td><td class="py-2 px-3"><strong>HK 1/79 (1.3%)</strong> vs SG 6/79 (7.6%), Tokyo 3/79 (3.8%), BKK 1/79 (1.3%)</td><td class="py-2 px-3 font-bold text-[#E1251B]">Q1 (Jan-Mar)</td></tr>
                 <tr><td class="py-2 px-3 font-black">Culture</td><td class="py-2 px-3 font-semibold">313 (1.8%) - US 2.4%, TW 2.0%, AE 1.3%</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/57 (0.0%)</strong> vs BKK 4/57 (7.0%), Kyoto 1/57 (1.8%), Hanoi 1/57 (1.8%)</td><td class="py-2 px-3 font-bold">Q1 / Q2</td></tr>
                 <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Events</td><td class="py-2 px-3 font-semibold">324 (1.8%) - US 2.4%, TW 1.5%, KR 1.4%</td><td class="py-2 px-3">Live calendar rule - pre-index 12 wks early</td><td class="py-2 px-3 font-bold whitespace-nowrap">Always-On / Q1 / Q4</td></tr>
               </tbody>
@@ -827,7 +846,7 @@
           </div>
 
           <p class="mt-2.5 text-[11px] text-gray-500">
-            <strong>Source:</strong> Branded: 17,742 unique HK prompts (6,711 in 7 Core Topics; Food &amp; Drinks + Attractions = 4,309 / 6,711 = 64.2%) | Unbranded: 317,705 General Asia AI replies across 216,842 unique prompts (noise excluded).
+            <strong>Source:</strong> Branded: 17,742 unique HK prompts (6,711 in 7 Core Topics; Food &amp; Drinks + Attractions = <span class="whitespace-nowrap">4,309 / 6,711 = 64.2%</span>) | Unbranded: 317,705 General Asia AI replies across 216,842 unique prompts (noise excluded).
           </p>
         </div>
         <div class="slide-footer">
@@ -847,13 +866,13 @@
             <table class="w-full text-left border-collapse text-[11.5px]">
               <thead>
                 <tr class="bg-gray-900 text-white">
-                  <th class="py-2 px-3 font-extrabold w-40">Quarter</th>
+                  <th class="py-2 px-3 font-extrabold w-40 whitespace-nowrap">Quarter</th>
                   <th class="py-2 px-3 font-extrabold w-56">Active Topics</th>
                   <th class="py-2 px-3 font-extrabold bg-[#E1251B]">Consolidated 10-Market Rationale</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-gray-200 bg-white">
-                <tr><td class="py-2 px-3 font-black">Always-On (Year-Round)</td><td class="py-2 px-3 font-bold">Food &amp; Drinks, Attractions</td><td class="py-2 px-3">4,309 / 6,711 (64.2%) of Core Topic demand; Top 5 in all 10 markets.</td></tr>
+                <tr><td class="py-2 px-3 font-black">Always-On (Year-Round)</td><td class="py-2 px-3 font-bold">Food &amp; Drinks, Attractions</td><td class="py-2 px-3"><span class="whitespace-nowrap">4,309 / 6,711 (64.2%)</span> of Core Topic demand; Top 5 in all 10 markets.</td></tr>
                 <tr class="bg-red-50/50"><td class="py-2 px-3 font-black text-[#E1251B]">Q1 (Jan-Mar) [LOCKED]</td><td class="py-2 px-3 font-bold">Arts, Culture (+ Q1 Events)</td><td class="py-2 px-3">"Best Cities in Asia"; close Arts (1.3% vs SG 7.6%) &amp; Culture (0.0% vs BKK 7.0%) gaps. T-12w: Q4 prior yr.</td></tr>
                 <tr><td class="py-2 px-3 font-black">Q2 (Apr-Jun)</td><td class="py-2 px-3 font-bold">Food &amp; Drinks (Holiday Edition)</td><td class="py-2 px-3">Q2 surges (US 268, FR 8, ID 6, TH 5); Lebaran (開齋節) &amp; Songkran (潑水節). T-12w: Q1.</td></tr>
                 <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Q3 (Jul-Sep)</td><td class="py-2 px-3 font-bold">Shopping (Selective) + Always-On</td><td class="py-2 px-3">#3 demand (797) yet 0/96 (0.0%) AI mentions; focused test while protecting Always-On.</td></tr>
@@ -891,7 +910,7 @@
       <section class="slide" data-slide="16" data-title="Always-On Core">
         <div>
           <div class="eyebrow">03 | ALWAYS-ON CORE</div>
-          <h2 class="slide-title">Always-On Core: Food &amp; Drinks &amp; Attractions (4,309 / 6,711 = 64.2%)</h2>
+          <h2 class="slide-title">Always-On Core: Food &amp; Drinks &amp; Attractions (<span class="whitespace-nowrap">4,309 / 6,711 = 64.2%</span>)</h2>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
@@ -1061,7 +1080,7 @@
               <div class="p-5 space-y-3 text-xs text-gray-700 leading-relaxed">
                 <div class="p-3 rounded-xl bg-white border border-gray-200">
                   <span class="badge-branded mb-1">BRANDED BASE</span>
-                  <div><strong>4,309 / 6,711 (64.2%)</strong> of Core Topic demand across Food &amp; Drinks and Attractions.</div>
+                  <div><strong><span class="whitespace-nowrap">4,309 / 6,711 (64.2%)</span></strong> of Core Topic demand across Food &amp; Drinks and Attractions.</div>
                 </div>
                 <div class="p-3 rounded-xl bg-white border border-red-200">
                   <span class="badge-unbranded mb-1">UNBRANDED DEFENSE</span>
@@ -1248,7 +1267,7 @@
                 <li><strong>practicalFacts:</strong> Cost, transit time, opening hours</li>
               </ul>
               <div class="mt-4 pt-3 border-t border-gray-700 text-[11px] text-red-300 font-semibold">
-                Rollout: Automated batch generation first across 2,000-3,000 articles, followed by custom tags on high-traffic hero pages.
+                Rollout: Automated batch generation first across <span class="whitespace-nowrap">2,000-3,000 articles</span>, followed by custom tags on high-traffic hero pages.
               </div>
             </div>
 
@@ -1305,7 +1324,7 @@
               <table class="w-full text-left border-collapse text-[11.5px]">
                 <thead>
                   <tr class="bg-gray-900 text-white">
-                    <th class="py-2 px-3 font-extrabold">Dimension</th>
+                    <th class="py-2 px-3 font-extrabold whitespace-nowrap">Dimension</th>
                     <th class="py-2 px-3 font-extrabold">3-Step KPI Alignment</th>
                     <th class="py-2 px-3 font-extrabold">2026 Baseline (US + ID)</th>
                     <th class="py-2 px-3 font-extrabold">2027 Directional Goal</th>
@@ -1313,7 +1332,7 @@
                 </thead>
                 <tbody class="divide-y divide-gray-200 bg-white">
                   <tr><td class="py-2 px-3 font-bold">AI Brand Visibility</td><td class="py-2 px-3">Step 1 &amp; 2: Get Seen / Get Picked</td><td class="py-2 px-3">US 1.59% / ID 1.05% Asia Mention Rate</td><td class="py-2 px-3 font-bold text-emerald-700">Directional lift via Multi-City &amp; Q1-Q4 hubs</td></tr>
-                  <tr class="bg-gray-50"><td class="py-2 px-3 font-bold">Owned &amp; 3P Consensus</td><td class="py-2 px-3">DHK Rank &amp; 3P Local Consensus</td><td class="py-2 px-3">US #10 (0.97%) / ID #37 (0.22%)</td><td class="py-2 px-3 font-bold text-emerald-700">Lift DHK + seed Top 15 local platforms</td></tr>
+                  <tr class="bg-gray-50"><td class="py-2 px-3 font-bold">Owned &amp; 3P Consensus</td><td class="py-2 px-3">DHK Rank &amp; 3P Local Consensus</td><td class="py-2 px-3"><span class="whitespace-nowrap">US #10 (0.97%)</span> / <span class="whitespace-nowrap">ID #37 (0.22%)</span></td><td class="py-2 px-3 font-bold text-emerald-700">Lift DHK + seed Top 15 local platforms</td></tr>
                   <tr><td class="py-2 px-3 font-bold">Persona &amp; ROI</td><td class="py-2 px-3">Step 3: Own Your Magic &amp; Referral ROI</td><td class="py-2 px-3">0% Family/Solo; no AI attribution yet</td><td class="py-2 px-3 font-bold text-emerald-700">AA/GA4 AI tagging + directional share shifts</td></tr>
                 </tbody>
               </table>
