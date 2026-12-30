@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HKTB 2027 GEO Strategic Proposal - US &amp; ID Consolidated Edition</title>
+  <title>HKTB 2027 GEO Strategic Proposal - 21-Slide Consolidated Edition</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,10 +29,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .font-mono-code {
-      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-    }
-
     .deck-viewport {
       width: 100%;
       min-height: 100vh;
@@ -47,15 +43,13 @@
       width: 100%;
       max-width: 1360px;
       margin: 0 auto;
-      padding: 18px 36px 70px;
+      padding: 16px 36px 68px;
       flex-direction: column;
       justify-content: space-between;
       animation: slideFadeIn 0.42s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .slide.active {
-      display: flex;
-    }
+    .slide.active { display: flex; }
 
     .slide > div:not(.slide-footer) {
       margin-top: auto;
@@ -101,7 +95,7 @@
     }
 
     .slide-title {
-      font-size: clamp(1.3rem, 2.15vw, 1.85rem);
+      font-size: clamp(1.28rem, 2.1vw, 1.82rem);
       font-weight: 900;
       letter-spacing: -0.02em;
       line-height: 1.15;
@@ -110,9 +104,9 @@
     }
 
     .slide-subtitle {
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--muted);
-      margin: 0 0 14px;
+      margin: 0 0 12px;
       font-weight: 500;
     }
 
@@ -129,19 +123,37 @@
       letter-spacing: 0.03em;
     }
 
-    .bar-anim-w {
-      transition: width 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    .badge-branded {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: #111827;
+      color: #FFFFFF;
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
     }
+    .badge-unbranded {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: #E1251B;
+      color: #FFFFFF;
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .bar-anim-w { transition: width 0.85s cubic-bezier(0.16, 1, 0.3, 1); }
 
     .card-stagger {
       opacity: 0;
       transform: translateY(14px);
       transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .card-stagger.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .card-stagger.show { opacity: 1; transform: translateY(0); }
 
     @media print {
       @page { size: A4 landscape; margin: 6mm; }
@@ -187,7 +199,7 @@
   <div class="deck-viewport">
     <!-- TOP PROGRESS BAR -->
     <div class="no-print fixed top-0 left-0 right-0 h-1 bg-gray-100 z-50">
-      <div id="progressBar" class="h-full bg-[#E1251B] transition-all duration-300" style="width: 7%;"></div>
+      <div id="progressBar" class="h-full bg-[#E1251B] transition-all duration-300" style="width: 4.7%;"></div>
     </div>
 
     <main class="flex-1 flex flex-col">
@@ -197,14 +209,14 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center py-4">
           <div class="lg:col-span-7 space-y-5">
             <div class="flex items-center gap-3 hero-reveal">
-              <span class="px-3 py-1 rounded-md bg-[#E1251B] text-white text-xs font-black tracking-widest uppercase">HKTB × BBDO</span>
+              <span class="px-3 py-1 rounded-md bg-[#E1251B] text-white text-xs font-black tracking-widest uppercase">HKTB x BBDO</span>
               <span class="text-xs font-extrabold tracking-widest text-gray-500 uppercase">2027 GEO STRATEGIC PROPOSAL</span>
             </div>
             <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-gray-900 leading-[1.08] hero-reveal hero-delay-1">
               HKTB 2027 GEO Strategic Proposal
             </h1>
             <p class="text-base sm:text-lg text-gray-600 font-medium leading-relaxed hero-reveal hero-delay-2">
-              From Passive Search to Active AI Recommendation | US &amp; Indonesia (ID) Dual-Market Pilot Baseline (4 AI Engines)
+              From Passive Search to Active AI Recommendation | US &amp; ID Pilot + 10-Market Topic &amp; Content Roadmap
             </p>
             <div class="grid grid-cols-3 gap-3 pt-2 hero-reveal hero-delay-3">
               <div class="p-4 rounded-2xl bg-gray-50 border border-gray-200">
@@ -216,152 +228,151 @@
                 <div class="text-[11px] font-bold text-gray-600 uppercase tracking-wider mt-1">ID Asia AI Replies</div>
               </div>
               <div class="p-4 rounded-2xl bg-gray-900 text-white">
-                <div class="text-2xl sm:text-3xl font-black text-white">4</div>
-                <div class="text-[11px] font-bold text-gray-300 uppercase tracking-wider mt-1">AI Engines Audited</div>
+                <div class="text-2xl sm:text-3xl font-black text-white">10</div>
+                <div class="text-[11px] font-bold text-gray-300 uppercase tracking-wider mt-1">Markets Cross-Checked</div>
               </div>
             </div>
           </div>
           <div class="lg:col-span-5 hero-reveal hero-delay-2">
             <div class="rounded-2xl overflow-hidden border border-gray-200 shadow-xl bg-gray-900">
-              <img src="./assets/hk-victoria-harbour.jpg" alt="Hong Kong Victoria Harbour Night Skyline" class="w-full aspect-video object-cover" />
+              <img src="./assets/hk-victoria-harbour.jpg" alt="Hong Kong Victoria Harbour Night Skyline" class="w-full aspect-video object-cover object-center" />
             </div>
             <div class="mt-2.5 flex justify-between items-center text-[11px] text-gray-500 font-semibold">
               <span>CLIENT: HKTB | AGENCY: BBDO</span>
-              <span>US &amp; ID PILOT BASELINE</span>
+              <span>4 AI ENGINES AUDITED</span>
             </div>
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>1 / 14</span>
+          <span>1 / 21</span>
         </div>
       </section>
 
       <!-- SLIDE 02: EXECUTIVE SUMMARY -->
-      <section class="slide" data-slide="2" data-title="Executive Summary (US + ID)">
+      <section class="slide" data-slide="2" data-title="Executive Summary">
         <div>
           <div class="eyebrow">00 | EXECUTIVE SUMMARY</div>
           <h2 class="slide-title">Dual-Market Reality (US + ID) Demands a 2027 Shift in Audience, Content &amp; Tech</h2>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
-            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
-              <div class="text-3xl font-black text-[#E1251B]">1.59% / 1.05%</div>
-              <div class="text-sm font-extrabold text-gray-900 mt-2">Unbranded Broad Asia AI Mention Rate</div>
-              <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">US: 1.59% (n=41,558 replies) | ID: 1.05% (n=21,431 replies). Data hygiene: 56.6% (US) &amp; 72.0% (ID) non-core destination noise flagged &amp; separated.</p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-3">
+            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
+              <div class="text-2xl sm:text-3xl font-black text-[#E1251B]">1.59% / 1.05%</div>
+              <div class="text-xs sm:text-sm font-extrabold text-gray-900 mt-1.5">Unbranded Broad Asia AI Mention Rate</div>
+              <p class="text-[11.5px] text-gray-600 mt-1.5 leading-snug">US: 1.59% (n=41,558 replies) | ID: 1.05% (n=21,431 replies). Data hygiene: 56.6% (US) &amp; 72.0% (ID) non-core destination noise flagged &amp; separated.</p>
             </div>
-            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
-              <div class="text-3xl font-black text-[#E1251B]">#10 vs. #37</div>
-              <div class="text-sm font-extrabold text-gray-900 mt-2">DHK Official Citation Rank (US vs. ID)</div>
-              <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">discoverhongkong.com ranks #10 in US (0.97%) vs. #37 in ID (0.22%) in HK-branded queries, behind OTAs, YouTube, Reddit &amp; local media.</p>
+            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
+              <div class="text-2xl sm:text-3xl font-black text-[#E1251B]">#10 vs. #37</div>
+              <div class="text-xs sm:text-sm font-extrabold text-gray-900 mt-1.5">DHK Official Citation Rank (US vs. ID)</div>
+              <p class="text-[11.5px] text-gray-600 mt-1.5 leading-snug">discoverhongkong.com ranks #10 in US (0.97%) vs. #37 in ID (0.22%) in HK-branded queries, behind OTAs, YouTube, Reddit &amp; local media.</p>
             </div>
-            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
-              <div class="text-3xl font-black text-[#E1251B]">0%</div>
-              <div class="text-sm font-extrabold text-gray-900 mt-2">Family/Kids &amp; Solo/Friends Mention Rate</div>
-              <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">HK scores 0/301 (US) &amp; 0/482 (ID) in Family/Kids and 0/239 (US) &amp; 0/182 (ID) in Solo/Friends unbranded Asia prompts.</p>
+            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
+              <div class="text-2xl sm:text-3xl font-black text-[#E1251B]">0%</div>
+              <div class="text-xs sm:text-sm font-extrabold text-gray-900 mt-1.5">Family/Kids &amp; Solo/Friends Mention Rate</div>
+              <p class="text-[11.5px] text-gray-600 mt-1.5 leading-snug">HK scores 0/301 (US) &amp; 0/482 (ID) in Family/Kids and 0/239 (US) &amp; 0/182 (ID) in Solo/Friends unbranded Asia prompts.</p>
             </div>
           </div>
 
-          <div class="mt-5">
-            <div class="text-xs font-black uppercase tracking-wider text-gray-500 mb-2.5">2027 THREE STRATEGIC SHIFTS</div>
+          <div class="mt-4">
+            <div class="text-[11px] font-black uppercase tracking-wider text-gray-500 mb-2">2027 THREE STRATEGIC SHIFTS</div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div class="p-4 rounded-2xl bg-gray-900 text-white card-stagger">
-                <span class="inline-block px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">01 AUDIENCE</span>
-                <div class="text-sm font-extrabold mt-2">3-Step KPI Spine &amp; Personas</div>
-                <p class="text-xs text-gray-300 mt-1 leading-relaxed">Anchor on Get Seen -> Get Picked -> Own Your Magic. Scale Multi-City (337 US / 39 ID), Transit, Budget &amp; Halal.</p>
+                <span class="inline-block px-2 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">01 AUDIENCE</span>
+                <div class="text-sm font-extrabold mt-1.5">3-Step KPI Spine &amp; Personas</div>
+                <p class="text-[11.5px] text-gray-300 mt-1 leading-snug">Anchor on Get Seen -> Get Picked -> Own Your Magic. Scale Multi-City (337 US / 39 ID), Transit, Budget &amp; Halal.</p>
               </div>
               <div class="p-4 rounded-2xl bg-gray-900 text-white card-stagger">
-                <span class="inline-block px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">02 CONTENT</span>
-                <div class="text-sm font-extrabold mt-2">1 Theme -> 4 AI Formats</div>
-                <p class="text-xs text-gray-300 mt-1 leading-relaxed">Refactor prose into AI Lead Summaries (50-80w), Hard-Fact Tables, Static Itineraries &amp; Long-Tail FAQs.</p>
+                <span class="inline-block px-2 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">02 CONTENT</span>
+                <div class="text-sm font-extrabold mt-1.5">1 Theme -> 4 AI Formats</div>
+                <p class="text-[11.5px] text-gray-300 mt-1 leading-snug">Refactor prose into AI Lead Summaries (50-80w), Hard-Fact Tables, Static Itineraries &amp; Long-Tail FAQs.</p>
               </div>
               <div class="p-4 rounded-2xl bg-gray-900 text-white card-stagger">
-                <span class="inline-block px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">03 TECH &amp; OPS</span>
-                <div class="text-sm font-extrabold mt-2">AEM Scale &amp; Local Channels</div>
-                <p class="text-xs text-gray-300 mt-1 leading-relaxed">Batch AEM schema across 2,000-3,000 articles + localized 3P seeding (YouTube/Reddit US; Traveloka/TikTok ID).</p>
+                <span class="inline-block px-2 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">03 TECH &amp; OPS</span>
+                <div class="text-sm font-extrabold mt-1.5">AEM Scale &amp; Local Channels</div>
+                <p class="text-[11.5px] text-gray-300 mt-1 leading-snug">Batch AEM schema across 2,000-3,000 articles + localized 3P seeding (YouTube/Reddit US; Traveloka/TikTok ID).</p>
               </div>
             </div>
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>2 / 14</span>
+          <span>2 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 03: THE 3-STEP KPI FRAMEWORK -->
-      <section class="slide" data-slide="3" data-title="The 3-Step KPI Framework">
+      <!-- SLIDE 03: THE 3-STEP KPI SPINE -->
+      <section class="slide" data-slide="3" data-title="3-Step KPI Spine">
         <div>
           <div class="eyebrow">01 | STRATEGIC KPI SPINE</div>
           <h2 class="slide-title">The 3-Step KPI Framework: From Mass Discovery to Owning Unique Strengths</h2>
           <p class="slide-subtitle">Director-approved narrative spine structuring all 2027 audience, content, and channel actions</p>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-3">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-2">
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between card-stagger">
               <div>
-                <div class="px-5 py-3 bg-[#E1251B] text-white font-black text-xs tracking-wider uppercase">STEP 1: GET SEEN</div>
-                <div class="p-5 space-y-3">
-                  <div class="text-base font-extrabold text-gray-900 pb-2 border-b border-gray-200">Discovery / Mass Market</div>
-                  <ul class="list-disc pl-4 space-y-2 text-xs text-gray-700 leading-relaxed">
+                <div class="px-4 py-2.5 bg-[#E1251B] text-white font-black text-xs tracking-wider uppercase">STEP 1: GET SEEN</div>
+                <div class="p-4 space-y-2.5">
+                  <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Discovery / Mass Market</div>
+                  <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
                     <li><strong>Scope:</strong> Unbranded Asia prompts ("Where to travel in Asia?").</li>
-                    <li><strong>Baseline Reality:</strong> HK captures 1.59% (US) and 1.05% (ID) at country/city level.</li>
+                    <li><strong>Baseline:</strong> HK captures 1.59% (US) and 1.05% (ID) at country/city level.</li>
                     <li><strong>Goal:</strong> Enter AI's top-of-funnel Asia shortlists across priority markets.</li>
                   </ul>
                 </div>
               </div>
-              <div class="mx-5 mb-5 p-3 rounded-xl bg-red-50 text-[#E1251B] text-xs font-black">KPI: Regional Mention Rate (%)</div>
+              <div class="mx-4 mb-4 p-2.5 rounded-xl bg-red-50 text-[#E1251B] text-[11px] font-black">KPI: Regional Mention Rate (%)</div>
             </div>
 
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between card-stagger">
               <div>
-                <div class="px-5 py-3 bg-gray-900 text-white font-black text-xs tracking-wider uppercase">STEP 2: GET PICKED</div>
-                <div class="p-5 space-y-3">
-                  <div class="text-base font-extrabold text-gray-900 pb-2 border-b border-gray-200">Consideration / Competing Cities</div>
-                  <ul class="list-disc pl-4 space-y-2 text-xs text-gray-700 leading-relaxed">
+                <div class="px-4 py-2.5 bg-gray-900 text-white font-black text-xs tracking-wider uppercase">STEP 2: GET PICKED</div>
+                <div class="p-4 space-y-2.5">
+                  <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Consideration / Competing Cities</div>
+                  <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
                     <li><strong>Scope:</strong> Side-by-side comparisons (HK vs. Singapore, Macau, Taipei, Shanghai).</li>
-                    <li><strong>Baseline Reality:</strong> Practical/logistics queries drive 70%+ of HK demand; US comparisons pit HK against SG (15) &amp; Macau (12).</li>
+                    <li><strong>Baseline:</strong> Practical/logistics queries drive 70%+ of HK demand; US comparisons pit HK against SG (15) &amp; Macau (12).</li>
                     <li><strong>Goal:</strong> Win head-to-head rankings &amp; factual clarity.</li>
                   </ul>
                 </div>
               </div>
-              <div class="mx-5 mb-5 p-3 rounded-xl bg-gray-100 text-gray-900 text-xs font-black">KPI: Co-Mention Win Rate &amp; Rank</div>
+              <div class="mx-4 mb-4 p-2.5 rounded-xl bg-gray-100 text-gray-900 text-[11px] font-black">KPI: Co-Mention Win Rate &amp; Rank</div>
             </div>
 
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-white flex flex-col justify-between card-stagger">
               <div>
-                <div class="px-5 py-3 bg-[#7F1D1D] text-white font-black text-xs tracking-wider uppercase">STEP 3: OWN YOUR MAGIC</div>
-                <div class="p-5 space-y-3">
-                  <div class="text-base font-extrabold text-gray-900 pb-2 border-b border-gray-200">Unique Strengths &amp; Personas</div>
-                  <ul class="list-disc pl-4 space-y-2 text-xs text-gray-700 leading-relaxed">
-                    <li><strong>Scope:</strong> Category-defining experiences &amp; traveler contexts (Layovers, Multi-City, Halal dining, Family/Kids).</li>
-                    <li><strong>Baseline Reality:</strong> US Layover hits 26.5% (31/117), yet Family/Kids &amp; Solo sit at 0%.</li>
+                <div class="px-4 py-2.5 bg-[#7F1D1D] text-white font-black text-xs tracking-wider uppercase">STEP 3: OWN YOUR MAGIC</div>
+                <div class="p-4 space-y-2.5">
+                  <div class="text-sm font-extrabold text-gray-900 pb-1.5 border-b border-gray-200">Unique Strengths &amp; Personas</div>
+                  <ul class="list-disc pl-4 space-y-1.5 text-[11.5px] text-gray-700 leading-snug">
+                    <li><strong>Scope:</strong> Category-defining experiences &amp; contexts (Layovers, Multi-City, Halal dining, Family/Kids).</li>
+                    <li><strong>Baseline:</strong> US Layover hits 26.5% (31/117), yet Family/Kids &amp; Solo sit at 0%.</li>
                     <li><strong>Goal:</strong> Own high-intent niche territories.</li>
                   </ul>
                 </div>
               </div>
-              <div class="mx-5 mb-5 p-3 rounded-xl bg-red-50 text-[#7F1D1D] text-xs font-black">KPI: Persona &amp; Niche Topic Share</div>
+              <div class="mx-4 mb-4 p-2.5 rounded-xl bg-red-50 text-[#7F1D1D] text-[11px] font-black">KPI: Persona &amp; Niche Topic Share</div>
             </div>
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>3 / 14</span>
+          <span>3 / 21</span>
         </div>
       </section>
 
       <!-- SLIDE 04: STEP 1A COUNTRY LEVEL -->
-      <section class="slide" data-slide="4" data-title="Step 1A: Country-Level Mention Rate">
+      <section class="slide" data-slide="4" data-title="Step 1A: Country Mention Rate">
         <div>
           <div class="eyebrow">01 | STEP 1A: REGIONAL MENTION RATE (COUNTRY LEVEL)</div>
           <h2 class="slide-title">Step 1A: Country-Level Asia AI Mention Rate (US vs. ID)</h2>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
-            <!-- US Country -->
-            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B]">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-3">US Unbranded Asia Replies (n = 41,558)</div>
-              <div class="space-y-2 text-xs">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-2">
+            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B]">
+              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-2.5">US Unbranded Asia Replies (n = 41,558)</div>
+              <div class="space-y-1.5 text-xs">
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">Japan</span><div class="col-span-6 h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-900" style="width:94%;"></div></div><span class="col-span-3 font-semibold">10.85% (4,507)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">Thailand</span><div class="col-span-6 h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-800" style="width:76%;"></div></div><span class="col-span-3 font-semibold">8.76% (3,640)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-semibold text-right">China</span><div class="col-span-6 h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-600" style="width:52%;"></div></div><span class="col-span-3">5.95% (2,472)</span></div>
@@ -374,10 +385,9 @@
               </div>
             </div>
 
-            <!-- ID Country -->
-            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-gray-900">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-3">ID Unbranded Asia Replies (n = 21,431)</div>
-              <div class="space-y-2 text-xs">
+            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-gray-900">
+              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-2.5">ID Unbranded Asia Replies (n = 21,431)</div>
+              <div class="space-y-1.5 text-xs">
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">Japan</span><div class="col-span-6 h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-900" style="width:67%;"></div></div><span class="col-span-3 font-semibold">7.66% (1,641)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">China</span><div class="col-span-6 h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-800" style="width:24%;"></div></div><span class="col-span-3 font-semibold">2.70% (578)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-semibold text-right">Thailand</span><div class="col-span-6 h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-600" style="width:23%;"></div></div><span class="col-span-3">2.59% (555)</span></div>
@@ -391,28 +401,27 @@
             </div>
           </div>
 
-          <div class="mt-4 p-4 rounded-xl bg-gray-900 text-white text-xs border-l-4 border-l-[#E1251B]">
+          <div class="mt-3.5 p-3.5 rounded-xl bg-gray-900 text-white text-xs border-l-4 border-l-[#E1251B]">
             <strong>Remaining Share Callout:</strong> 56.6% (US / 23,536 rows) and 72.0% (ID / 15,433 rows) do not mention any of the 18 major Asian destinations/cities - reflecting generic travel advice or non-travel noise (such as language queries in ID).
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>4 / 14</span>
+          <span>4 / 21</span>
         </div>
       </section>
 
       <!-- SLIDE 05: STEP 1B CITY LEVEL -->
-      <section class="slide" data-slide="5" data-title="Step 1B: City-Level Mention Rate">
+      <section class="slide" data-slide="5" data-title="Step 1B: City &amp; Landmark Check">
         <div>
           <div class="eyebrow">01 | STEP 1B: REGIONAL MENTION RATE (CITY LEVEL)</div>
           <h2 class="slide-title">Step 1B: City/Island Mention Rate &amp; Landmark Methodology Check</h2>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
-            <!-- US Cities -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-2">
             <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B]">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-2.5">US City / Island Level (n = 41,558)</div>
-              <div class="space-y-1.5 text-[11.5px]">
+              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-2">US City / Island Level (n = 41,558)</div>
+              <div class="space-y-1.5 text-[11px]">
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">Bangkok</span><div class="col-span-6 h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-900" style="width:58%;"></div></div><span class="col-span-3 font-semibold">4.71% (1,958)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">Tokyo</span><div class="col-span-6 h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-800" style="width:51%;"></div></div><span class="col-span-3 font-semibold">4.15% (1,723)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-semibold text-right">Seoul</span><div class="col-span-6 h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-600" style="width:33%;"></div></div><span class="col-span-3">2.69% (1,118)</span></div>
@@ -427,10 +436,9 @@
               </div>
             </div>
 
-            <!-- ID Cities -->
             <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-gray-900">
-              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-2.5">ID City / Island Level (n = 21,431)</div>
-              <div class="space-y-1.5 text-[11.5px]">
+              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-2">ID City / Island Level (n = 21,431)</div>
+              <div class="space-y-1.5 text-[11px]">
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">Bali</span><div class="col-span-6 h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-900" style="width:93%;"></div></div><span class="col-span-3 font-semibold">7.60% (1,628)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-bold text-right">Singapore</span><div class="col-span-6 h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-800" style="width:31%;"></div></div><span class="col-span-3 font-semibold">2.52% (541)</span></div>
                 <div class="grid grid-cols-12 items-center gap-2"><span class="col-span-3 font-semibold text-right">Tokyo</span><div class="col-span-6 h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-600" style="width:27%;"></div></div><span class="col-span-3">2.20% (472)</span></div>
@@ -446,24 +454,79 @@
             </div>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 mt-3.5 text-xs">
-            <div class="md:col-span-7 p-3.5 rounded-xl bg-gray-50 border border-gray-200 text-gray-800">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 mt-3 text-xs">
+            <div class="md:col-span-7 p-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-800">
               <strong>Key Insight:</strong> At the city level, Hong Kong (1.59%) outperforms Taipei (1.09%), Osaka (1.14%), Beijing (0.89%), and Shanghai (0.74%) in the US; in Indonesia, Bali (7.60%) and Singapore (2.52%) dominate.
             </div>
-            <div class="md:col-span-5 p-3.5 rounded-xl bg-gray-900 text-white">
-              <strong class="text-red-300">Landmark Check:</strong> Queries mentioning HK landmarks/parks without explicitly writing "Hong Kong" add only <strong>60 rows (US)</strong> and <strong>7 rows (ID)</strong>.
+            <div class="md:col-span-5 p-3 rounded-xl bg-gray-900 text-white">
+              <strong class="text-red-300">Landmark Check:</strong> Queries naming HK landmarks/parks without "Hong Kong" add only <strong>60 rows (US)</strong> &amp; <strong>7 rows (ID)</strong>.
             </div>
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>5 / 14</span>
+          <span>5 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 06: STEP 2 DEMAND BREAKDOWN -->
-      <section class="slide" data-slide="6" data-title="Step 2: Experience vs. Logistics">
+      <!-- SLIDE 06: NEW - STEP 1C OBJECTIVE GAPS -->
+      <section class="slide" data-slide="6" data-title="Step 1C: Objective Experience Gaps">
+        <div>
+          <div class="eyebrow">01 | STEP 1C: OBJECTIVE EXPERIENCE GAPS (US UNBRANDED)</div>
+          <h2 class="slide-title">Step 1C: Generic / Objective Experience Gaps (US Unbranded Dataset)</h2>
+          <p class="slide-subtitle">Pure experience prompts without any destination name - showing where AI omits HK even in non-branded searches</p>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mt-3">
+            <div class="lg:col-span-8 p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B]">
+              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-3">US Unbranded Experience Prompts (No Destination Name)</div>
+              <div class="space-y-3 text-xs">
+                <div>
+                  <div class="flex justify-between font-bold"><span>Art / Museum</span><span class="text-[#E1251B]">107 rows | HK mentioned: 0</span></div>
+                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-900" style="width: 100%;"></div></div>
+                </div>
+                <div>
+                  <div class="flex justify-between font-bold"><span>Hiking / Trails</span><span class="text-[#E1251B]">52 rows | HK mentioned: 0</span></div>
+                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-700" style="width: 49%;"></div></div>
+                </div>
+                <div>
+                  <div class="flex justify-between font-bold"><span>Theme Park / Disneyland</span><span class="text-emerald-700">23 rows | HK mentioned: 5 (21.7%)</span></div>
+                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-[#E1251B]" style="width: 22%;"></div></div>
+                </div>
+                <div>
+                  <div class="flex justify-between font-bold"><span>Night Market / Street Food</span><span class="text-[#E1251B]">7 rows | HK mentioned: 0</span></div>
+                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-500" style="width: 7%;"></div></div>
+                </div>
+                <div>
+                  <div class="flex justify-between font-bold text-gray-500"><span>Aquarium / Fire Dragon / CNY / Wine &amp; Dine</span><span>0 rows | HK mentioned: 0</span></div>
+                  <div class="w-full h-3 bg-gray-200 rounded-full mt-1 overflow-hidden"><div class="h-full bg-gray-300" style="width: 2%;"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 p-5 rounded-2xl bg-gray-900 text-white flex flex-col justify-between card-stagger">
+              <div>
+                <span class="px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black uppercase">STRATEGIC IMPLICATION</span>
+                <h3 class="text-base font-extrabold mt-3 mb-2">Proactive Content Creation Required</h3>
+                <p class="text-xs text-gray-300 leading-relaxed">
+                  Niche &amp; festival demand (Aquarium, Fire Dragon, CNY, Wine &amp; Dine) generates <strong>0 organic unbranded prompts</strong> - HKTB must proactively publish structured content and seed 3P hubs rather than waiting for organic queries.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-gray-700 text-xs text-red-300 font-bold">
+                Art / Museum (107) &amp; Hiking / Trails (52) = HK's clearest unbranded Q1 &amp; Q4 wins.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>6 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 07: STEP 2 DEMAND BREAKDOWN -->
+      <section class="slide" data-slide="7" data-title="Step 2: Experience vs. Logistics">
         <div>
           <div class="eyebrow">02 | STEP 2: DEMAND BREAKDOWN &amp; COMPETING CITIES</div>
           <h2 class="slide-title">Experience vs. Logistics: Answering What Drives the "Missing 70%" of HK Prompts</h2>
@@ -516,14 +579,66 @@
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>6 / 14</span>
+          <span>7 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 07: STEP 3 PERSONAS & VERBATIM PROMPTS -->
-      <section class="slide" data-slide="7" data-title="Step 3: Personas &amp; Verbatim Prompts">
+      <!-- SLIDE 08: NEW - BRANDED HK SENTIMENT SNAPSHOT -->
+      <section class="slide" data-slide="8" data-title="Branded HK Sentiment Snapshot">
+        <div>
+          <div class="eyebrow">02 | BRANDED HK SENTIMENT SNAPSHOT</div>
+          <h2 class="slide-title">Branded HK Sentiment Snapshot (US + ID Keyword Scan)</h2>
+          <p class="slide-subtitle">Addressing whether HK visibility includes negative framing (e.g., "expensive", "crowded") vs. positive recommendations</p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
+            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
+              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-3">US HK-Explicit Replies (n = 14,954)</div>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="p-4 rounded-xl bg-white border border-gray-200">
+                  <div class="text-3xl font-black text-emerald-700">12.1%</div>
+                  <div class="text-xs font-bold text-gray-900 mt-1">1,804 Positive Keywords</div>
+                  <p class="text-[11px] text-gray-500 mt-1">"best", "iconic", "world-class", etc.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-white border border-red-200">
+                  <div class="text-3xl font-black text-[#E1251B]">0.4%</div>
+                  <div class="text-xs font-bold text-gray-900 mt-1">56 Negative Keywords</div>
+                  <p class="text-[11px] text-gray-500 mt-1">"expensive", "pricey", "crowded", etc.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-gray-900 card-stagger">
+              <div class="text-xs font-black uppercase tracking-wider text-gray-900 mb-3">ID HK-Explicit Replies (n = 1,870)</div>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="p-4 rounded-xl bg-white border border-gray-200">
+                  <div class="text-3xl font-black text-emerald-700">9.3%</div>
+                  <div class="text-xs font-bold text-gray-900 mt-1">173 Positive Keywords</div>
+                  <p class="text-[11px] text-gray-500 mt-1">"terbaik", "ikonik", "wajib", "nyaman", etc.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-white border border-red-200">
+                  <div class="text-3xl font-black text-[#E1251B]">1.0%</div>
+                  <div class="text-xs font-bold text-gray-900 mt-1">19 Negative Keywords</div>
+                  <p class="text-[11px] text-gray-500 mt-1">"mahal", "ramai", "padat", "antrean", etc.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 p-4 rounded-xl bg-gray-900 text-white text-xs border-l-4 border-l-[#E1251B]">
+            <strong>Methodology Note:</strong> Keyword-based baseline scan; most responses are neutral factual descriptions or positive recommendations. Full NLP sentiment tagging launches in Phase 1.
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>8 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 09: STEP 3 PERSONAS (DATA FIXED) -->
+      <section class="slide" data-slide="9" data-title="Step 3: Personas &amp; Verbatim Prompts">
         <div>
           <div class="eyebrow">02 | STEP 3: AUDIENCE PERSONAS &amp; VERBATIM PROMPTS</div>
           <h2 class="slide-title">Step 3: Unbranded Persona Gaps &amp; Real HK-Branded Prompt Samples (US + ID)</h2>
@@ -533,30 +648,30 @@
               <table class="w-full text-left border-collapse text-[11px]">
                 <thead>
                   <tr class="bg-gray-900 text-white">
-                    <th class="py-2 px-2.5 font-extrabold">Unbranded Asia Gap</th>
-                    <th class="py-2 px-2.5 font-extrabold">US (HK/Total)</th>
-                    <th class="py-2 px-2.5 font-extrabold">ID (HK/Total)</th>
+                    <th class="py-1.5 px-2.5 font-extrabold">Unbranded Asia Gap</th>
+                    <th class="py-1.5 px-2.5 font-extrabold">US (HK/Total)</th>
+                    <th class="py-1.5 px-2.5 font-extrabold">ID (HK/Total)</th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-gray-200 bg-white">
                   <tr><td class="py-1.5 px-2.5 font-bold">Budget / Value</td><td class="py-1.5 px-2.5">8 / 1,739</td><td class="py-1.5 px-2.5">14 / 568</td></tr>
-                  <tr class="bg-gray-50"><td class="py-1.5 px-2.5 font-bold">Multi-City / Combiner</td><td class="py-1.5 px-2.5">8 / 754</td><td class="py-1.5 px-2.5">19 / 765</td></tr>
+                  <tr class="bg-gray-50"><td class="py-1.5 px-2.5 font-bold">Multi-City / Combiner</td><td class="py-1.5 px-2.5 font-bold">8 / 754</td><td class="py-1.5 px-2.5 font-bold">19 / 765</td></tr>
                   <tr class="bg-red-50/50"><td class="py-1.5 px-2.5 font-bold">Family / Kids</td><td class="py-1.5 px-2.5 font-black text-[#E1251B]">0 / 301</td><td class="py-1.5 px-2.5 font-black text-[#E1251B]">0 / 482</td></tr>
                   <tr><td class="py-1.5 px-2.5 font-bold">Luxury / High-Spend</td><td class="py-1.5 px-2.5">1 / 341</td><td class="py-1.5 px-2.5">0 / 2</td></tr>
                   <tr class="bg-red-50/50"><td class="py-1.5 px-2.5 font-bold">Solo / Friends / Girls</td><td class="py-1.5 px-2.5 font-black text-[#E1251B]">0 / 239</td><td class="py-1.5 px-2.5 font-black text-[#E1251B]">0 / 182</td></tr>
                   <tr><td class="py-1.5 px-2.5 font-bold">Layover / Transit</td><td class="py-1.5 px-2.5 font-black text-[#E1251B]">31 / 117 (26.5%)</td><td class="py-1.5 px-2.5">2 / 47</td></tr>
                   <tr class="bg-red-50/50"><td class="py-1.5 px-2.5 font-bold">Halal / Muslim</td><td class="py-1.5 px-2.5">0 / 18</td><td class="py-1.5 px-2.5 font-black text-[#E1251B]">0 / 63</td></tr>
-                  <tr><td class="py-1.5 px-2.5 font-bold">Outdoor / Hiking</td><td class="py-1.5 px-2.5">0 / 99</td><td class="py-1.5 px-2.5">8 / 1,885</td></tr>
+                  <tr><td class="py-1.5 px-2.5 font-bold">Outdoor / Hiking</td><td class="py-1.5 px-2.5 font-bold">0 / 99</td><td class="py-1.5 px-2.5 font-bold">8 / 1,885</td></tr>
                 </tbody>
               </table>
             </div>
 
             <div class="lg:col-span-7 overflow-hidden rounded-2xl border border-gray-200">
-              <table class="w-full text-left border-collapse text-[10.5px]">
+              <table class="w-full text-left border-collapse text-[10px]">
                 <thead>
                   <tr class="bg-gray-900 text-white">
-                    <th class="py-2 px-2.5 font-extrabold bg-[#E1251B] w-36">Persona (HK-Explicit)</th>
-                    <th class="py-2 px-2.5 font-extrabold">Verbatim Prompt Examples</th>
+                    <th class="py-1.5 px-2.5 font-extrabold bg-[#E1251B] w-36">Persona (HK-Explicit)</th>
+                    <th class="py-1.5 px-2.5 font-extrabold">Verbatim Prompt Examples</th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-gray-200 bg-white">
@@ -574,77 +689,354 @@
             </div>
           </div>
 
-          <div class="mt-3 p-3.5 rounded-xl bg-gray-900 text-white text-xs border-l-4 border-l-[#E1251B]">
+          <div class="mt-2.5 p-3 rounded-xl bg-gray-900 text-white text-[11px] border-l-4 border-l-[#E1251B]">
             <strong>Strategic Note:</strong> Multi-city feasibility depends on local air routes (strong for SEA/ID/US hubbing, weaker for direct JP flights); Hong Kong's family-friendly mall/nursing-room/stroller infrastructure is under-represented in AI content, not uncompetitive.
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>7 / 14</span>
+          <span>9 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 08: 2027 ROADMAP & T-12W -->
-      <section class="slide" data-slide="8" data-title="2027 Annual Roadmap &amp; T-12w">
+      <!-- SLIDE 10: NEW - 10-MARKET CROSS-CHECK MATRIX -->
+      <section class="slide" data-slide="10" data-title="10-Market 7 Core Topics Matrix">
         <div>
-          <div class="eyebrow">03 | 2027 ANNUAL ROADMAP &amp; SEQUENCING</div>
-          <h2 class="slide-title">2027 Annual Roadmap: Quarterly Focus &amp; T-12 Week Execution Cadence</h2>
+          <div class="eyebrow">03 | 10-MARKET CROSS-CHECK: 7 CORE TOPICS</div>
+          <h2 class="slide-title">10-Market Cross-Check: 7 Core Topics Gap Matrix (Branded vs. Unbranded)</h2>
 
-          <div class="overflow-x-auto rounded-2xl border border-gray-200 mt-3">
-            <table class="w-full text-left border-collapse text-xs">
+          <div class="overflow-x-auto rounded-2xl border border-gray-200 mt-2">
+            <table class="w-full text-left border-collapse text-[11px]">
               <thead>
                 <tr class="bg-gray-900 text-white">
-                  <th class="py-2.5 px-3 font-extrabold">Wave / Quarter</th>
-                  <th class="py-2.5 px-3 font-extrabold">Core Experience Topics</th>
-                  <th class="py-2.5 px-3 font-extrabold">Target Personas &amp; Context</th>
-                  <th class="py-2.5 px-3 font-extrabold bg-[#E1251B]">Key AI Content &amp; T-12w Rollout</th>
+                  <th class="py-2 px-3 font-extrabold w-28">Core Topic</th>
+                  <th class="py-2 px-3 font-extrabold w-64"><span class="badge-branded mr-1">BRANDED DEMAND</span> HK Prompts (10 Mkts)</th>
+                  <th class="py-2 px-3 font-extrabold"><span class="badge-unbranded mr-1">UNBRANDED AI MENTION</span> General Asia AI</th>
+                  <th class="py-2 px-3 font-extrabold bg-[#E1251B] w-32">Window</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-gray-200 bg-white">
-                <tr><td class="py-2 px-3 font-black">Always-On (Year-Round)</td><td class="py-2 px-3 font-bold">Food &amp; Drinks, Attractions</td><td class="py-2 px-3">Multi-City, First-Timers, Budget &amp; Transit</td><td class="py-2 px-3">4-Format Evergreen Hubs + Hard-Fact Tables; Live Event calendar (Continuous)</td></tr>
-                <tr class="bg-red-50/50"><td class="py-2 px-3 font-black text-[#E1251B]">Q1 (Jan-Mar) [LOCKED]</td><td class="py-2 px-3 font-bold">Arts &amp; Culture ("Best Cities in Asia")</td><td class="py-2 px-3">Cultural &amp; Arts Travelers (US/JP/KR/TW/ID)</td><td class="py-2 px-3">CNY Heritage + March Arts Month (Art Basel, M+) | Launch T-12 wks (Q4 prior yr)</td></tr>
-                <tr><td class="py-2 px-3 font-black">Q2 (Apr-Jun)</td><td class="py-2 px-3 font-bold">Food &amp; Drinks (Holiday Edition)</td><td class="py-2 px-3">ID Lebaran (Halal Dining), TH Songkran, FR/AE</td><td class="py-2 px-3">Halal-friendly dining &amp; indoor Michelin/bars | Launch T-12 wks (Q1)</td></tr>
-                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Q3 (Jul-Sep)</td><td class="py-2 px-3 font-bold">Shopping (Selective) + Always-On Core</td><td class="py-2 px-3">Summer Value &amp; Family (into Attractions)</td><td class="py-2 px-3">Targeted Shopping test alongside Always-On | Launch T-12 wks (Q2)</td></tr>
-                <tr><td class="py-2 px-3 font-black">Q4 (Oct-Dec)</td><td class="py-2 px-3 font-bold">Outdoors + Wine &amp; Dine / WinterFest</td><td class="py-2 px-3">US/KR/ID/AE/DE Outdoors &amp; Year-End Holiday</td><td class="py-2 px-3">30-min city-to-trail/islands + NYE Event Schema | Launch T-12 wks (Q3)</td></tr>
+                <tr class="bg-red-50/40"><td class="py-2 px-3 font-black">Food &amp; Drinks</td><td class="py-2 px-3 font-semibold">2,343 (13.2%) - Top 5 in 10/10 mkts</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 21/238 (8.8%)</strong> vs BKK 16/238 (6.7%), SG 6/238 (2.5%), Seoul 6/238 (2.5%)</td><td class="py-2 px-3 font-bold">Always-On / Q2</td></tr>
+                <tr><td class="py-2 px-3 font-black">Attractions</td><td class="py-2 px-3 font-semibold">1,966 (11.1%) - Top 5 in 10/10 mkts</td><td class="py-2 px-3"><strong>HK 3/57 (5.3%)</strong> vs SG 7/57 (12.3%), Bali 6/57 (10.5%), Tokyo 5/57 (8.8%)</td><td class="py-2 px-3 font-bold">Always-On / Q3</td></tr>
+                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Shopping</td><td class="py-2 px-3 font-semibold">797 (4.5%) - Top 5 in 9/10 mkts</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/96 (0.0%)</strong> vs BKK 8/96 (8.3%), Bali 5/96 (5.2%), SG 1/96 (1.0%)</td><td class="py-2 px-3 font-black text-[#E1251B]">Q3 (Selective)</td></tr>
+                <tr><td class="py-2 px-3 font-black">Outdoors</td><td class="py-2 px-3 font-semibold">544 (3.1%) - Top 5 in 7/10 mkts</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/64 (0.0%)</strong> vs Bali 2/64 (3.1%), BKK 1/64 (1.6%), Hanoi 1/64 (1.6%)</td><td class="py-2 px-3 font-bold">Q4 (Oct-Dec)</td></tr>
+                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Arts</td><td class="py-2 px-3 font-semibold">424 (2.4%) - Top 5 in 5/10 mkts</td><td class="py-2 px-3"><strong>HK 1/79 (1.3%)</strong> vs SG 6/79 (7.6%), Tokyo 3/79 (3.8%), BKK 1/79 (1.3%)</td><td class="py-2 px-3 font-bold text-[#E1251B]">Q1 (Jan-Mar)</td></tr>
+                <tr><td class="py-2 px-3 font-black">Culture</td><td class="py-2 px-3 font-semibold">313 (1.8%) - US 2.4%, TW 2.0%, AE 1.3%</td><td class="py-2 px-3"><strong class="text-[#E1251B]">HK 0/57 (0.0%)</strong> vs BKK 4/57 (7.0%), Kyoto 1/57 (1.8%), Hanoi 1/57 (1.8%)</td><td class="py-2 px-3 font-bold">Q1 / Q2</td></tr>
+                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Events</td><td class="py-2 px-3 font-semibold">324 (1.8%) - US 2.4%, TW 1.5%, KR 1.4%</td><td class="py-2 px-3">Live calendar rule - pre-index 12 wks early</td><td class="py-2 px-3 font-bold">Always-On / Q1 / Q4</td></tr>
               </tbody>
             </table>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
-            <div class="p-4 rounded-2xl bg-gray-900 text-white card-stagger">
-              <span class="inline-block px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black">T-12 WKS</span>
+          <p class="mt-2.5 text-[11px] text-gray-500">
+            <strong>Source:</strong> Branded: 17,742 unique HK prompts (6,711 in 7 Core Topics; Food &amp; Drinks + Attractions = 4,309 / 6,711 = 64.2%) | Unbranded: 317,705 General Asia AI replies across 216,842 unique prompts (noise excluded).
+          </p>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>10 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 11: CONSOLIDATED 2027 ROADMAP & T-12W CADENCE -->
+      <section class="slide" data-slide="11" data-title="2027 Roadmap &amp; T-12w Cadence">
+        <div>
+          <div class="eyebrow">03 | 2027 ANNUAL TOPIC ALLOCATION &amp; T-12W CADENCE</div>
+          <h2 class="slide-title">2027 Annual Topic Allocation Summary &amp; T-12 Week Execution Cadence</h2>
+
+          <div class="overflow-x-auto rounded-2xl border border-gray-200 mt-2">
+            <table class="w-full text-left border-collapse text-[11.5px]">
+              <thead>
+                <tr class="bg-gray-900 text-white">
+                  <th class="py-2 px-3 font-extrabold w-40">Quarter</th>
+                  <th class="py-2 px-3 font-extrabold w-56">Active Topics</th>
+                  <th class="py-2 px-3 font-extrabold bg-[#E1251B]">Consolidated 10-Market Rationale</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200 bg-white">
+                <tr><td class="py-2 px-3 font-black">Always-On (Year-Round)</td><td class="py-2 px-3 font-bold">Food &amp; Drinks, Attractions</td><td class="py-2 px-3">4,309 / 6,711 (64.2%) of Core Topic demand; Top 5 in all 10 markets.</td></tr>
+                <tr class="bg-red-50/50"><td class="py-2 px-3 font-black text-[#E1251B]">Q1 (Jan-Mar) [LOCKED]</td><td class="py-2 px-3 font-bold">Arts, Culture (+ Q1 Events)</td><td class="py-2 px-3">"Best Cities in Asia"; close Arts (1.3% vs SG 7.6%) &amp; Culture (0.0% vs BKK 7.0%) gaps. T-12w: Q4 prior yr.</td></tr>
+                <tr><td class="py-2 px-3 font-black">Q2 (Apr-Jun)</td><td class="py-2 px-3 font-bold">Food &amp; Drinks (Holiday Edition)</td><td class="py-2 px-3">Q2 surges (US 268, FR 8, ID 6, TH 5); Lebaran (開齋節) &amp; Songkran (潑水節). T-12w: Q1.</td></tr>
+                <tr class="bg-gray-50"><td class="py-2 px-3 font-black">Q3 (Jul-Sep)</td><td class="py-2 px-3 font-bold">Shopping (Selective) + Always-On</td><td class="py-2 px-3">#3 demand (797) yet 0/96 (0.0%) AI mentions; focused test while protecting Always-On.</td></tr>
+                <tr><td class="py-2 px-3 font-black">Q4 (Oct-Dec)</td><td class="py-2 px-3 font-bold">Outdoors + Q4 Events</td><td class="py-2 px-3">544 demand yet 0/64 (0.0%) AI mentions; matches Q4 peaks (US 120, TW 11, DE 8). T-12w: Q3.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-3.5">
+            <div class="p-3.5 rounded-2xl bg-gray-900 text-white card-stagger">
+              <span class="px-2 py-0.5 rounded bg-[#E1251B] text-[10px] font-black">T-12 WKS</span>
               <span class="text-xs font-extrabold ml-2">Publish Modules &amp; Schema</span>
-              <p class="text-[11px] text-gray-300 mt-2">Launch AI Lead Summaries, Hard-Fact Tables &amp; JSON-LD for early AI indexing.</p>
+              <p class="text-[11px] text-gray-300 mt-1.5">Launch AI Lead Summaries, Hard-Fact Tables &amp; JSON-LD for early AI indexing.</p>
             </div>
-            <div class="p-4 rounded-2xl bg-gray-900 text-white card-stagger">
-              <span class="inline-block px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black">T-8 WKS</span>
+            <div class="p-3.5 rounded-2xl bg-gray-900 text-white card-stagger">
+              <span class="px-2 py-0.5 rounded bg-[#E1251B] text-[10px] font-black">T-8 WKS</span>
               <span class="text-xs font-extrabold ml-2">3P Outreach</span>
-              <p class="text-[11px] text-gray-300 mt-2">Seed YouTube/Reddit (US) and Traveloka/TikTok/Detik (ID) to build external consensus.</p>
+              <p class="text-[11px] text-gray-300 mt-1.5">Seed YouTube/Reddit (US) and Traveloka/TikTok/Detik (ID) for external consensus.</p>
             </div>
-            <div class="p-4 rounded-2xl bg-gray-900 text-white card-stagger">
-              <span class="inline-block px-2.5 py-0.5 rounded bg-[#E1251B] text-[10px] font-black">T-0</span>
+            <div class="p-3.5 rounded-2xl bg-gray-900 text-white card-stagger">
+              <span class="px-2 py-0.5 rounded bg-[#E1251B] text-[10px] font-black">T-0</span>
               <span class="text-xs font-extrabold ml-2">Live Ops</span>
-              <p class="text-[11px] text-gray-300 mt-2">Maintain live Event dates, ticketing, hours &amp; seasonal weather tips at arrival.</p>
+              <p class="text-[11px] text-gray-300 mt-1.5">Maintain live Event dates, ticketing, hours &amp; seasonal weather tips at arrival.</p>
             </div>
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>8 / 14</span>
+          <span>11 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 09: LOCALIZED CITATION ECOSYSTEM -->
-      <section class="slide" data-slide="9" data-title="Localized Citation Ecosystem (US vs. ID)">
+      <!-- SLIDE 12: ALWAYS-ON CORE -->
+      <section class="slide" data-slide="12" data-title="Always-On Core">
+        <div>
+          <div class="eyebrow">03 | ALWAYS-ON CORE</div>
+          <h2 class="slide-title">Always-On Core: Food &amp; Drinks &amp; Attractions (4,309 / 6,711 = 64.2%)</h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-5 py-3 bg-[#E1251B] text-white font-extrabold text-sm">1. Food &amp; Drinks (#1 Volume, 34.9% of Core Topics)</div>
+              <div class="p-5 space-y-3 text-xs text-gray-700 leading-relaxed">
+                <div class="p-3 rounded-xl bg-white border border-gray-200">
+                  <span class="badge-branded mb-1.5">BRANDED DEMAND</span>
+                  <div><strong>2,343 prompts (13.2% of 17,742)</strong> - Top 5 in <strong>10/10</strong> markets (US 17.1%, ID 7.9%, JP 7.7%, KR 7.5%).</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-red-200">
+                  <span class="badge-unbranded mb-1.5">UNBRANDED AI MENTION</span>
+                  <div><strong>21/238 (8.8%)</strong> - HK's <strong>ONLY</strong> leading topic vs. BKK 16/238 (6.7%), SG 6/238 (2.5%), Seoul 6/238 (2.5%).</div>
+                </div>
+                <p><strong>Action:</strong> Maintain structured dining &amp; Michelin fact tables year-round.</p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-5 py-3 bg-gray-900 text-white font-extrabold text-sm">2. Attractions (#2 Volume, 29.3% | #1 Consensus)</div>
+              <div class="p-5 space-y-3 text-xs text-gray-700 leading-relaxed">
+                <div class="p-3 rounded-xl bg-white border border-gray-200">
+                  <span class="badge-branded mb-1.5">BRANDED DEMAND</span>
+                  <div><strong>1,966 prompts (11.1% of 17,742)</strong> - Top 5 in <strong>10/10</strong> markets; <strong>#1</strong> in <strong>8/10</strong> (JP 23.8%, TH 16.3%, TW 16.0%, AE 15.2%).</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-red-200">
+                  <span class="badge-unbranded mb-1.5">UNBRANDED AI MENTION</span>
+                  <div><strong>3/57 (5.3%)</strong> - trailing SG 7/57 (12.3%), Bali 6/57 (10.5%), Tokyo 5/57 (8.8%).</div>
+                </div>
+                <p><strong>Action:</strong> Defend links 365 days; fold Q3 summer family demand into this hub.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 px-5 py-3 rounded-xl bg-gray-900 text-white text-xs font-semibold border-l-4 border-l-[#E1251B]">
+            <strong class="text-red-300">Events (Maintenance Rule - 324 prompts / 1.8%):</strong> Maintain a live, non-expired Event calendar hub year-round.
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>12 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 13: Q1 LOCKED -->
+      <section class="slide" data-slide="13" data-title="Q1 [LOCKED]: Arts &amp; Culture">
+        <div>
+          <div class="eyebrow">03 | Q1 (JAN-MAR) [LOCKED]</div>
+          <h2 class="slide-title">Q1 (Jan-Mar) [LOCKED]: Arts &amp; Culture ("Best Cities in Asia")</h2>
+          <p class="slide-subtitle">Launch 12 weeks early (Q4 prior year) | Non-price differentiation where HK is missing in 9/10 markets</p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-2">
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-4 py-2.5 bg-[#E1251B] text-white font-extrabold text-sm">1. Arts</div>
+              <div class="p-4 text-xs text-gray-700 space-y-2.5 leading-relaxed">
+                <div class="p-2.5 rounded-lg bg-white border border-gray-200">
+                  <span class="badge-branded mb-1">BRANDED DEMAND</span>
+                  <div><strong>424 prompts (2.4%)</strong>, Top 5 in <strong>5/10</strong> mkts (ID 6.2%, DE 3.3%, US 3.0%, FR 1.8%, TW 1.7%).</div>
+                </div>
+                <div class="p-2.5 rounded-lg bg-white border border-red-200">
+                  <span class="badge-unbranded mb-1">UNBRANDED AI MENTION</span>
+                  <div><strong>1/79 (1.3%)</strong> vs. SG 6/79 (7.6%), Tokyo 3/79 (3.8%).</div>
+                </div>
+                <div><strong>Anchor:</strong> March Arts Month (Art Basel, M+, West Kowloon).</div>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-4 py-2.5 bg-gray-900 text-white font-extrabold text-sm">2. Culture (Support Tag)</div>
+              <div class="p-4 text-xs text-gray-700 space-y-2.5 leading-relaxed">
+                <div class="p-2.5 rounded-lg bg-white border border-gray-200">
+                  <span class="badge-branded mb-1">BRANDED DEMAND</span>
+                  <div><strong>313 prompts (1.8%)</strong>, 85.6% in US (268) &amp; TW (35); KR/ID/DE = 0.0%.</div>
+                </div>
+                <div class="p-2.5 rounded-lg bg-white border border-red-200">
+                  <span class="badge-unbranded mb-1">UNBRANDED AI MENTION</span>
+                  <div><strong>0/57 (0.0%)</strong> vs. BKK 4/57 (7.0%).</div>
+                </div>
+                <div><strong>Role:</strong> CNY heritage + Q1 Events support differentiator.</div>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-900 text-white card-stagger">
+              <div class="px-4 py-2.5 bg-[#E1251B] text-white font-extrabold text-sm">3. Competing Cities Frame</div>
+              <div class="p-4 text-xs text-gray-200 space-y-3 leading-relaxed">
+                <div class="p-3 rounded-xl bg-gray-800 border border-gray-700">
+                  <div class="text-[10px] font-black uppercase text-red-300">Long-Haul Focus</div>
+                  <div class="font-bold text-white mt-0.5">US: HK vs. Shanghai / Beijing</div>
+                </div>
+                <div class="p-3 rounded-xl bg-gray-800 border border-gray-700">
+                  <div class="text-[10px] font-black uppercase text-red-300">Short-Haul APAC Focus</div>
+                  <div class="font-bold text-white mt-0.5">JP, KR, TW, VN: HK vs. Macau | Disneyland</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>13 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 14: Q2 FOOD HOLIDAY -->
+      <section class="slide" data-slide="14" data-title="Q2: Food &amp; Drinks (Holiday Edition)">
+        <div>
+          <div class="eyebrow">03 | Q2 (APR-JUN)</div>
+          <h2 class="slide-title">Q2 (Apr-Jun): Food &amp; Drinks (Holiday Edition)</h2>
+          <p class="slide-subtitle">Launch 12 weeks early (Q1) | Dropping duplicate Culture to focus budget on proven Q2 surges</p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
+            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-gray-900 card-stagger">
+              <span class="badge-branded mb-2">BRANDED DEMAND - SEASONAL SURGES</span>
+              <div class="text-sm font-extrabold text-gray-900 mb-3">Proven Q2 Peak Prompts Across 4 Markets</div>
+              <div class="space-y-2.5 text-xs">
+                <div><div class="flex justify-between font-bold text-[#E1251B]"><span>US</span><span>268 prompts</span></div><div class="w-full h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-[#E1251B]" style="width:100%;"></div></div></div>
+                <div><div class="flex justify-between font-semibold"><span>FR</span><span>8 prompts</span></div><div class="w-full h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-700" style="width:12%;"></div></div></div>
+                <div><div class="flex justify-between font-semibold"><span>ID</span><span>6 prompts</span></div><div class="w-full h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-600" style="width:9%;"></div></div></div>
+                <div><div class="flex justify-between font-semibold"><span>TH</span><span>5 prompts</span></div><div class="w-full h-2.5 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-500" style="width:7%;"></div></div></div>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
+              <span class="badge-branded mb-2">BRANDED DEMAND - #1 TOPIC (2,343 / 13.2%)</span>
+              <div class="text-sm font-extrabold text-gray-900 mb-3">#2 in ID (7.9%), Tied #2 in TH (4.6%)</div>
+              <ul class="list-disc pl-4 space-y-2.5 text-xs text-gray-700 leading-relaxed">
+                <li><strong>Indonesia Lebaran (開齋節):</strong> Halal-friendly dining &amp; family meals.</li>
+                <li><strong>Thailand Songkran (潑水節):</strong> Holiday dining hooks for regional travelers.</li>
+                <li><strong>FR / AE:</strong> Indoor Michelin dining &amp; skyline bars for warmer, rainier Q2 weather.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>14 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 15: Q3 SHOPPING + CORE -->
+      <section class="slide" data-slide="15" data-title="Q3: Shopping + Always-On Core">
+        <div>
+          <div class="eyebrow">03 | Q3 (JUL-SEP)</div>
+          <h2 class="slide-title">Q3 (Jul-Sep): Selective Shopping Sprint + Always-On Core</h2>
+          <p class="slide-subtitle">Split Q3 resources between a targeted test and defending the core</p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-5 py-3 bg-[#E1251B] text-white font-extrabold text-sm">1. Selective Push - Shopping</div>
+              <div class="p-5 space-y-3 text-xs text-gray-700 leading-relaxed">
+                <div class="p-3 rounded-xl bg-white border border-gray-200">
+                  <span class="badge-branded mb-1">BRANDED DEMAND</span>
+                  <div><strong>797 prompts (4.5%)</strong> - #3 Core Topic, Top 5 in <strong>9/10</strong> mkts (TW 7.8%, AE 6.6%, FR 5.8%, ID 4.6%, TH 4.6%, US 4.4%, VN 4.3%); FR 7 Q3 peak prompts.</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-red-200">
+                  <span class="badge-unbranded mb-1">UNBRANDED AI MENTION</span>
+                  <div><strong>0/96 (0.0%)</strong> vs. BKK 8/96 (8.3%), Bali 5/96 (5.2%), SG 1/96 (1.0%).</div>
+                </div>
+                <p><strong>Action:</strong> Summer sales / value sprint (avoid year-round price battle).</p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-5 py-3 bg-gray-900 text-white font-extrabold text-sm">2. Protected Core - Always-On Topics</div>
+              <div class="p-5 space-y-3 text-xs text-gray-700 leading-relaxed">
+                <div class="p-3 rounded-xl bg-white border border-gray-200">
+                  <span class="badge-branded mb-1">BRANDED BASE</span>
+                  <div><strong>4,309 / 6,711 (64.2%)</strong> of Core Topic demand across Food &amp; Drinks and Attractions.</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-red-200">
+                  <span class="badge-unbranded mb-1">UNBRANDED DEFENSE</span>
+                  <div>Defend Food &amp; Drinks (<strong>8.8%</strong> unbranded) &amp; Attractions (<strong>5.3%</strong> vs. SG <strong>12.3%</strong>) plus live Events calendars.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>15 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 16: Q4 OUTDOORS + EVENTS -->
+      <section class="slide" data-slide="16" data-title="Q4: Outdoors + Flagship Events">
+        <div>
+          <div class="eyebrow">03 | Q4 (OCT-DEC)</div>
+          <h2 class="slide-title">Q4 (Oct-Dec): Outdoors + Flagship Events</h2>
+          <p class="slide-subtitle">Launch 12 weeks early (Q3) | Matching cool, dry Oct-Dec weather with real Q4 peaks</p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-5 py-3 bg-[#E1251B] text-white font-extrabold text-sm">1. Outdoors - Clearest Unclaimed Opportunity</div>
+              <div class="p-5 space-y-3 text-xs text-gray-700 leading-relaxed">
+                <div class="p-3 rounded-xl bg-white border border-gray-200">
+                  <span class="badge-branded mb-1">BRANDED DEMAND</span>
+                  <div><strong>544 prompts (3.1%)</strong>, Top 5 in <strong>7/10</strong> mkts (US 4.2%, KR 3.4%, ID 3.2%, AE 2.6%, DE 1.9%).</div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-red-200">
+                  <span class="badge-unbranded mb-1">UNBRANDED AI MENTION</span>
+                  <div><strong>0/64 (0.0%)</strong> vs. Bali 2/64 (3.1%), BKK 1/64 (1.6%).</div>
+                </div>
+                <p><strong>Angle:</strong> "30-min city-to-trail &amp; islands".</p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
+              <div class="px-5 py-3 bg-gray-900 text-white font-extrabold text-sm">2. Q4 Peaks &amp; Flagship Events</div>
+              <div class="p-5 space-y-3 text-xs text-gray-700 leading-relaxed">
+                <div class="space-y-2">
+                  <div class="text-[10px] font-extrabold uppercase text-gray-500">Real Q4 Peak Prompts</div>
+                  <div><div class="flex justify-between font-bold text-[#E1251B]"><span>US</span><span>120 prompts</span></div><div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-[#E1251B]" style="width:100%;"></div></div></div>
+                  <div><div class="flex justify-between font-semibold"><span>TW</span><span>11 prompts</span></div><div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-700" style="width:15%;"></div></div></div>
+                  <div><div class="flex justify-between font-semibold"><span>DE</span><span>8 prompts</span></div><div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-500" style="width:10%;"></div></div></div>
+                </div>
+                <p class="pt-2 border-t border-gray-200"><strong>Events Pairing:</strong> Pair with Wine &amp; Dine, WinterFest &amp; NYE fireworks live schemas.</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="mt-3 text-[11px] text-gray-500">
+            Market focus: JP (0.3%) and TW (0.7%) show minimal Outdoors demand.
+          </p>
+        </div>
+        <div class="slide-footer">
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
+          <span>16 / 21</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 17: LOCALIZED CITATION ECOSYSTEM -->
+      <section class="slide" data-slide="17" data-title="Localized Citation Ecosystem">
         <div>
           <div class="eyebrow">04 | LOCALIZED CITATION ECOSYSTEM</div>
           <h2 class="slide-title">Localized Citation Ecosystem: US (#10 DHK) vs. Indonesia (#37 DHK) Top 15</h2>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-2">
             <div class="p-4 rounded-2xl border border-gray-200 bg-white">
-              <div class="text-xs font-black uppercase bg-gray-900 text-white px-3 py-2 rounded-lg mb-2.5">US (HK-Branded Top 15 Citation Domains)</div>
+              <div class="text-xs font-black uppercase bg-gray-900 text-white px-3 py-1.5 rounded-lg mb-2">US (HK-Branded Top 15 Citation Domains)</div>
               <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-[11px]">
                 <div class="flex justify-between"><span>1. youtube.com</span><strong>4.62%</strong></div>
                 <div class="flex justify-between"><span>9. expedia.com</span><strong>1.40%</strong></div>
@@ -665,7 +1057,7 @@
             </div>
 
             <div class="p-4 rounded-2xl border border-gray-200 bg-white">
-              <div class="text-xs font-black uppercase bg-gray-900 text-white px-3 py-2 rounded-lg mb-2.5">ID (HK-Branded Top 15 Citation Domains)</div>
+              <div class="text-xs font-black uppercase bg-gray-900 text-white px-3 py-1.5 rounded-lg mb-2">ID (HK-Branded Top 15 Citation Domains)</div>
               <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-[11px]">
                 <div class="flex justify-between"><span>1. traveloka.com</span><strong>5.22%</strong></div>
                 <div class="flex justify-between"><span>9. tripadvisor.co.id</span><strong>1.20%</strong></div>
@@ -687,19 +1079,19 @@
             </div>
           </div>
 
-          <div class="mt-4 p-4 rounded-xl bg-gray-900 text-white text-xs border-l-4 border-l-[#E1251B]">
-            <strong>Local Execution Mandate:</strong> Local language testing and local platform outreach (US: YouTube / Reddit / Expedia; ID: Traveloka / Tiket / Detik / IDN Times / TikTok) are essential - English-only rollouts underperform.
+          <div class="mt-3 p-3.5 rounded-xl bg-gray-900 text-white text-xs border-l-4 border-l-[#E1251B]">
+            <strong>Channel Rationale:</strong> US relies heavily on YouTube auto-transcripts &amp; Reddit peer proof; ID is dominated by localized OTAs &amp; social platforms (Traveloka, Tiket, Detik, TikTok).
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>9 / 14</span>
+          <span>17 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 10: CONTENT EXTENSION -->
-      <section class="slide" data-slide="10" data-title="1 Theme -> 4 AI Formats">
+      <!-- SLIDE 18: 1-TO-4 CONTENT FORMATS -->
+      <section class="slide" data-slide="18" data-title="1-to-4 Content Formats">
         <div>
           <div class="eyebrow">04 | CONTENT EXTENSION FRAMEWORK</div>
           <h2 class="slide-title">Content Extension: Turning 1 Core Theme into 4 AI-Extractable Formats</h2>
@@ -735,14 +1127,14 @@
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>10 / 14</span>
+          <span>18 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 11: AEM TECHNICAL ARCHITECTURE -->
-      <section class="slide" data-slide="11" data-title="AEM Data Model &amp; Shared Schema">
+      <!-- SLIDE 19: AEM ARCHITECTURE -->
+      <section class="slide" data-slide="19" data-title="AEM Architecture">
         <div>
           <div class="eyebrow">04 | AEM TECHNICAL ARCHITECTURE</div>
           <h2 class="slide-title">AEM Data Model &amp; Shared Schema: Batch Scale (2,000-3,000 Articles) + Hero Tags</h2>
@@ -758,7 +1150,7 @@
                 <li><strong>practicalFacts:</strong> Cost, transit time, opening hours</li>
               </ul>
               <div class="mt-4 pt-3 border-t border-gray-700 text-[11px] text-red-300 font-semibold">
-                Rollout: Automated batch generation first across 2,000-3,000 articles, then custom tags on high-traffic hero pages.
+                Rollout: Automated batch generation first across 2,000-3,000 articles, followed by custom tags on high-traffic hero pages.
               </div>
             </div>
 
@@ -766,11 +1158,11 @@
               <div class="text-[10px] font-black uppercase text-[#E1251B]">LAYER 2: SHARED JSON-LD SCHEMA</div>
               <div class="text-sm font-extrabold text-gray-900 mt-1 mb-3">Auto-Mapped by Content Type</div>
               <div class="space-y-2 text-xs text-gray-700">
-                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>TouristDestination</strong> -> Districts &amp; Islands</div>
-                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>TouristAttraction</strong> -> Skyline &amp; Parks</div>
-                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>Event</strong> -> WinterFest &amp; Arts Month</div>
-                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>TouristTrip</strong> -> 24-72h &amp; Multi-City</div>
-                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>FAQPage</strong> -> Long-Tail Q&amp;A Modules</div>
+                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>TouristDestination</strong> -&gt; Districts &amp; Islands</div>
+                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>TouristAttraction</strong> -&gt; Skyline &amp; Parks</div>
+                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>Event</strong> -&gt; WinterFest &amp; Arts Month</div>
+                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>TouristTrip</strong> -&gt; 24-72h &amp; Multi-City</div>
+                <div class="p-2.5 rounded-lg bg-white border border-gray-200"><strong>FAQPage</strong> -&gt; Long-Tail Q&amp;A Modules</div>
               </div>
             </div>
 
@@ -786,35 +1178,35 @@
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>11 / 14</span>
+          <span>19 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 12: MONTHLY GOVERNANCE & KPI GUARDRAILS -->
-      <section class="slide" data-slide="12" data-title="Monthly Governance &amp; KPI Guardrails">
+      <!-- SLIDE 20: GOVERNANCE & GUARDRAILS -->
+      <section class="slide" data-slide="20" data-title="Governance &amp; Guardrails">
         <div>
           <div class="eyebrow">05 | MONTHLY GOVERNANCE &amp; GUARDRAILS</div>
           <h2 class="slide-title">Monthly Governance: Directional Share Tracking Across the 3-Step KPI Framework</h2>
 
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-3.5 mt-3">
-            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 1</span><div class="text-xs font-extrabold mt-2">Benchmark Rerun</div><p class="text-[11px] text-gray-600 mt-1">Re-run core prompt panels across 4 AI engines to track visibility.</p></div>
-            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 2</span><div class="text-xs font-extrabold mt-2">Prompt Drift Tuning</div><p class="text-[11px] text-gray-600 mt-1">Detect shifts in AI answer framing &amp; refine CFM summaries/FAQs.</p></div>
-            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 3</span><div class="text-xs font-extrabold mt-2">3P Citation Health</div><p class="text-[11px] text-gray-600 mt-1">Monitor US &amp; ID Top 15 citation share; deploy fact sheets where consensus lags.</p></div>
-            <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 4</span><div class="text-xs font-extrabold mt-2">ROI Attribution</div><p class="text-[11px] text-gray-600 mt-1">Connect Adobe Analytics / GA4 to measure AI referral traffic &amp; conversions.</p></div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-2">
+            <div class="p-3.5 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 1</span><div class="text-xs font-extrabold mt-1.5">Benchmark Rerun</div><p class="text-[11px] text-gray-600 mt-1 leading-snug">Re-run core prompt panels across 4 AI engines to track visibility.</p></div>
+            <div class="p-3.5 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 2</span><div class="text-xs font-extrabold mt-1.5">Prompt Drift Tuning</div><p class="text-[11px] text-gray-600 mt-1 leading-snug">Detect shifts in AI answer framing &amp; refine CFM summaries/FAQs.</p></div>
+            <div class="p-3.5 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 3</span><div class="text-xs font-extrabold mt-1.5">3P Citation Health</div><p class="text-[11px] text-gray-600 mt-1 leading-snug">Monitor US &amp; ID Top 15 citation share; deploy fact sheets where consensus lags.</p></div>
+            <div class="p-3.5 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 4</span><div class="text-xs font-extrabold mt-1.5">ROI Attribution</div><p class="text-[11px] text-gray-600 mt-1 leading-snug">Connect Adobe Analytics / GA4 to measure AI referral traffic &amp; conversions.</p></div>
           </div>
 
-          <div class="mt-4">
-            <div class="text-[11px] font-black uppercase text-gray-700 mb-2">2027 GEO KPI SCORECARD &amp; REALISTIC GUARDRAIL (AI prompt volume cannot be guaranteed like traditional SEO; track directional share)</div>
+          <div class="mt-3">
+            <div class="text-[10.5px] font-black uppercase text-gray-700 mb-1.5">2027 GEO KPI SCORECARD &amp; REALISTIC GUARDRAIL (AI prompt volume cannot be guaranteed like traditional SEO; track directional share)</div>
             <div class="overflow-x-auto rounded-2xl border border-gray-200">
-              <table class="w-full text-left border-collapse text-xs">
+              <table class="w-full text-left border-collapse text-[11.5px]">
                 <thead>
                   <tr class="bg-gray-900 text-white">
-                    <th class="py-2.5 px-3 font-extrabold">Dimension</th>
-                    <th class="py-2.5 px-3 font-extrabold">3-Step KPI Alignment</th>
-                    <th class="py-2.5 px-3 font-extrabold">2026 Baseline (US + ID)</th>
-                    <th class="py-2.5 px-3 font-extrabold">2027 Directional Goal</th>
+                    <th class="py-2 px-3 font-extrabold">Dimension</th>
+                    <th class="py-2 px-3 font-extrabold">3-Step KPI Alignment</th>
+                    <th class="py-2 px-3 font-extrabold">2026 Baseline (US + ID)</th>
+                    <th class="py-2 px-3 font-extrabold">2027 Directional Goal</th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-gray-200 bg-white">
@@ -825,68 +1217,56 @@
               </table>
             </div>
           </div>
+
+          <p class="mt-2.5 text-[11px] text-gray-500">
+            Note: Full NLP semantic sentiment classification (positive vs. negative framing) is scoped for Phase 1 monthly monitoring.
+          </p>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>12 / 14</span>
+          <span>20 / 21</span>
         </div>
       </section>
 
-      <!-- SLIDE 13: IMMEDIATE NEXT STEPS -->
-      <section class="slide" data-slide="13" data-title="Immediate Next Steps">
-        <div>
-          <div class="eyebrow">05 | IMMEDIATE NEXT STEPS</div>
-          <h2 class="slide-title">Immediate Next Steps: Confirm US + ID Template -&gt; Localize -&gt; Scale</h2>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-5">
-            <div class="p-5 rounded-2xl border border-gray-200 bg-white border-t-4 border-t-[#E1251B] card-stagger">
-              <div class="text-xs font-black uppercase text-[#E1251B]">STEP 1 | NOW</div>
-              <h3 class="text-base font-extrabold text-gray-900 mt-1 mb-2">Confirm US + ID Template</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">Sign off on the 3-Step KPI spine, Experience vs. Logistics split, and AEM batch schema approach (2,000-3,000 articles + hero tags).</p>
+      <!-- SLIDE 21: NEXT STEPS & THANK YOU -->
+      <section class="slide" data-slide="21" data-title="Next Steps &amp; Thank You">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center py-2">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="eyebrow">05 | IMMEDIATE NEXT STEPS</div>
+            <h2 class="text-3xl sm:text-5xl font-black text-gray-900 tracking-tight">THANK YOU &amp; NEXT STEPS</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+              <div class="p-3.5 rounded-xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B]">
+                <div class="font-black text-[#E1251B]">01 CONFIRM</div>
+                <div class="font-bold text-gray-900 mt-1">US + ID Template</div>
+                <p class="text-[11px] text-gray-600 mt-1">Align on 3-Step KPI spine &amp; AEM batch schema.</p>
+              </div>
+              <div class="p-3.5 rounded-xl border border-gray-200 bg-gray-50 border-t-4 border-t-gray-900">
+                <div class="font-black text-gray-900">02 LOCALIZE</div>
+                <div class="font-bold text-gray-900 mt-1">Outreach Briefs</div>
+                <p class="text-[11px] text-gray-600 mt-1">YouTube/Reddit (US) &amp; Traveloka/TikTok (ID).</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-gray-900 text-white border-t-4 border-t-[#E1251B]">
+                <div class="font-black text-red-300">03 EXPAND</div>
+                <div class="font-bold text-white mt-1">Priority Markets</div>
+                <p class="text-[11px] text-gray-300 mt-1">Scale to JP, KR, TW, TH, VN, FR, DE &amp; AE.</p>
+              </div>
             </div>
-            <div class="p-5 rounded-2xl border border-gray-200 bg-white border-t-4 border-t-gray-900 card-stagger">
-              <div class="text-xs font-black uppercase text-gray-900">STEP 2 | LOCALIZE</div>
-              <h3 class="text-base font-extrabold text-gray-900 mt-1 mb-2">Localize Channel Outreach Briefs</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">Deploy market-specific 3P seeding briefs (US: YouTube / Reddit / Expedia; ID: Traveloka / Tiket / Detik / IDN Times / TikTok).</p>
-            </div>
-            <div class="p-5 rounded-2xl border border-gray-200 bg-gray-900 text-white border-t-4 border-t-[#E1251B] card-stagger">
-              <div class="text-xs font-black uppercase text-red-300">STEP 3 | SCALE</div>
-              <h3 class="text-base font-extrabold text-white mt-1 mb-2">Expand to Priority Markets</h3>
-              <p class="text-xs text-gray-300 leading-relaxed">Replicate identical dual-market methodology across JP, KR, TW, TH, VN, FR, DE &amp; AE with T-12w seasonal launches.</p>
+            <div class="py-2.5 px-4 rounded-xl bg-[#E1251B] text-white font-black tracking-wider text-xs uppercase text-center">
+              WE ARE BBDO - LET'S MAKE HONG KONG THE #1 AI-RECOMMENDED DESTINATION IN ASIA.
             </div>
           </div>
-
-          <div class="mt-6 py-3.5 px-6 rounded-xl bg-[#E1251B] text-white text-center font-black tracking-wider text-xs sm:text-sm uppercase">
-            WE ARE BBDO - LET'S MAKE HONG KONG THE #1 AI-RECOMMENDED DESTINATION IN ASIA.
-          </div>
-        </div>
-        <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
-          <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>13 / 14</span>
-        </div>
-      </section>
-
-      <!-- SLIDE 14: THANK YOU -->
-      <section class="slide" data-slide="14" data-title="Thank You">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center py-6">
-          <div class="lg:col-span-6 space-y-5">
-            <div class="text-xs font-black tracking-widest text-[#E1251B] uppercase">HKTB × BBDO</div>
-            <h2 class="text-5xl sm:text-7xl font-black text-gray-900 tracking-tight">THANK YOU</h2>
-            <div class="w-24 h-1.5 bg-[#E1251B] rounded-full"></div>
-            <p class="text-xs font-bold text-gray-500 uppercase tracking-wider">CLIENT: HKTB | AGENCY: BBDO | US &amp; INDONESIA (ID) DUAL-MARKET PILOT BASELINE (4 AI ENGINES)</p>
-          </div>
-          <div class="lg:col-span-6">
+          <div class="lg:col-span-5">
             <div class="rounded-2xl overflow-hidden border border-gray-200 shadow-xl bg-gray-900">
-              <img src="./assets/hk-victoria-harbour.jpg" alt="Hong Kong Victoria Harbour Night Skyline" class="w-full aspect-video object-cover" />
+              <img src="./assets/hk-victoria-harbour.jpg" alt="Hong Kong Victoria Harbour Night Skyline" class="w-full aspect-video object-cover object-center" />
             </div>
+            <div class="mt-2 text-[11px] font-bold text-gray-500 text-right uppercase">CLIENT: HKTB | AGENCY: BBDO | 4 AI ENGINES</div>
           </div>
         </div>
         <div class="slide-footer">
-          <span>HKTB × BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
+          <span>HKTB x BBDO | 2027 GEO STRATEGIC PROPOSAL</span>
           <span>CONFIDENTIAL - FOR DISCUSSION ONLY</span>
-          <span>14 / 14</span>
+          <span>21 / 21</span>
         </div>
       </section>
 
@@ -895,7 +1275,7 @@
     <!-- BOTTOM-RIGHT NAVIGATION CONTROLS -->
     <div class="no-print fixed bottom-5 right-5 z-40 flex items-center gap-2 bg-white/95 backdrop-blur border border-gray-200 shadow-lg rounded-2xl p-2">
       <button onclick="toggleDrawer()" class="px-3 py-2 rounded-xl text-xs font-bold text-gray-700 hover:bg-gray-100" title="Slide Overview">
-        <span id="slideCounter">1 / 14</span>
+        <span id="slideCounter">1 / 21</span>
       </button>
       <button onclick="prevSlide()" id="btnPrev" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-gray-100 text-gray-900 hover:bg-gray-200 disabled:opacity-40">← Previous</button>
       <button onclick="nextSlide()" id="btnNext" class="px-4 py-2 rounded-xl text-xs font-bold bg-[#E1251B] text-white hover:bg-red-700 disabled:opacity-40">Next →</button>
@@ -905,7 +1285,7 @@
     <div id="slideDrawer" class="no-print hidden fixed inset-0 bg-black/40 z-50 flex justify-end" onclick="if(event.target===this) toggleDrawer()">
       <div class="w-80 max-w-[90vw] bg-white h-full p-5 overflow-y-auto shadow-2xl">
         <div class="flex justify-between items-center mb-4 pb-3 border-b">
-          <h3 class="text-sm font-black uppercase">Slides (1-14)</h3>
+          <h3 class="text-sm font-black uppercase">Slides (1-21)</h3>
           <button onclick="toggleDrawer()" class="text-xs font-bold px-2 py-1 rounded bg-gray-100">Close</button>
         </div>
         <div id="drawerList" class="space-y-1 text-xs"></div>
