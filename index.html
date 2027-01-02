@@ -26,12 +26,14 @@
       color: var(--charcoal);
       font-family: 'Outfit', 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
       overflow-x: hidden;
+      overscroll-behavior: none;
       -webkit-font-smoothing: antialiased;
     }
 
     .deck-viewport {
       width: 100%;
       min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       flex-direction: column;
       background: #FFFFFF;
@@ -49,7 +51,7 @@
       animation: slideFadeIn 0.42s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .slide.active { display: flex; }
+    .slide.active { display: flex; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 
     .slide > div:not(.slide-footer) {
       margin-top: auto;
@@ -287,7 +289,7 @@
     @media print {
       @page { size: A4 landscape; margin: 6mm; }
       html, body { background: #FFFFFF !important; margin: 0 !important; padding: 0 !important; }
-      .no-print { display: none !important; }
+      .no-print, #auth-gate { display: none !important; }
       .deck-viewport { display: block !important; min-height: auto !important; }
       .slide {
         display: flex !important;
@@ -325,9 +327,34 @@
       .friso-blink-active { animation: none !important; opacity: 0.85 !important; }
       #gemTypingWrap, #gemCursor { display: none !important; }
     }
+
+    /* 2K / QHD & 4K / UHD Responsive Scaling (Screen Only - Never Affects Print/PDF) */
+    @media screen and (min-width: 2200px) {
+      .slide { zoom: 1.35; }
+      .no-print.fixed.bottom-5.right-5 { zoom: 1.25; }
+    }
+    @media screen and (min-width: 3000px) {
+      .slide { zoom: 1.85; }
+      .no-print.fixed.bottom-5.right-5 { zoom: 1.65; }
+    }
   </style>
 </head>
 <body>
+  <!-- Client-Side Password Gate Overlay (Hidden on Print) -->
+  <div id="auth-gate" style="position: fixed; inset: 0; z-index: 99999; background: #0f172a; display: flex; align-items: center; justify-content: center; padding: 24px; overscroll-behavior: none;">
+    <div style="width: 100%; max-width: 380px; background: #1e293b; border: 1px solid #334155; border-top: 4px solid #dc2626; border-radius: 16px; padding: 28px 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.45); color: #ffffff;">
+      <div style="font-size: 10px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #f87171; margin-bottom: 6px;">HKTB x BBDO | 2027 GEO PROPOSAL</div>
+      <h2 style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #ffffff; margin: 0 0 6px;">Confidential Access</h2>
+      <p style="font-size: 12px; color: #94a3b8; margin: 0 0 18px; line-height: 1.45;">Enter access password to view the strategic proposal.</p>
+      <form onsubmit="return verifyAuthGate(event);" style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="display: flex; gap: 8px;">
+          <input id="authInput" type="password" placeholder="Password" autocomplete="off" style="flex: 1; padding: 10px 12px; border-radius: 10px; border: 1px solid #475569; background: #0f172a; color: #ffffff; font-size: 13px; outline: none;" />
+          <button type="submit" style="padding: 10px 16px; border-radius: 10px; background: #dc2626; color: #ffffff; font-size: 13px; font-weight: 700; border: none; cursor: pointer;">Unlock</button>
+        </div>
+        <div id="authError" style="display: none; font-size: 11px; color: #f87171; font-weight: 600;">Incorrect password. Please try again.</div>
+      </form>
+    </div>
+  </div>
   <div class="deck-viewport">
     <!-- TOP PROGRESS BAR -->
     <div class="no-print fixed top-0 left-0 right-0 h-1 bg-gray-100 z-50">
@@ -371,7 +398,7 @@
             </div>
             <div class="mt-2.5 flex justify-between items-center text-[11px] text-gray-500 font-semibold">
               <span>CLIENT: HKTB | AGENCY: BBDO</span>
-              <span>4 AI ENGINES AUDITED · <span class="font-mono text-gray-400">build 2026.12.30-2330</span></span>
+              <span>4 AI ENGINES AUDITED · <span class="font-mono text-gray-400">build 2027.01.02-1530</span></span>
             </div>
           </div>
         </div>
@@ -1155,43 +1182,43 @@
             <div class="p-4 rounded-2xl border border-gray-200 bg-white">
               <div class="text-xs font-black uppercase bg-gray-900 text-white px-3 py-1.5 rounded-lg mb-2">US (HK-Branded Top 15 Citation Domains)</div>
               <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-[11px]">
-                <div class="flex justify-between"><span>1. youtube.com</span><strong>4.62%</strong></div>
-                <div class="flex justify-between"><span>9. expedia.com</span><strong>1.40%</strong></div>
-                <div class="flex justify-between"><span>2. google.com</span><strong>4.14%</strong></div>
-                <div class="flex justify-between bg-red-50 px-1 rounded text-[#E1251B] font-black"><span>10. discoverhongkong.com</span><span>0.97%</span></div>
-                <div class="flex justify-between"><span>3. wikipedia.org</span><strong>3.64%</strong></div>
-                <div class="flex justify-between"><span>11. klook.com</span><strong>0.94%</strong></div>
-                <div class="flex justify-between"><span>4. tripadvisor.com</span><strong>3.23%</strong></div>
-                <div class="flex justify-between"><span>12. cathaypacific.com</span><strong>0.85%</strong></div>
-                <div class="flex justify-between"><span>5. reddit.com</span><strong>2.53%</strong></div>
-                <div class="flex justify-between"><span>13. britannica.com</span><strong>0.83%</strong></div>
-                <div class="flex justify-between"><span>6. facebook.com</span><strong>2.48%</strong></div>
-                <div class="flex justify-between"><span>14. booking.com</span><strong>0.78%</strong></div>
-                <div class="flex justify-between"><span>7. trip.com</span><strong>1.80%</strong></div>
-                <div class="flex justify-between"><span>15. skyscanner.com</span><strong>0.69%</strong></div>
-                <div class="flex justify-between"><span>8. instagram.com</span><strong>1.73%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/youtube.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />1. youtube.com</span><strong>4.62%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/expedia.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />9. expedia.com</span><strong>1.40%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/google.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />2. google.com</span><strong>4.14%</strong></div>
+                <div class="flex justify-between bg-red-50 px-1 rounded text-[#E1251B] font-black"><span class="inline-flex items-center"><img src="./assets/favicons/discoverhongkong.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />10. discoverhongkong.com</span><span>0.97%</span></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/wikipedia.org.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />3. wikipedia.org</span><strong>3.64%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/klook.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />11. klook.com</span><strong>0.94%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/tripadvisor.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />4. tripadvisor.com</span><strong>3.23%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/cathaypacific.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />12. cathaypacific.com</span><strong>0.85%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/reddit.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />5. reddit.com</span><strong>2.53%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/britannica.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />13. britannica.com</span><strong>0.83%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/facebook.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />6. facebook.com</span><strong>2.48%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/booking.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />14. booking.com</span><strong>0.78%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/trip.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />7. trip.com</span><strong>1.80%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/skyscanner.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />15. skyscanner.com</span><strong>0.69%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/instagram.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />8. instagram.com</span><strong>1.73%</strong></div>
               </div>
             </div>
 
             <div class="p-4 rounded-2xl border border-gray-200 bg-white">
               <div class="text-xs font-black uppercase bg-gray-900 text-white px-3 py-1.5 rounded-lg mb-2">ID (HK-Branded Top 15 Citation Domains)</div>
               <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-[11px]">
-                <div class="flex justify-between"><span>1. traveloka.com</span><strong>5.22%</strong></div>
-                <div class="flex justify-between"><span>9. tripadvisor.co.id</span><strong>1.20%</strong></div>
-                <div class="flex justify-between"><span>2. google.com</span><strong>4.50%</strong></div>
-                <div class="flex justify-between"><span>10. detik.com</span><strong>1.18%</strong></div>
-                <div class="flex justify-between"><span>3. instagram.com</span><strong>4.38%</strong></div>
-                <div class="flex justify-between"><span>11. klook.com</span><strong>1.11%</strong></div>
-                <div class="flex justify-between"><span>4. youtube.com</span><strong>3.34%</strong></div>
-                <div class="flex justify-between"><span>12. mapbox.com</span><strong>1.05%</strong></div>
-                <div class="flex justify-between"><span>5. wikipedia.org</span><strong>2.95%</strong></div>
-                <div class="flex justify-between"><span>13. openstreetmap.org</span><strong>1.04%</strong></div>
-                <div class="flex justify-between"><span>6. trip.com</span><strong>2.77%</strong></div>
-                <div class="flex justify-between"><span>14. tiktok.com</span><strong>1.03%</strong></div>
-                <div class="flex justify-between"><span>7. facebook.com</span><strong>1.67%</strong></div>
-                <div class="flex justify-between"><span>15. idntimes.com</span><strong>0.79%</strong></div>
-                <div class="flex justify-between"><span>8. tiket.com</span><strong>1.43%</strong></div>
-                <div class="flex justify-between bg-red-50 px-1 rounded text-[#E1251B] font-black"><span>#37 discoverhongkong.com</span><span>0.22%</span></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/traveloka.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />1. traveloka.com</span><strong>5.22%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/tripadvisor.co.id.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />9. tripadvisor.co.id</span><strong>1.20%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/google.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />2. google.com</span><strong>4.50%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/detik.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />10. detik.com</span><strong>1.18%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/instagram.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />3. instagram.com</span><strong>4.38%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/klook.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />11. klook.com</span><strong>1.11%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/youtube.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />4. youtube.com</span><strong>3.34%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/mapbox.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />12. mapbox.com</span><strong>1.05%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/wikipedia.org.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />5. wikipedia.org</span><strong>2.95%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/openstreetmap.org.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />13. openstreetmap.org</span><strong>1.04%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/trip.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />6. trip.com</span><strong>2.77%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/tiktok.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />14. tiktok.com</span><strong>1.03%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/facebook.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />7. facebook.com</span><strong>1.67%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/idntimes.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />15. idntimes.com</span><strong>0.79%</strong></div>
+                <div class="flex justify-between"><span class="inline-flex items-center"><img src="./assets/favicons/tiket.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />8. tiket.com</span><strong>1.43%</strong></div>
+                <div class="flex justify-between bg-red-50 px-1 rounded text-[#E1251B] font-black"><span class="inline-flex items-center"><img src="./assets/favicons/discoverhongkong.com.png" alt="" onerror="this.style.display='none'" class="w-3.5 h-3.5 rounded-sm inline-block mr-1.5 align-middle shrink-0" />#37 discoverhongkong.com</span><span>0.22%</span></div>
               </div>
             </div>
           </div>
