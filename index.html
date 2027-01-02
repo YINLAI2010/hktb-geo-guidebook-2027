@@ -355,6 +355,38 @@
       </form>
     </div>
   </div>
+  <script>
+    const AUTH_HASH = 'cd4050772cc7de91fa3120aa4b85e9f5b4b9253a9b6d0ef387d322a4718b6465';
+    (function() {
+      try {
+        if (sessionStorage.getItem('hktb_geo_unlocked') === '1') {
+          var g = document.getElementById('auth-gate');
+          if (g) g.style.display = 'none';
+        }
+      } catch (e) {}
+    })();
+    async function verifyAuthGate(e) {
+      if (e) e.preventDefault();
+      var input = document.getElementById('authInput');
+      var err = document.getElementById('authError');
+      var val = (input ? input.value : '').trim();
+      try {
+        var buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(val));
+        var hex = Array.from(new Uint8Array(buf)).map(function(b) { return b.toString(16).padStart(2, '0'); }).join('');
+        if (hex === AUTH_HASH) {
+          try { sessionStorage.setItem('hktb_geo_unlocked', '1'); } catch (ex) {}
+          document.getElementById('auth-gate').style.display = 'none';
+          if (err) err.style.display = 'none';
+        } else {
+          if (err) err.style.display = 'block';
+          if (input) { input.value = ''; input.focus(); }
+        }
+      } catch (ex) {
+        if (err) err.style.display = 'block';
+      }
+      return false;
+    }
+  </script>
   <div class="deck-viewport">
     <!-- TOP PROGRESS BAR -->
     <div class="no-print fixed top-0 left-0 right-0 h-1 bg-gray-100 z-50">
@@ -398,7 +430,7 @@
             </div>
             <div class="mt-2.5 flex justify-between items-center text-[11px] text-gray-500 font-semibold">
               <span>CLIENT: HKTB | AGENCY: BBDO</span>
-              <span>4 AI ENGINES AUDITED · <span class="font-mono text-gray-400">build 2027.01.02-1530</span></span>
+              <span>4 AI ENGINES AUDITED · <span class="font-mono text-gray-400">build 2027.01.02-1540</span></span>
             </div>
           </div>
         </div>
