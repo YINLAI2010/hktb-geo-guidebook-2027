@@ -53,7 +53,21 @@
 
     .slide.active { display: flex; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 
-    .slide > div:not(.slide-footer) {
+    .slide-header {
+      flex: 0 0 auto;
+      width: 100%;
+    }
+    .slide-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+    }
+    .slide-body > * {
+      width: 100%;
+    }
+    .slide.cover-center > div:not(.slide-footer) {
       margin-top: auto;
       margin-bottom: auto;
     }
@@ -114,6 +128,8 @@
     }
 
     .slide-footer {
+      flex: 0 0 auto;
+      width: 100%;
       margin-top: 12px;
       padding-top: 10px;
       border-top: 1px solid var(--border);
@@ -309,10 +325,8 @@
         break-inside: avoid !important;
         animation: none !important;
       }
-      .slide > div:not(.slide-footer) {
-        margin-top: auto !important;
-        margin-bottom: auto !important;
-      }
+      .slide-header, .slide-footer { flex: 0 0 auto !important; }
+      .slide-body { flex: 1 1 auto !important; justify-content: center !important; }
       .slide:last-child {
         page-break-after: auto !important;
         break-after: auto !important;
@@ -396,7 +410,7 @@
     <main class="flex-1 flex flex-col">
 
       <!-- SLIDE 01: COVER -->
-      <section class="slide active" data-slide="1" data-title="Cover">
+      <section class="slide cover-center active" data-slide="1" data-title="Cover">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center py-4">
           <div class="lg:col-span-7 space-y-5">
             <div class="flex items-center gap-3 hero-reveal">
@@ -430,7 +444,7 @@
             </div>
             <div class="mt-2.5 flex justify-between items-center text-[11px] text-gray-500 font-semibold">
               <span>CLIENT: HKTB | AGENCY: BBDO</span>
-              <span>4 AI ENGINES AUDITED · <span class="font-mono text-gray-400">build 2027.01.02-1540</span></span>
+              <span>4 AI ENGINES AUDITED · <span class="font-mono text-gray-400">build 2027.01.02-1545</span></span>
             </div>
           </div>
         </div>
@@ -443,9 +457,11 @@
 
       <!-- SLIDE 02: EXECUTIVE SUMMARY -->
       <section class="slide" data-slide="2" data-title="Executive Summary">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">00 | EXECUTIVE SUMMARY</div>
           <h2 class="slide-title">Dual-Market Reality (US + ID) Demands a 2027 Shift in Audience, Content &amp; Tech</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-3">
             <div class="p-4 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
@@ -495,10 +511,12 @@
 
       <!-- SLIDE 03: THE 3-STEP KPI SPINE -->
       <section class="slide" data-slide="3" data-title="3-Step KPI Spine">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">01 | STRATEGIC KPI SPINE</div>
           <h2 class="slide-title">The 3-Step KPI Framework: From Mass Discovery to Owning Unique Strengths</h2>
           <p class="slide-subtitle">Director-approved narrative spine structuring all 2027 audience, content, and channel actions</p>
+        </div>
+        <div class="slide-body">
 
           <div class="relative mt-2">
             <div class="hidden md:block h-1 bg-gray-200 rounded-full mb-4 overflow-hidden">
@@ -561,9 +579,11 @@
 
       <!-- SLIDE 04: Step 1A (US): Country Mention Rate -->
       <section class="slide" data-slide="4" data-title="Step 1A (US): Country Mention Rate">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">01 | STEP 1A (US): COUNTRY-LEVEL MENTION RATE</div>
           <h2 class="slide-title">Step 1A (US): Country-Level Asia AI Mention Rate (n = 41,558)</h2>
+        </div>
+        <div class="slide-body">
           
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 11 Asian Countries / Territories</div><div class="space-y-1"><div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Japan</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">10.85% (4,507)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Thailand</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:56.5%;background:#464646;"></div><span class="comp-a-val">8.76% (3,640)</span></div></div>
@@ -587,9 +607,11 @@
 
       <!-- SLIDE 05: Step 1A (ID): Country Mention Rate -->
       <section class="slide" data-slide="5" data-title="Step 1A (ID): Country Mention Rate">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">01 | STEP 1A (ID): COUNTRY-LEVEL MENTION RATE</div>
           <h2 class="slide-title">Step 1A (ID): Country-Level Asia AI Mention Rate (n = 21,431)</h2>
+        </div>
+        <div class="slide-body">
           
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 10 Asian Countries / Territories</div><div class="space-y-1.5"><div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Indonesia</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">16.82% (3,604)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Japan</span><div class="comp-a-track" style="height:21px;"><div class="h-full shrink-0" style="width:31.9%;background:#464646;"></div><span class="comp-a-val">7.66% (1,641)</span></div></div>
@@ -612,9 +634,11 @@
 
       <!-- SLIDE 06: Step 1B (US): City Mention Rate -->
       <section class="slide" data-slide="6" data-title="Step 1B (US): City Mention Rate">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">01 | STEP 1B (US): CITY / ISLAND MENTION RATE</div>
           <h2 class="slide-title">Step 1B (US): City / Island Mention Rate &amp; Landmark Check (n = 41,558)</h2>
+        </div>
+        <div class="slide-body">
           
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 11 Cities / Islands</div><div class="space-y-1"><div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label font-bold">Bangkok</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">4.71% (1,958)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:120px 1fr;"><span class="comp-a-label font-bold">Tokyo</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:61.7%;background:#464646;"></div><span class="comp-a-val">4.15% (1,723)</span></div></div>
@@ -638,9 +662,11 @@
 
       <!-- SLIDE 07: Step 1B (ID): City Mention Rate -->
       <section class="slide" data-slide="7" data-title="Step 1B (ID): City Mention Rate">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">01 | STEP 1B (ID): CITY / ISLAND MENTION RATE</div>
           <h2 class="slide-title">Step 1B (ID): City / Island Mention Rate &amp; Landmark Check (n = 21,431)</h2>
+        </div>
+        <div class="slide-body">
           
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-1.5 mb-2 border-b border-gray-200">Top 11 Cities / Islands</div><div class="space-y-1"><div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Bali</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">7.60% (1,628)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:105px 1fr;"><span class="comp-a-label font-bold">Jakarta</span><div class="comp-a-track" style="height:20px;"><div class="h-full shrink-0" style="width:39.9%;background:#464646;"></div><span class="comp-a-val">4.33% (928)</span></div></div>
@@ -663,11 +689,13 @@
       </section>
 
       <!-- SLIDE 12: Step 1C (US): Objective Gaps -->
-      <section class="slide" data-slide="12" data-title="Step 1C (US): Objective Gaps">
-        <div>
+      <section class="slide" data-slide="8" data-title="Step 1C (US): Objective Gaps">
+        <div class="slide-header">
           <div class="eyebrow">01 | STEP 1C (US): OBJECTIVE EXPERIENCE GAPS</div>
           <h2 class="slide-title">Step 1C (US): Generic / Objective Experience Gaps (Unbranded, n = 41,558)</h2>
           <p class="slide-subtitle mb-2">Pure experience prompts without any destination name in the US unbranded dataset</p>
+        </div>
+        <div class="slide-body">
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">US Pure Experience Prompts</div><div class="space-y-2.5"><div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label font-bold">Art / Museum</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">107 rows (HK: 0)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label font-bold">Hiking / Trails</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:34.0%;background:#464646;"></div><span class="comp-a-val">52 rows (HK: 0)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:175px 1fr;"><span class="comp-a-label hk">Theme Park / Disneyland</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:15.0%;background:#E60000;"></div><span class="comp-a-val hk">23 rows (HK: 5 / 21.7%)</span></div></div>
@@ -683,11 +711,13 @@
       </section>
 
       <!-- SLIDE 13: Step 1C (ID): Objective Gaps -->
-      <section class="slide" data-slide="13" data-title="Step 1C (ID): Objective Gaps">
-        <div>
+      <section class="slide" data-slide="9" data-title="Step 1C (ID): Objective Gaps">
+        <div class="slide-header">
           <div class="eyebrow">01 | STEP 1C (ID): OBJECTIVE EXPERIENCE GAPS</div>
           <h2 class="slide-title">Step 1C (ID): Generic / Objective Experience Gaps (Unbranded, n = 21,431)</h2>
           <p class="slide-subtitle mb-2">Pure experience prompts without any destination name in the Indonesia unbranded dataset</p>
+        </div>
+        <div class="slide-body">
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">ID Pure Experience Prompts</div><div class="space-y-2"><div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label font-bold">Hiking / Trails (Hiking / Gunung)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:70.0%;background:#3A3A3A;"></div><span class="comp-a-val">180 rows (HK: 0)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label hk">Theme Park (Taman Bermain)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:26.4%;background:#E60000;"></div><span class="comp-a-val hk">68 rows (HK: 8 / 11.8%)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:218px 1fr;"><span class="comp-a-label">Festival / CNY (Imlek / Festival)</span><div class="comp-a-track" style="height:23px;"><div class="h-full shrink-0" style="width:17.5%;background:#525252;"></div><span class="comp-a-val">45 rows (HK: 0)</span></div></div>
@@ -704,10 +734,12 @@
       </section>
 
       <!-- SLIDE 14: Step 2 (US): Full Demand Breakdown -->
-      <section class="slide" data-slide="14" data-title="Step 2 (US): Full Demand Breakdown">
-        <div>
+      <section class="slide" data-slide="10" data-title="Step 2 (US): Full Demand Breakdown">
+        <div class="slide-header">
           <div class="eyebrow">02 | STEP 2 (US): BRANDED HK FULL DEMAND BREAKDOWN</div>
           <h2 class="slide-title">Step 2 (US): Branded HK Full Demand Breakdown (n = 9,894 Unique Prompts)</h2>
+        </div>
+        <div class="slide-body">
           
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">US Experience Themes</div><div class="space-y-2.5"><div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label hk">Attractions / Parks</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:70.0%;background:#E60000;"></div><span class="comp-a-val hk">376 (3.8%)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label font-bold">Food & Drink</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:65.2%;background:#464646;"></div><span class="comp-a-val">350 (3.5%)</span></div></div>
@@ -725,10 +757,12 @@
       </section>
 
       <!-- SLIDE 15: Step 2 (ID): Full Demand Breakdown -->
-      <section class="slide" data-slide="15" data-title="Step 2 (ID): Full Demand Breakdown">
-        <div>
+      <section class="slide" data-slide="11" data-title="Step 2 (ID): Full Demand Breakdown">
+        <div class="slide-header">
           <div class="eyebrow">02 | STEP 2 (ID): BRANDED HK FULL DEMAND BREAKDOWN</div>
           <h2 class="slide-title">Step 2 (ID): Branded HK Full Demand Breakdown (n = 957 Unique Prompts)</h2>
+        </div>
+        <div class="slide-body">
           
           <div class="split-2col mt-2"><div class="comp-a-card"><div class="text-xs font-black uppercase text-gray-900 pb-2 mb-3 border-b border-gray-200">ID Experience Themes</div><div class="space-y-2.5"><div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label hk">Attractions / Parks</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:70.0%;background:#E60000;"></div><span class="comp-a-val hk">56 (5.9%)</span></div></div>
                 <div class="comp-a-row" style="grid-template-columns:165px 1fr;"><span class="comp-a-label font-bold">Arts / Museums / Culture</span><div class="comp-a-track" style="height:24px;"><div class="h-full shrink-0" style="width:53.8%;background:#464646;"></div><span class="comp-a-val">43 (4.5%)</span></div></div>
@@ -747,10 +781,12 @@
 
       <!-- SLIDE 12: NEW - BRANDED HK SENTIMENT SNAPSHOT -->
       <section class="slide" data-slide="12" data-title="Branded HK Sentiment Snapshot">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">02 | BRANDED HK SENTIMENT SNAPSHOT</div>
           <h2 class="slide-title">Branded HK Sentiment Snapshot (US + ID Keyword Scan)</h2>
           <p class="slide-subtitle">Addressing whether HK visibility includes negative framing (e.g., "expensive", "crowded") vs. positive recommendations</p>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
             <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-[#E1251B] card-stagger">
@@ -799,9 +835,11 @@
 
       <!-- SLIDE 13: STEP 3 PERSONAS (DATA FIXED) -->
       <section class="slide" data-slide="13" data-title="Step 3: Personas &amp; Verbatim Prompts">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">02 | STEP 3: AUDIENCE PERSONAS &amp; VERBATIM PROMPTS</div>
           <h2 class="slide-title">Step 3: Unbranded Persona Gaps &amp; Real HK-Branded Prompt Samples (US + ID)</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 mt-2">
             <div class="lg:col-span-5 overflow-hidden rounded-2xl border border-gray-200">
@@ -862,9 +900,11 @@
 
       <!-- SLIDE 14: NEW - 10-MARKET CROSS-CHECK MATRIX -->
       <section class="slide" data-slide="14" data-title="10-Market 7 Core Topics Matrix">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">03 | 10-MARKET CROSS-CHECK: 7 CORE TOPICS</div>
           <h2 class="slide-title">10-Market Cross-Check: 7 Core Topics Gap Matrix (Branded vs. Unbranded)</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="overflow-x-auto rounded-2xl border border-gray-200 mt-2">
             <table class="w-full text-left border-collapse text-[11px]">
@@ -917,9 +957,11 @@
 
       <!-- SLIDE 15: CONSOLIDATED 2027 ROADMAP & T-12W CADENCE -->
       <section class="slide" data-slide="15" data-title="2027 Roadmap &amp; T-12w Cadence">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">03 | 2027 ANNUAL TOPIC ALLOCATION &amp; T-12W CADENCE</div>
           <h2 class="slide-title">2027 Annual Topic Allocation Summary &amp; T-12 Week Execution Cadence</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="overflow-x-auto rounded-2xl border border-gray-200 mt-2">
             <table class="w-full text-left border-collapse text-[11.5px]">
@@ -967,9 +1009,11 @@
 
       <!-- SLIDE 16: ALWAYS-ON CORE -->
       <section class="slide" data-slide="16" data-title="Always-On Core">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">03 | ALWAYS-ON CORE</div>
           <h2 class="slide-title">Always-On Core: Food &amp; Drinks &amp; Attractions (<span class="whitespace-nowrap">4,309 / 6,711 = 64.2%</span>)</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
@@ -1016,10 +1060,12 @@
 
       <!-- SLIDE 17: Q1 LOCKED -->
       <section class="slide" data-slide="17" data-title="Q1 [LOCKED]: Arts &amp; Culture">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">03 | Q1 (JAN-MAR) [LOCKED]</div>
           <h2 class="slide-title">Q1 (Jan-Mar) [LOCKED]: Arts &amp; Culture ("Best Cities in Asia")</h2>
           <p class="slide-subtitle">Launch 12 weeks early (Q4 prior year) | Non-price differentiation where HK is missing in 9/10 markets</p>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-2">
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
@@ -1076,10 +1122,12 @@
 
       <!-- SLIDE 18: Q2 FOOD HOLIDAY -->
       <section class="slide" data-slide="18" data-title="Q2: Food &amp; Drinks (Holiday Edition)">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">03 | Q2 (APR-JUN)</div>
           <h2 class="slide-title">Q2 (Apr-Jun): Food &amp; Drinks (Holiday Edition)</h2>
           <p class="slide-subtitle">Launch 12 weeks early (Q1) | Dropping duplicate Culture to focus budget on proven Q2 surges</p>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
             <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 border-t-4 border-t-gray-900 card-stagger">
@@ -1113,10 +1161,12 @@
 
       <!-- SLIDE 19: Q3 SHOPPING + CORE -->
       <section class="slide" data-slide="19" data-title="Q3: Shopping + Always-On Core">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">03 | Q3 (JUL-SEP)</div>
           <h2 class="slide-title">Q3 (Jul-Sep): Selective Shopping Sprint + Always-On Core</h2>
           <p class="slide-subtitle">Split Q3 resources between a targeted test and defending the core</p>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
@@ -1158,10 +1208,12 @@
 
       <!-- SLIDE 20: Q4 OUTDOORS + EVENTS -->
       <section class="slide" data-slide="20" data-title="Q4: Outdoors + Flagship Events">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">03 | Q4 (OCT-DEC)</div>
           <h2 class="slide-title">Q4 (Oct-Dec): Outdoors + Flagship Events</h2>
           <p class="slide-subtitle">Launch 12 weeks early (Q3) | Matching cool, dry Oct-Dec weather with real Q4 peaks</p>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-3">
             <div class="rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 card-stagger">
@@ -1206,9 +1258,11 @@
 
       <!-- SLIDE 21: LOCALIZED CITATION ECOSYSTEM -->
       <section class="slide" data-slide="21" data-title="Localized Citation Ecosystem">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">04 | LOCALIZED CITATION ECOSYSTEM</div>
           <h2 class="slide-title">Localized Citation Ecosystem: US (#10 DHK) vs. Indonesia (#37 DHK) Top 15</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-2">
             <div class="p-4 rounded-2xl border border-gray-200 bg-white">
@@ -1268,9 +1322,11 @@
 
       <!-- SLIDE 22: 1-TO-4 CONTENT FORMATS -->
       <section class="slide" data-slide="22" data-title="1-to-4 Content Formats">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">04 | CONTENT EXTENSION FRAMEWORK</div>
           <h2 class="slide-title">Content Extension: Turning 1 Core Theme into 4 AI-Extractable Formats</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mt-4 items-stretch">
             <div class="lg:col-span-3 p-5 rounded-2xl bg-gray-900 text-white border-t-4 border-t-[#E1251B] flex flex-col justify-center">
@@ -1311,9 +1367,11 @@
 
       <!-- SLIDE 23: AEM ARCHITECTURE -->
       <section class="slide" data-slide="23" data-title="AEM Architecture">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">04 | AEM TECHNICAL ARCHITECTURE</div>
           <h2 class="slide-title">AEM Data Model &amp; Shared Schema: Batch Scale (2,000-3,000 Articles) + Hero Tags</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-4">
             <div class="p-5 rounded-2xl bg-gray-900 text-white border-t-4 border-t-[#E1251B] card-stagger">
@@ -1366,9 +1424,11 @@
 
       <!-- SLIDE 24: GOVERNANCE & GUARDRAILS -->
       <section class="slide" data-slide="24" data-title="Governance &amp; Guardrails">
-        <div>
+        <div class="slide-header">
           <div class="eyebrow">05 | MONTHLY GOVERNANCE &amp; GUARDRAILS</div>
           <h2 class="slide-title">Monthly Governance: Directional Share Tracking Across the 3-Step KPI Framework</h2>
+        </div>
+        <div class="slide-body">
 
           <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-2">
             <div class="p-3.5 rounded-2xl border border-gray-200 bg-gray-50"><span class="px-2 py-0.5 rounded bg-[#E1251B] text-white text-[10px] font-black">STEP 1</span><div class="text-xs font-extrabold mt-1.5">Benchmark Rerun</div><p class="text-[11px] text-gray-600 mt-1 leading-snug">Re-run core prompt panels across 4 AI engines to track visibility.</p></div>
